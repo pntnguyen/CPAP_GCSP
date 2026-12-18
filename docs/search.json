@@ -458,5 +458,75 @@
     "crumbs": [
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>CHS preprocessing</span>"
     ]
+  },
+  {
+    "objectID": "CHS_preprocessing.html#basic-information",
+    "href": "CHS_preprocessing.html#basic-information",
+    "title": "7  CHS preprocessing",
+    "section": "7.3 Basic information",
+    "text": "7.3 Basic information\nEXAMIN_YEAR: Survey Year\nexmprs_no: Subject Number\nage: 19-100 years\nsex: 1 male, 2 female\nctprvn_code:\n\n\n\nCode\nKorean\nEnglish\n\n\n\n\n11\n서울\nSeoul\n\n\n26\n부산\nBusan\n\n\n27\n대구\nDaegu\n\n\n28\n인천\nIncheon\n\n\n29\n광주\nGwangju\n\n\n30\n대전\nDaejeon\n\n\n31\n울산\nUlsan\n\n\n36\n세종\nSejong\n\n\n41\n경기\nGyeonggi\n\n\n42\n강원\nGangwon\n\n\n43\n충북\nChungbuk (North Chungcheong)\n\n\n44\n충남\nChungnam (South Chungcheong)\n\n\n45\n전북\nJeonbuk (North Jeolla)\n\n\n46\n전남\nJeonnam (South Jeolla)\n\n\n47\n경북\nGyeongbuk (North Gyeongsang)\n\n\n48\n경남\nGyeongnam (South Gyeongsang)\n\n\n50\n제주\nJeju\n\n\n\npbhlth_code: Public Health Center Number (in excel file)\nspot_no: Sample Site Number\nhshld_code: household code\nmbhld_code: Household Member Number\ndong_ty_code: (1: Dong, 2: Eup Myeon)\nhouse_ty_code: Housing Type (1: Residential house, 2: apartment)\nsigngu_code: The first 5 digits of an administrative agency code, representing the province/city and the city/county/district.\nkstrata: Stratification variable (Variance estimation strata defined based on housing type within each dong/eup/myeon (neighborhood/town/township))\nwt_h: Household Survey Weights\nwt_p: Individual Survey Weights (Individual weights adjusted based on the population structure by gender and age (using resident registration population data))",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>CHS preprocessing</span>"
+    ]
+  },
+  {
+    "objectID": "CHS_preprocessing.html#household-survey",
+    "href": "CHS_preprocessing.html#household-survey",
+    "title": "7  CHS preprocessing",
+    "section": "7.4 Household survey",
+    "text": "7.4 Household survey\nmbhld_co: Number of household members (total)\nreside_adult_co: Number of household members (Aged 19 or older)\nfma_19z3: Household Type (Household Composition Code. 77. Refused to answer, 99. Don’t know)\nfma_12z1: total income of your household over the past year (1: year, 2: month) fma_13z1: Household Income_(Year) Amount (x10000 won) (77777. Refused to answer, 99999. Don’t know) fma_14z1: Household Income_(Month) Amount (x10000 won) (77777. Refused to answer, 99999. Don’t know)\nfma_24z2: categorical of total income\n1: Less than 500,000 KRW\n2: 500,000–1,000,000 KRW\n3: 1,000,000–2,000,000 KRW\n4: 2,000,000–3,000,000 KRW\n5: 3,000,000–4,000,000 KRW\n6: 4,000,000–5,000,000 KRW\n7: 5,000,000–6,000,000 KRW\n8: 6,000,000 KRW or more\n77,88,99 (Refusal to respond, Not applicable)\nnue_01z1: Furniture and Food Products Safety Status\n\nI was able to eat a sufficient amount and a variety of food.\nI was able to eat a sufficient amount of food, but I could not eat a variety of food.\nSometimes there was not enough food.\nOften there was not enough food.\n\n7.9 (Refusal to respond)\nfma_27z1-fma34z1 (dementia related variables)",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>CHS preprocessing</span>"
+    ]
+  },
+  {
+    "objectID": "CHS_preprocessing.html#subjective-health-status",
+    "href": "CHS_preprocessing.html#subjective-health-status",
+    "title": "7  CHS preprocessing",
+    "section": "7.5 Subjective health status",
+    "text": "7.5 Subjective health status\nqoa_01z1: Subjective health status\n\nVery good\nGood\nAverage\nBad\nVery bad\nRefused to answer\nDon’t know",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>CHS preprocessing</span>"
+    ]
+  },
+  {
+    "objectID": "CHS_preprocessing.html#health-behaviors",
+    "href": "CHS_preprocessing.html#health-behaviors",
+    "title": "7  CHS preprocessing",
+    "section": "7.6 Health behaviors",
+    "text": "7.6 Health behaviors\n\n7.6.1 Smoking\nsmf_01z1: Lifetime experience using tobacco products\n\nYes\nNo\nRefuse to answer\nDon’t know\n\nsma_01z1: Lifetime smoking status\n\nLess than 5 packs (100 cigarettes)\n5 packs (100 cigarettes) or more\nNever smoked\nRefused to answer\nNot applicable\nDon’t know\n\nsma_03z2: Current smoking status\n\nSmoke every day\nSmoke occasionally\nUsed to smoke in the past, but do not smoke now\nRefuse to answer\nNot applicable\n\nDon’t know\n\nsmb_01z1: Average daily consumption by daily smokers continuous input(777. Refusal to respond, 888. Not applicable, 999. Don’t know)\nsmb_02z1: Number of smoking days for occasional smokers continuous input (77. Refusal to respond, 88. Not applicable, 99. Don’t know)\nsmb_03z1: Smoking volume of occasional smokers (conventional cigarettes) continuous input (777. Refusal to respond, 888. Not applicable, 999. Don’t know)\nsma_36z1: Cigarette-type electronic cigarettes Lifetime smoking status\n\nYes\nNo\nRefusal to respond\nNot applicable\nDon’t know\n\nsma_37z1: Heated tobacco products. Current smoking status\n\nSmoke every day\nSmoke occasionally\nI used to smoke, but I do not smoke now.\nRefused to answer\nNot applicable\nDon’t know\n\nsmb_11z1: Heated tobacco products. Average daily cigarette consumption among daily smokers continuous input(777. Refusal to respond, 888. Not applicable, 999. Don’t know)\nsmb_12z1: Heated tobacco products, Number of smoking days among occasional smokers continuous input (77. Refusal to respond, 88. Not applicable, 99. Don’t know)\nsmb_13z1: Heated tobacco products. Smoking amount of occasional smokers continuous input (777. Refusal to respond, 888. Not applicable, 999. Don’t know)\nsma_08z1: Lifetime use of nicotine-containing liquid e-cigarettes\n\nYes\nNo\nRefusal to respond\nNot applicable\nDon’t know\n\nsma_11z2: Current use of nicotine-containing liquid e-cigarettes\ncontinuous input (xx) days per month. 77,88,99 (Refusal to respond, Not applicable)\nsma_12z2: Another cigarette for life. Whether you have experience using it or not\n\nUsed within the last month\nUsed in the past, but do not use currently\nNever used\nRefused to answer\nNot applicable\nDon’t know\n\nsmd_02z3: Whether an attempt to quit smoking has been made\n\nYes\nNo\nRefusal to respond\nNot applicable\nDon’t know\n\nsmd_01z3: Smoking Cessation Plans of Current Smokers\n\nCurrently have no intention to quit smoking\nPlan to quit smoking Within the next 6 months\nPlan to quit smoking within the next month\nCurrently in the process of quitting smoking, for a duration of less than 6 months\nRefused to answer\nNot applicable\nDon’t know\n\nsmc_08z2: Indoor home environment. Exposure to secondhand smoke\n\nYes\nNo\nRefuse to answer\nDon’t know\n\nsmc_09z2: Experience with secondhand smoke in the home\n\nYes\nNo\nRefused to answer\nNot applicable\nDon’t know\n\nsmc_10z2: Experience with secondhand smoke in the workplace\n\nYes\nNo\nNot employed (not working)\nRefused to answer\nDon’t know\n\nsmc_07z3: Experience of secondhand smoke exposure (Indoors) Public places\n\nYes\nNo\nRefused to answer\nDon’t know\n\nsmc_07z4: Experience of secondhand smoke exposure (Outdoors) Public spaces\n\nYes\nNo\nRefused to answer\nDon’t know\n\nsmd_08z1: Awareness of No Smoking Area\n\nKnows the designated fact and specific\nKnows the designated fact, but Does not know specifically which area\nDoes not know the designated\nRefused to answer\nDon’t know\n\n\n\n7.6.2 Alcohol\ndra_01z1: Lifetime alcohol consumption status\n\nYes\nNo\nRefused to answer\nDon’t know\n\ndrb_01z3: Annual frequency of alcohol consumption\n\nHave not drunk at all in the past year\nLess than once a month\nAbout once a month\nAbout 2–4 times a month\nAbout 2–3 times a week\n4 or more times a week\nRefusal to respond\nNot applicable\nDon’t know\n\ndrb_03z1: Amount of alcohol consumed per serving\n\n1~2 cups\n3~4 cups\n5~6 cups\n7~9 cups\n10 or more cups\nRefusal to respond\nNot applicable\nDon’t know\n\ndrb_16z1: In 10 or more cups group, consumption of 10 or more drinks. How many cups\ncontinuous input 77. Refusal to respond 88. Not applicable 99. Don’t know\ndrb_04z1: Monthly binge drinking experience (Male)\n\nLess than once a month\nNever\nAbout once a month\nAbout once a week\nAlmost every day\nRefused to respond\nNot applicable\nDon’t know\n\ndrb_05z1: Monthly binge drinking experience (Male)\n\nLess than once a month\nNever\nAbout once a month\nAbout once a week\nAlmost every day\nRefused to respond\nNot applicable\nDon’t know\n\ndrg_01z3: Whether there are plans to reduce or stop alcohol consumption?\n\nCurrently, I have no intention of cutting down on or abstaining from alcohol.\nI plan to cut down on or abstain from alcohol within the next 6 months.\nI plan to cut down on or abstain from alcohol within the next month.\nI am currently cutting down on or abstaining from alcohol, and have been doing so for less than 6 months.\nI am currently cutting down on or abstaining from alcohol, and have been doing so for 6 months or longer.\nRefused to answer\nNot applicable\nDon’t know\n\ndre_03z1: Experience with promotion regarding the prevention of alcohol-related harm or moderation\n\nYes\nNo\nRefusal to respond\nDon’t know\n\ndre_04z1: Experience with education on preventing alcohol-related harm or moderation\n\nYes\nNo\nRefusal to respond\nDon’t know\n\n\n\n7.6.3 Physical activities\npha_04z1: Days of vigorous physical activity\ncontinuous input (days)\npha_05z1: Duration of vigorous physical activity (hours)\ncontinuous input (hours)\npha_06z1: Duration of vigorous physical activity (minutes)\ncontinuous input (mins)\npha_07z1: Days of moderate-intensity physical activity\ncontinuous input (days)\npha_08z1: Duration of moderate-intensity physical activity (hours)\ncontinuous input (hours)\npha_09z1: Duration of moderate-intensity physical activity (mins)\ncontinuous input (mins)\nphb_01z1: Number of days spent walking\ncontinuous input (days)\nphb_02z1: Time spent walking (hours)\ncontinuous input (hours)\nphb_03z1: Time spent walking (mins)\ncontinuous input (mins)\npha_11z1: Number of days for strength training\n\nNot at all\n1 day\n2 days\n3 days\n4 days\n5 days or more\nRefused to answer\nDon’t know\n\n\n\n7.6.4 Obesity and Weight Management\noba_02z1: Height (cm)\noba_03z1: Weigh (kg)",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>CHS preprocessing</span>"
+    ]
+  },
+  {
+    "objectID": "CHS_preprocessing.html#illness-experience",
+    "href": "CHS_preprocessing.html#illness-experience",
+    "title": "7  CHS preprocessing",
+    "section": "7.7 Illness experience",
+    "text": "7.7 Illness experience\n\n7.7.1 Hypertension\nhya_19z1: Awareness of blood pressure levels\n\nYes\nNo\nRefuse to answer\nDon’t know\n\nhya_04z1: Whether or not you have ever been diagnosed with high blood pressure\n\nYes\nNo\nRefuse to answer\nDon’t know\n\nhya_14c2: Blood Pressure Management: Non-Pharmacological Therapies\n\nYes\nNo\nRefused to answer\nNot applicable\nDon’t know\n\nhya_14a2: Blood Pressure Management and Treatment_Taking Blood Pressure Medication\n\nYes\nNo\nRefused to answer\nNot applicable\nDon’t know\n\nhya_14b2: Blood Pressure Management and Treatment _ Duration of Blood Pressure Medication Use\ncontinuous variables (days)\nhya_10z1: Completion of hypertension management education\n\nYes\nNo\nRefused to answer\nNot applicable\nDon’t know\n\nhya_11a2: Hypertension Management Education Venue_Clinics and Hospitals\n\nYes\nNo\nRefused to answer\nNot applicable\nDon’t know\n\nhya_11c2: Hypertension Management Education Venue_Public Health Center\n\nYes\nNo\nRefused to answer\nNot applicable\nDon’t know\n\nhya_11d2: Hypertension Management Education Location_Others\n\nYes\nNo\nRefused to answer\nNot applicable\nDon’t know\n\n\n\n7.7.2 Diabetes\ndia_19z1: Awareness of blood sugar levels\n\n\n7.7.3 Osteoporosis",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>CHS preprocessing</span>"
+    ]
+  },
+  {
+    "objectID": "CHS_preprocessing.html#activity-limitation-and-quality-of-life",
+    "href": "CHS_preprocessing.html#activity-limitation-and-quality-of-life",
+    "title": "7  CHS preprocessing",
+    "section": "7.8 Activity Limitation and Quality of Life",
+    "text": "7.8 Activity Limitation and Quality of Life",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>CHS preprocessing</span>"
+    ]
+  },
+  {
+    "objectID": "CHS_preprocessing.html#education-and-economic-activities",
+    "href": "CHS_preprocessing.html#education-and-economic-activities",
+    "title": "7  CHS preprocessing",
+    "section": "7.9 Education and economic activities",
+    "text": "7.9 Education and economic activities\nsob_01z1: Education Level\n\nNo Education\nSeodang/Classical Chinese\nElementary School\nMiddle School\nHigh School\n2-Year/3-Year College\n4-Year University\nGraduate School or Higher\nRefusal to Respond\nDon’t know\n\nsob_02z1: Graduation status\n\nGraduation\nCompletion\nDropout\nEnrolled/On Leave\nRefused to answer\nNot applicable\nUnknown\n\nsoa_01z1: Economic activity status\n\nYes\nNo\nRefusal to respond\nUnknown\n\nsoa_06z2: Occupational Classification (Reclassification)\n\nManagers\nProfessionals and related workers\nClerical workers\nService workers\nSales workers\nAgricultural, forestry, and fishery workers\nCraft and related trades workers\nPlant and machine operators and assemblers\nElementary occupations\nMilitary personnel (career military)\nRefused to answer\nNot applicable\nDon’t know\n\nsoa_07z1: Employment status\n\nEmployers and Self-Employed\nWage Earners\nUnpaid Family Workers\nRefusal to Respond\nNot Applicable\nUnknown\n\nsod_02z3: Marital status\n\nHaves a spouse and lives together\nHaves a spouse but does not live together\nNo spouse due to spouse’s death\nNo spouse due to divorce\nNo spouse due to being single\nRefused to answer\nUnknown",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>CHS preprocessing</span>"
+    ]
   }
 ]

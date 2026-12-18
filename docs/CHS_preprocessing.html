@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -74,14 +74,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="./research_plan.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-8575377b15774f46c10fa1d7752ca172.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -113,17 +114,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 </head>
 
-<body class="nav-sidebar floating quarto-light">
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./CHS_preprocessing.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">CHS preprocessing</span></a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./CHS_preprocessing.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">CHS preprocessing</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -134,7 +135,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
       <a href="./">National Survey on Cancer Prevention Awareness and Practice 2025</a> 
@@ -195,17 +196,35 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
   <li><a href="#library" id="toc-library" class="nav-link active" data-scroll-target="#library"><span class="header-section-number">7.1</span> Library</a></li>
   <li><a href="#data-importation" id="toc-data-importation" class="nav-link" data-scroll-target="#data-importation"><span class="header-section-number">7.2</span> Data importation</a></li>
+  <li><a href="#basic-information" id="toc-basic-information" class="nav-link" data-scroll-target="#basic-information"><span class="header-section-number">7.3</span> Basic information</a></li>
+  <li><a href="#household-survey" id="toc-household-survey" class="nav-link" data-scroll-target="#household-survey"><span class="header-section-number">7.4</span> Household survey</a></li>
+  <li><a href="#subjective-health-status" id="toc-subjective-health-status" class="nav-link" data-scroll-target="#subjective-health-status"><span class="header-section-number">7.5</span> Subjective health status</a></li>
+  <li><a href="#health-behaviors" id="toc-health-behaviors" class="nav-link" data-scroll-target="#health-behaviors"><span class="header-section-number">7.6</span> Health behaviors</a>
+  <ul class="collapse">
+  <li><a href="#smoking" id="toc-smoking" class="nav-link" data-scroll-target="#smoking"><span class="header-section-number">7.6.1</span> Smoking</a></li>
+  <li><a href="#alcohol" id="toc-alcohol" class="nav-link" data-scroll-target="#alcohol"><span class="header-section-number">7.6.2</span> Alcohol</a></li>
+  <li><a href="#physical-activities" id="toc-physical-activities" class="nav-link" data-scroll-target="#physical-activities"><span class="header-section-number">7.6.3</span> Physical activities</a></li>
+  <li><a href="#obesity-and-weight-management" id="toc-obesity-and-weight-management" class="nav-link" data-scroll-target="#obesity-and-weight-management"><span class="header-section-number">7.6.4</span> Obesity and Weight Management</a></li>
+  </ul></li>
+  <li><a href="#illness-experience" id="toc-illness-experience" class="nav-link" data-scroll-target="#illness-experience"><span class="header-section-number">7.7</span> Illness experience</a>
+  <ul class="collapse">
+  <li><a href="#hypertension" id="toc-hypertension" class="nav-link" data-scroll-target="#hypertension"><span class="header-section-number">7.7.1</span> Hypertension</a></li>
+  <li><a href="#diabetes" id="toc-diabetes" class="nav-link" data-scroll-target="#diabetes"><span class="header-section-number">7.7.2</span> Diabetes</a></li>
+  <li><a href="#osteoporosis" id="toc-osteoporosis" class="nav-link" data-scroll-target="#osteoporosis"><span class="header-section-number">7.7.3</span> Osteoporosis</a></li>
+  </ul></li>
+  <li><a href="#activity-limitation-and-quality-of-life" id="toc-activity-limitation-and-quality-of-life" class="nav-link" data-scroll-target="#activity-limitation-and-quality-of-life"><span class="header-section-number">7.8</span> Activity Limitation and Quality of Life</a></li>
+  <li><a href="#education-and-economic-activities" id="toc-education-and-economic-activities" class="nav-link" data-scroll-target="#education-and-economic-activities"><span class="header-section-number">7.9</span> Education and economic activities</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -259,6 +278,563 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>df <span class="ot">&lt;-</span> <span class="fu">read_sas</span>(<span class="st">"../data/CHS/chs25_all.sas7bdat"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
+</section>
+<section id="basic-information" class="level2" data-number="7.3">
+<h2 data-number="7.3" class="anchored" data-anchor-id="basic-information"><span class="header-section-number">7.3</span> Basic information</h2>
+<p>EXAMIN_YEAR: Survey Year</p>
+<p>exmprs_no: Subject Number</p>
+<p>age: 19-100 years</p>
+<p>sex: 1 male, 2 female</p>
+<p>ctprvn_code:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Code</th>
+<th>Korean</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>11</td>
+<td>서울</td>
+<td>Seoul</td>
+</tr>
+<tr class="even">
+<td>26</td>
+<td>부산</td>
+<td>Busan</td>
+</tr>
+<tr class="odd">
+<td>27</td>
+<td>대구</td>
+<td>Daegu</td>
+</tr>
+<tr class="even">
+<td>28</td>
+<td>인천</td>
+<td>Incheon</td>
+</tr>
+<tr class="odd">
+<td>29</td>
+<td>광주</td>
+<td>Gwangju</td>
+</tr>
+<tr class="even">
+<td>30</td>
+<td>대전</td>
+<td>Daejeon</td>
+</tr>
+<tr class="odd">
+<td>31</td>
+<td>울산</td>
+<td>Ulsan</td>
+</tr>
+<tr class="even">
+<td>36</td>
+<td>세종</td>
+<td>Sejong</td>
+</tr>
+<tr class="odd">
+<td>41</td>
+<td>경기</td>
+<td>Gyeonggi</td>
+</tr>
+<tr class="even">
+<td>42</td>
+<td>강원</td>
+<td>Gangwon</td>
+</tr>
+<tr class="odd">
+<td>43</td>
+<td>충북</td>
+<td>Chungbuk (North Chungcheong)</td>
+</tr>
+<tr class="even">
+<td>44</td>
+<td>충남</td>
+<td>Chungnam (South Chungcheong)</td>
+</tr>
+<tr class="odd">
+<td>45</td>
+<td>전북</td>
+<td>Jeonbuk (North Jeolla)</td>
+</tr>
+<tr class="even">
+<td>46</td>
+<td>전남</td>
+<td>Jeonnam (South Jeolla)</td>
+</tr>
+<tr class="odd">
+<td>47</td>
+<td>경북</td>
+<td>Gyeongbuk (North Gyeongsang)</td>
+</tr>
+<tr class="even">
+<td>48</td>
+<td>경남</td>
+<td>Gyeongnam (South Gyeongsang)</td>
+</tr>
+<tr class="odd">
+<td>50</td>
+<td>제주</td>
+<td>Jeju</td>
+</tr>
+</tbody>
+</table>
+<p>pbhlth_code: Public Health Center Number (in excel file)</p>
+<p>spot_no: Sample Site Number</p>
+<p>hshld_code: household code</p>
+<p>mbhld_code: Household Member Number</p>
+<p>dong_ty_code: (1: Dong, 2: Eup Myeon)</p>
+<p>house_ty_code: Housing Type (1: Residential house, 2: apartment)</p>
+<p>signgu_code: The first 5 digits of an administrative agency code, representing the province/city and the city/county/district.</p>
+<p>kstrata: Stratification variable (Variance estimation strata defined based on housing type within each <em>dong/eup/myeon</em> (neighborhood/town/township))</p>
+<p>wt_h: Household Survey Weights</p>
+<p>wt_p: Individual Survey Weights (Individual weights adjusted based on the population structure by gender and age (using resident registration population data))</p>
+</section>
+<section id="household-survey" class="level2" data-number="7.4">
+<h2 data-number="7.4" class="anchored" data-anchor-id="household-survey"><span class="header-section-number">7.4</span> Household survey</h2>
+<p>mbhld_co: Number of household members (total)</p>
+<p>reside_adult_co: Number of household members (Aged 19 or older)</p>
+<p>fma_19z3: Household Type (Household Composition Code. 77. Refused to answer, 99. Don’t know)</p>
+<p>fma_12z1: total income of your household over the past year (1: year, 2: month) fma_13z1: Household Income_(Year) Amount (x10000 won) (77777. Refused to answer, 99999. Don’t know) fma_14z1: Household Income_(Month) Amount (x10000 won) (77777. Refused to answer, 99999. Don’t know)</p>
+<p>fma_24z2: categorical of total income</p>
+<p>1: Less than 500,000 KRW</p>
+<p>2: 500,000–1,000,000 KRW</p>
+<p>3: 1,000,000–2,000,000 KRW</p>
+<p>4: 2,000,000–3,000,000 KRW</p>
+<p>5: 3,000,000–4,000,000 KRW</p>
+<p>6: 4,000,000–5,000,000 KRW</p>
+<p>7: 5,000,000–6,000,000 KRW</p>
+<p>8: 6,000,000 KRW or more</p>
+<p>77,88,99 (Refusal to respond, Not applicable)</p>
+<p>nue_01z1: Furniture and Food Products Safety Status</p>
+<ol type="1">
+<li><p>I was able to eat a sufficient amount and a variety of food.</p></li>
+<li><p>I was able to eat a sufficient amount of food, but I could not eat a variety of food.</p></li>
+<li><p>Sometimes there was not enough food.</p></li>
+<li><p>Often there was not enough food.</p></li>
+</ol>
+<p>7.9 (Refusal to respond)</p>
+<p>fma_27z1-fma34z1 (dementia related variables)</p>
+</section>
+<section id="subjective-health-status" class="level2" data-number="7.5">
+<h2 data-number="7.5" class="anchored" data-anchor-id="subjective-health-status"><span class="header-section-number">7.5</span> Subjective health status</h2>
+<p>qoa_01z1: Subjective health status</p>
+<ol type="1">
+<li>Very good</li>
+<li>Good</li>
+<li>Average</li>
+<li>Bad</li>
+<li>Very bad</li>
+<li>Refused to answer</li>
+<li>Don’t know</li>
+</ol>
+</section>
+<section id="health-behaviors" class="level2" data-number="7.6">
+<h2 data-number="7.6" class="anchored" data-anchor-id="health-behaviors"><span class="header-section-number">7.6</span> Health behaviors</h2>
+<section id="smoking" class="level3" data-number="7.6.1">
+<h3 data-number="7.6.1" class="anchored" data-anchor-id="smoking"><span class="header-section-number">7.6.1</span> Smoking</h3>
+<p>smf_01z1: Lifetime experience using tobacco products</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refuse to answer</li>
+<li>Don’t know</li>
+</ol>
+<p>sma_01z1: Lifetime smoking status</p>
+<ol type="1">
+<li>Less than 5 packs (100 cigarettes)</li>
+<li>5 packs (100 cigarettes) or more</li>
+<li>Never smoked</li>
+<li>Refused to answer</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>sma_03z2: Current smoking status</p>
+<ol type="1">
+<li>Smoke every day</li>
+<li>Smoke occasionally</li>
+<li>Used to smoke in the past, but do not smoke now</li>
+<li>Refuse to answer</li>
+<li>Not applicable<br>
+</li>
+<li>Don’t know</li>
+</ol>
+<p>smb_01z1: Average daily consumption by daily smokers continuous input(777. Refusal to respond, 888. Not applicable, 999. Don’t know)</p>
+<p>smb_02z1: Number of smoking days for occasional smokers continuous input (77. Refusal to respond, 88. Not applicable, 99. Don’t know)</p>
+<p>smb_03z1: Smoking volume of occasional smokers (conventional cigarettes) continuous input (777. Refusal to respond, 888. Not applicable, 999. Don’t know)</p>
+<p>sma_36z1: Cigarette-type electronic cigarettes Lifetime smoking status</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refusal to respond</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>sma_37z1: Heated tobacco products. Current smoking status</p>
+<ol type="1">
+<li>Smoke every day</li>
+<li>Smoke occasionally</li>
+<li>I used to smoke, but I do not smoke now.</li>
+<li>Refused to answer</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>smb_11z1: Heated tobacco products. Average daily cigarette consumption among daily smokers continuous input(777. Refusal to respond, 888. Not applicable, 999. Don’t know)</p>
+<p>smb_12z1: Heated tobacco products, Number of smoking days among occasional smokers continuous input (77. Refusal to respond, 88. Not applicable, 99. Don’t know)</p>
+<p>smb_13z1: Heated tobacco products. Smoking amount of occasional smokers continuous input (777. Refusal to respond, 888. Not applicable, 999. Don’t know)</p>
+<p>sma_08z1: Lifetime use of nicotine-containing liquid e-cigarettes</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refusal to respond</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>sma_11z2: Current use of nicotine-containing liquid e-cigarettes</p>
+<p>continuous input (xx) days per month. 77,88,99 (Refusal to respond, Not applicable)</p>
+<p>sma_12z2: Another cigarette for life. Whether you have experience using it or not</p>
+<ol type="1">
+<li>Used within the last month</li>
+<li>Used in the past, but do not use currently</li>
+<li>Never used</li>
+<li>Refused to answer</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>smd_02z3: Whether an attempt to quit smoking has been made</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refusal to respond</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>smd_01z3: Smoking Cessation Plans of Current Smokers</p>
+<ol type="1">
+<li>Currently have no intention to quit smoking</li>
+<li>Plan to quit smoking Within the next 6 months</li>
+<li>Plan to quit smoking within the next month</li>
+<li>Currently in the process of quitting smoking, for a duration of less than 6 months</li>
+<li>Refused to answer</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>smc_08z2: Indoor home environment. Exposure to secondhand smoke</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refuse to answer</li>
+<li>Don’t know</li>
+</ol>
+<p>smc_09z2: Experience with secondhand smoke in the home</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refused to answer</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>smc_10z2: Experience with secondhand smoke in the workplace</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Not employed (not working)</li>
+<li>Refused to answer</li>
+<li>Don’t know</li>
+</ol>
+<p>smc_07z3: Experience of secondhand smoke exposure (Indoors) Public places</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refused to answer</li>
+<li>Don’t know</li>
+</ol>
+<p>smc_07z4: Experience of secondhand smoke exposure (Outdoors) Public spaces</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refused to answer</li>
+<li>Don’t know</li>
+</ol>
+<p>smd_08z1: Awareness of No Smoking Area</p>
+<ol type="1">
+<li>Knows the designated fact and specific</li>
+<li>Knows the designated fact, but Does not know specifically which area</li>
+<li>Does not know the designated</li>
+<li>Refused to answer</li>
+<li>Don’t know</li>
+</ol>
+</section>
+<section id="alcohol" class="level3" data-number="7.6.2">
+<h3 data-number="7.6.2" class="anchored" data-anchor-id="alcohol"><span class="header-section-number">7.6.2</span> Alcohol</h3>
+<p>dra_01z1: Lifetime alcohol consumption status</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refused to answer</li>
+<li>Don’t know</li>
+</ol>
+<p>drb_01z3: Annual frequency of alcohol consumption</p>
+<ol type="1">
+<li>Have not drunk at all in the past year</li>
+<li>Less than once a month</li>
+<li>About once a month</li>
+<li>About 2–4 times a month</li>
+<li>About 2–3 times a week</li>
+<li>4 or more times a week</li>
+<li>Refusal to respond</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>drb_03z1: Amount of alcohol consumed per serving</p>
+<ol type="1">
+<li>1~2 cups</li>
+<li>3~4 cups</li>
+<li>5~6 cups</li>
+<li>7~9 cups</li>
+<li>10 or more cups</li>
+<li>Refusal to respond</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>drb_16z1: In 10 or more cups group, consumption of 10 or more drinks. How many cups</p>
+<p>continuous input 77. Refusal to respond 88. Not applicable 99. Don’t know</p>
+<p>drb_04z1: Monthly binge drinking experience (Male)</p>
+<ol type="1">
+<li>Less than once a month</li>
+<li>Never</li>
+<li>About once a month</li>
+<li>About once a week</li>
+<li>Almost every day</li>
+<li>Refused to respond</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>drb_05z1: Monthly binge drinking experience (Male)</p>
+<ol type="1">
+<li>Less than once a month</li>
+<li>Never</li>
+<li>About once a month</li>
+<li>About once a week</li>
+<li>Almost every day</li>
+<li>Refused to respond</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>drg_01z3: Whether there are plans to reduce or stop alcohol consumption?</p>
+<ol type="1">
+<li>Currently, I have no intention of cutting down on or abstaining from alcohol.</li>
+<li>I plan to cut down on or abstain from alcohol within the next 6 months.</li>
+<li>I plan to cut down on or abstain from alcohol within the next month.</li>
+<li>I am currently cutting down on or abstaining from alcohol, and have been doing so for less than 6 months.</li>
+<li>I am currently cutting down on or abstaining from alcohol, and have been doing so for 6 months or longer.</li>
+<li>Refused to answer</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>dre_03z1: Experience with promotion regarding the prevention of alcohol-related harm or moderation</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refusal to respond</li>
+<li>Don’t know</li>
+</ol>
+<p>dre_04z1: Experience with education on preventing alcohol-related harm or moderation</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refusal to respond</li>
+<li>Don’t know</li>
+</ol>
+</section>
+<section id="physical-activities" class="level3" data-number="7.6.3">
+<h3 data-number="7.6.3" class="anchored" data-anchor-id="physical-activities"><span class="header-section-number">7.6.3</span> Physical activities</h3>
+<p>pha_04z1: Days of vigorous physical activity</p>
+<p>continuous input (days)</p>
+<p>pha_05z1: Duration of vigorous physical activity (hours)</p>
+<p>continuous input (hours)</p>
+<p>pha_06z1: Duration of vigorous physical activity (minutes)</p>
+<p>continuous input (mins)</p>
+<p>pha_07z1: Days of moderate-intensity physical activity</p>
+<p>continuous input (days)</p>
+<p>pha_08z1: Duration of moderate-intensity physical activity (hours)</p>
+<p>continuous input (hours)</p>
+<p>pha_09z1: Duration of moderate-intensity physical activity (mins)</p>
+<p>continuous input (mins)</p>
+<p>phb_01z1: Number of days spent walking</p>
+<p>continuous input (days)</p>
+<p>phb_02z1: Time spent walking (hours)</p>
+<p>continuous input (hours)</p>
+<p>phb_03z1: Time spent walking (mins)</p>
+<p>continuous input (mins)</p>
+<p>pha_11z1: Number of days for strength training</p>
+<ol type="1">
+<li>Not at all</li>
+<li>1 day</li>
+<li>2 days</li>
+<li>3 days</li>
+<li>4 days</li>
+<li>5 days or more</li>
+<li>Refused to answer</li>
+<li>Don’t know</li>
+</ol>
+</section>
+<section id="obesity-and-weight-management" class="level3" data-number="7.6.4">
+<h3 data-number="7.6.4" class="anchored" data-anchor-id="obesity-and-weight-management"><span class="header-section-number">7.6.4</span> Obesity and Weight Management</h3>
+<p>oba_02z1: Height (cm)</p>
+<p>oba_03z1: Weigh (kg)</p>
+</section>
+</section>
+<section id="illness-experience" class="level2" data-number="7.7">
+<h2 data-number="7.7" class="anchored" data-anchor-id="illness-experience"><span class="header-section-number">7.7</span> Illness experience</h2>
+<section id="hypertension" class="level3" data-number="7.7.1">
+<h3 data-number="7.7.1" class="anchored" data-anchor-id="hypertension"><span class="header-section-number">7.7.1</span> Hypertension</h3>
+<p>hya_19z1: Awareness of blood pressure levels</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refuse to answer</li>
+<li>Don’t know</li>
+</ol>
+<p>hya_04z1: Whether or not you have ever been diagnosed with high blood pressure</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refuse to answer</li>
+<li>Don’t know</li>
+</ol>
+<p>hya_14c2: Blood Pressure Management: Non-Pharmacological Therapies</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refused to answer</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>hya_14a2: Blood Pressure Management and Treatment_Taking Blood Pressure Medication</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refused to answer</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>hya_14b2: Blood Pressure Management and Treatment _ Duration of Blood Pressure Medication Use</p>
+<p>continuous variables (days)</p>
+<p>hya_10z1: Completion of hypertension management education</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refused to answer</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>hya_11a2: Hypertension Management Education Venue_Clinics and Hospitals</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refused to answer</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>hya_11c2: Hypertension Management Education Venue_Public Health Center</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refused to answer</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>hya_11d2: Hypertension Management Education Location_Others</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refused to answer</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+</section>
+<section id="diabetes" class="level3" data-number="7.7.2">
+<h3 data-number="7.7.2" class="anchored" data-anchor-id="diabetes"><span class="header-section-number">7.7.2</span> Diabetes</h3>
+<p>dia_19z1: Awareness of blood sugar levels</p>
+</section>
+<section id="osteoporosis" class="level3" data-number="7.7.3">
+<h3 data-number="7.7.3" class="anchored" data-anchor-id="osteoporosis"><span class="header-section-number">7.7.3</span> Osteoporosis</h3>
+</section>
+</section>
+<section id="activity-limitation-and-quality-of-life" class="level2" data-number="7.8">
+<h2 data-number="7.8" class="anchored" data-anchor-id="activity-limitation-and-quality-of-life"><span class="header-section-number">7.8</span> Activity Limitation and Quality of Life</h2>
+</section>
+<section id="education-and-economic-activities" class="level2" data-number="7.9">
+<h2 data-number="7.9" class="anchored" data-anchor-id="education-and-economic-activities"><span class="header-section-number">7.9</span> Education and economic activities</h2>
+<p>sob_01z1: Education Level</p>
+<ol type="1">
+<li>No Education</li>
+<li>Seodang/Classical Chinese</li>
+<li>Elementary School</li>
+<li>Middle School</li>
+<li>High School</li>
+<li>2-Year/3-Year College</li>
+<li>4-Year University</li>
+<li>Graduate School or Higher</li>
+<li>Refusal to Respond</li>
+<li>Don’t know</li>
+</ol>
+<p>sob_02z1: Graduation status</p>
+<ol type="1">
+<li>Graduation</li>
+<li>Completion</li>
+<li>Dropout</li>
+<li>Enrolled/On Leave</li>
+<li>Refused to answer</li>
+<li>Not applicable</li>
+<li>Unknown</li>
+</ol>
+<p>soa_01z1: Economic activity status</p>
+<ol type="1">
+<li>Yes</li>
+<li>No</li>
+<li>Refusal to respond</li>
+<li>Unknown</li>
+</ol>
+<p>soa_06z2: Occupational Classification (Reclassification)</p>
+<ol type="1">
+<li>Managers</li>
+<li>Professionals and related workers</li>
+<li>Clerical workers</li>
+<li>Service workers</li>
+<li>Sales workers</li>
+<li>Agricultural, forestry, and fishery workers</li>
+<li>Craft and related trades workers</li>
+<li>Plant and machine operators and assemblers</li>
+<li>Elementary occupations</li>
+<li>Military personnel (career military)</li>
+<li>Refused to answer</li>
+<li>Not applicable</li>
+<li>Don’t know</li>
+</ol>
+<p>soa_07z1: Employment status</p>
+<ol type="1">
+<li>Employers and Self-Employed</li>
+<li>Wage Earners</li>
+<li>Unpaid Family Workers</li>
+<li>Refusal to Respond</li>
+<li>Not Applicable</li>
+<li>Unknown</li>
+</ol>
+<p>sod_02z3: Marital status</p>
+<ol type="1">
+<li>Haves a spouse and lives together</li>
+<li>Haves a spouse but does not live together</li>
+<li>No spouse due to spouse’s death</li>
+<li>No spouse due to divorce</li>
+<li>No spouse due to being single</li>
+<li>Refused to answer</li>
+<li>Unknown</li>
+</ol>
 
 
 </section>
@@ -342,7 +918,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -351,8 +928,69 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -366,6 +1004,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -528,44 +1167,54 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -664,7 +1313,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     }
   });
   </script>
-<nav class="page-navigation">
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
       <a href="./research_plan.html" class="pagination-link" aria-label="Research plan">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Research plan</span></span>
