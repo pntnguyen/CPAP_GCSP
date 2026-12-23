@@ -1,0 +1,118 @@
+---
+bibliography: references.bib
+---
+
+# Research plan
+
+The Impact of community deprivation on intention to quit smoking among Korean smokers: a multilevel analysis of the Korea Community Health Survey, 2021–2025
+
+## Research question
+
+Is community-level deprivation associated with intention to quit smoking among Korean smokers, after accounting for individual-level characteristics?
+
+## Variables definition
+
+### Korean smokers: cigarettes, heated tobacco products, e-cigarettes.
+
+- cigarettes smokers: those who reported daily or intermittent smoking were considered current smokers. sma_03z2-Do you currently smoke regular cigarettes?
+
+  - Yes: 1. Smoke every day, 2. Smoke occasionally
+
+  - No: 3. Used to smoke in the past, but do not smoke now)
+
+- htp smokers. sma_37z1-Do you currently use heated tobacco products (such as IQOS, glo, lil, etc.)?
+
+  - Yes: 1. Smoke every day. 2. Smoke occasionally
+
+  - No: 3. I used to smoke, but I do not smoke now.
+
+- e-cigarettes: sma_08z1-Lifetime use of nicotine-containing liquid e-cigarettes
+
+  - 1: Yes
+
+  - 2: No
+
+### Intention to quit smoking
+
+smd_01z4: Do you plan to quit smoking in the future?
+
+- Have plan: 2. Plan to quit smoking Within the next 6 months, 3. Plan to quit smoking within the next month.[@park2025]
+
+- No: 1. Currently have no intention to quit smoking
+
+### Community deprivation index:
+
+measure of the influence of socioeconomic status at the regional level (district level. Gu/gun/si). Has 9 indicators
+
+- Economic deprivation (low socioeconomic level, poor quality of housing, low educational level and the number of elder people)
+
+- Social deprivation (not owning a car, the portion of divorced or bereaved, the number of one-person households, female householder, and not living in an apartment)
+
+=\> 2025 Population and Housing Census (Register-based Census). [KOSIS](https://kosis.kr/statHtml/statHtml.do?sso=ok&returnurl=https%3A%2F%2Fkosis.kr%3A443%2FstatHtml%2FstatHtml.do%3Flist_id%3DA11_2015_1_10_10%26obj_var_id%3D%26seqNo%3D%26tblId%3DDT_1IN1502%26vw_cd%3DMT_ZTITLE%26orgId%3D101%26path%3D%252FstatisticsList%252FstatisticsListIndex.do%26conn_path%3DMT_ZTITLE%26itm_id%3D%26lang_mode%3Dko%26scrId%3D%26){target="_blank"}
+
+Each variable was calculated at the municipal level of Si (city), Gun (county) and Gu (borough) using z-scores and all the values were combined.15 Then we categorised the index into four quartiles: Q1 (lowest level of community deprivation), Q4 (highest level of community deprivation).
+
+=\> [@jang2021] can calculate so I assume me too.
+
+### Potential confounding variables
+
+Sex, age, marital status, occupation category, educational level, income quintiles. Followed [@jang2021a]
+
+- sex: 1 male - Reference group, 2 female
+
+- age: 19-100 years
+
+  - age group: 19–29 - Reference group, 30–39, 40–49, 50–59, ≥60
+
+- marital status: (sod_02z3-Marital status)
+
+  - Living with spouse (1. Haves a spouse and lives together) - Reference group
+
+  - Living withou spouse (2. Haves a spouse but does not live together, 3. No spouse due to spouse's death, 4. No spouse due to divorce, 5. No spouse due to being single)
+
+- Occupational categories: occupation was categorised according to the Korean version of the Standard Classification of Occupations, based on the International Standard Classification of Occupations by the International Labour Organization. (soa_06z2-Occupational Classification)
+
+  - white (office work) - Reference group
+
+  - pink (sales and service)
+
+  - blue (agriculture, forestry, fishery and armed forces)
+
+  - inoccupation (those with no jobs, housewives and students)
+
+- Educational level: (sob_01z1-Education Level)
+
+  - Middle school or less - Reference group
+  
+  - High school 
+  
+  - College or over
+
+- income quintiles: dividing the total household income by the number of family members aged > 19 years (mbhld_co-Number of household members. fma_13z1-Household Income_(Year))
+
+  - the first quintile (bottom quintile): 0-20% of income
+  
+  - the second quintile: 20-40% of income
+  
+  - the third quintile: 40-60% of income
+  
+  - the fourth quintile: 60-80% of income
+  
+  - the  fifth quintile (top quintile): 80-100% of income
+
+## Statistical analysis
+
+Two levels: individuals level and districts level
+
+Model 1: null model
+
+-  did not include any variables. This model was used to calculate the intraclass correlation coefficient (ICC) which measures how much variation in the outcome variable remains between level-two units
+
+Model 2: included model 1 and the variables at the individual level
+
+- The results of this model indicated the relationship between the individual variables and the outcome
+
+Model 3: it included model 2 and variables at the community level. The results of this model indicated the
+relationship between the community variables and the outcome. 
+
+# Reference
