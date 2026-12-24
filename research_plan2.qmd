@@ -88,7 +88,7 @@ Sex, age, marital status, occupation category, educational level, income quintil
 
   - College or over
 
-- income quintiles: dividing the total household income by the number of family members aged \> 19 years (mbhld_co-Number of household members. fma_13z1-Household Income\_(Year))
+- income quintiles: dividing the total household income by the number of family members aged \> 19 years (mbhld_co-Number of household members. fma_13z1-Household Income\_(Year)). [@nguyen2024]
 
   - the first quintile (bottom quintile): 0-20% of income
 

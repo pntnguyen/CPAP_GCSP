@@ -1,4 +1,4 @@
-# CHS 2025 variables 
+# CHS 2025 variables
 
 ## Basic information
 
@@ -40,7 +40,7 @@ hshld_code: household code
 
 mbhld_code: Household Member Number
 
-dong_ty_code: (1: Dong, 2: Eup Myeon)   
+dong_ty_code: (1: Dong, 2: Eup Myeon)
 
 house_ty_code: Housing Type (1: Residential house, 2: apartment)
 
@@ -60,9 +60,7 @@ reside_adult_co: Number of household members (Aged 19 or older)
 
 fma_19z3: Household Type (Household Composition Code. 77. Refused to answer, 99. Don't know)
 
-fma_12z1: total income of your household over the past year (1: year, 2: month)
-fma_13z1: Household Income_(Year) Amount (x10000 won) (77777. Refused to answer, 99999. Don't know)
-fma_14z1: Household Income_(Month) Amount (x10000 won) (77777. Refused to answer, 99999. Don't know)
+fma_12z1: total income of your household over the past year (1: year, 2: month) fma_13z1: Household Income\_(Year) Amount (x10000 won) (77777. Refused to answer, 99999. Don't know) fma_14z1: Household Income\_(Month) Amount (x10000 won) (77777. Refused to answer, 99999. Don't know)
 
 fma_24z2: categorical of total income
 
@@ -86,13 +84,13 @@ fma_24z2: categorical of total income
 
 nue_01z1: Furniture and Food Products Safety Status
 
-1. I was able to eat a sufficient amount and a variety of food.
+1.  I was able to eat a sufficient amount and a variety of food.
 
-2. I was able to eat a sufficient amount of food, but I could not eat a variety of food.
+2.  I was able to eat a sufficient amount of food, but I could not eat a variety of food.
 
-3. Sometimes there was not enough food.
+3.  Sometimes there was not enough food.
 
-4. Often there was not enough food.
+4.  Often there was not enough food.
 
 7.9 (Refusal to respond)
 
@@ -102,13 +100,13 @@ fma_27z1-fma34z1 (dementia related variables)
 
 qoa_01z1: Subjective health status
 
-1. Very good
-2. Good
-3. Average
-4. Bad
-5. Very bad
-7. Refused to answer
-9. Don't know
+1.  Very good
+2.  Good
+3.  Average
+4.  Bad
+5.  Very bad
+6.  Refused to answer
+7.  Don't know
 
 ## Health behaviors
 
@@ -116,75 +114,71 @@ qoa_01z1: Subjective health status
 
 smf_01z1: Have you ever used tobacco products at any point in your life? (Lifetime experience using tobacco products)
 
-1. Yes
-2. No
-7. Refuse to answer
-9. Don't know
+1.  Yes
+2.  No
+3.  Refuse to answer
+4.  Don't know
 
 sma_01z1: What is the total amount of regular cigarettes (combustible cigarettes) you have smoked throughout your life? (Lifetime smoking status)
 
-1. Less than 5 packs (100 cigarettes)
-2. 5 packs (100 cigarettes) or more
-3. Never smoked
-7. Refused to answer
-8. Not applicable
-9. Don't know
+1.  Less than 5 packs (100 cigarettes)
+2.  5 packs (100 cigarettes) or more
+3.  Never smoked
+4.  Refused to answer
+5.  Not applicable
+6.  Don't know
 
 sma_03z2: Do you currently smoke regular cigarettes? (Current smoking status, during current smokers sma_01z1 = 1 or 2)
 
-1. Smoke every day
-2. Smoke occasionally
-3. Used to smoke in the past, but do not smoke now
-7. Refuse to answer
-8. Not applicable  
-9. Don't know
+1.  Smoke every day
+2.  Smoke occasionally
+3.  Used to smoke in the past, but do not smoke now
+4.  Refuse to answer
+5.  Not applicable\
+6.  Don't know
 
-smb_01z1: Average daily consumption by daily smokers (for those sma_03z2 = 1)
-continuous input(777. Refusal to respond, 888. Not applicable, 999. Don't know)
+smb_01z1: Average daily consumption by daily smokers (for those sma_03z2 = 1) continuous input(777. Refusal to respond, 888. Not applicable, 999. Don't know)
 
-smb_02z1: On how many days during the past month did you smoke regular cigarettes? (Number of smoking days for occasional smokers) (for those sma_03z2 = 2)
-continuous input (77. Refusal to respond, 88. Not applicable, 99. Don't know)
+smb_02z1: On how many days during the past month did you smoke regular cigarettes? (Number of smoking days for occasional smokers) (for those sma_03z2 = 2) continuous input (77. Refusal to respond, 88. Not applicable, 99. Don't know)
 
-smb_03z1: On days when you smoked regular cigarettes (manufactured cigarettes), what was your average daily number of cigarettes smoked? Smoking volume of occasional smokers (conventional cigarettes)
-continuous input (777. Refusal to respond, 888. Not applicable, 999. Don't know)
+smb_03z1: On days when you smoked regular cigarettes (manufactured cigarettes), what was your average daily number of cigarettes smoked? Smoking volume of occasional smokers (conventional cigarettes) continuous input (777. Refusal to respond, 888. Not applicable, 999. Don't know)
 
+sma_36z1: Have you ever used heated tobacco products (such as IQOS, glo, lil, etc.)?
 
-sma_36z1: Have you ever used heated tobacco products (such as IQOS, glo, lil, etc.)? 
-
-1. Yes
-2. No
-7. Refusal to respond
-8. Not applicable
-9. Don't know
+1.  Yes
+2.  No
+3.  Refusal to respond
+4.  Not applicable
+5.  Don't know
 
 sma_37z1: Do you currently use heated tobacco products (such as IQOS, glo, lil, etc.)?
 
-1. Smoke every day
-2. Smoke occasionally
-3. I used to smoke, but I do not smoke now.
-7. Refused to answer
-8. Not applicable
-9. Don't know
+1.  Smoke every day
+2.  Smoke occasionally
+3.  I used to smoke, but I do not smoke now.
+4.  Refused to answer
+5.  Not applicable
+6.  Don't know
 
-smb_11z1: What is the average number of heated tobacco product (e.g., IQOS, glo, lil, etc.) units you consume per day? (for every day smokers sma_37z1 = 1) 
+smb_11z1: What is the average number of heated tobacco product (e.g., IQOS, glo, lil, etc.) units you consume per day? (for every day smokers sma_37z1 = 1)
 
 continuous input(777. Refusal to respond, 888. Not applicable, 999. Don't know)
 
-smb_12z1: On how many **days** during the past month did you use heated tobacco products (such as IQOS, glo, lil, etc.)? (for occasinal smokers sma_37z1 = 2) 
+smb_12z1: On how many **days** during the past month did you use heated tobacco products (such as IQOS, glo, lil, etc.)? (for occasinal smokers sma_37z1 = 2)
 
 continuous input (77. Refusal to respond, 88. Not applicable, 99. Don't know)
 
-smb_13z1: On days when you smoke, what is the average **number of heated tobacco product** (e.g., IQOS, glo, lil, etc.) units you consume? (for occasinal smokers sma_37z1 = 2) 
+smb_13z1: On days when you smoke, what is the average **number of heated tobacco product** (e.g., IQOS, glo, lil, etc.) units you consume? (for occasinal smokers sma_37z1 = 2)
 
 continuous input (777. Refusal to respond, 888. Not applicable, 999. Don't know)
 
 sma_08z1: Lifetime use of nicotine-containing liquid e-cigarettes
 
-1. Yes
-2. No
-7. Refusal to respond
-8. Not applicable
-9. Don't know
+1.  Yes
+2.  No
+3.  Refusal to respond
+4.  Not applicable
+5.  Don't know
 
 sma_11z2: On how many **days** during the past month did you use a nicotine-containing liquid-type electronic cigarette? (for those sma_08z1 = 1)
 
@@ -192,163 +186,160 @@ continuous input (xx) days per month. 77,88,99 (Refusal to respond, Not applicab
 
 sma_12z2: Have you ever used any tobacco products other than conventional cigarettes, heated tobacco products (HTPs), or e-cigarettes (vaping products)—such as oral tobacco (snus), waterpipes (hookah/shisha), cigars, or any other types?
 
-1. Used within the last month
-2. Used in the past, but do not use currently
-3. Never used
-7. Refused to answer
-8. Not applicable
-9. Don't know
+1.  Used within the last month
+2.  Used in the past, but do not use currently
+3.  Never used
+4.  Refused to answer
+5.  Not applicable
+6.  Don't know
 
 #### Attempt to quit
 
 smd_02z3: In the past year, have you ever gone without smoking for a day (24 hours) or longer in an attempt to quit? (Whether an attempt to quit smoking has been made)
 
-1. Yes
-2. No
-7. Refusal to respond
-8. Not applicable
-9. Don't know
+1.  Yes
+2.  No
+3.  Refusal to respond
+4.  Not applicable
+5.  Don't know
 
 smd_01z4: Do you plan to quit smoking in the future?
 
-1. Currently have no intention to quit smoking
-2. Plan to quit smoking Within the next 6 months
-3. Plan to quit smoking within the next month
-4. Currently in the process of quitting smoking, for a duration of less than 6 months
-7. Refused to answer
-8. Not applicable
-9. Don't know
+1.  Currently have no intention to quit smoking
+2.  Plan to quit smoking Within the next 6 months
+3.  Plan to quit smoking within the next month
+4.  Currently in the process of quitting smoking, for a duration of less than 6 months
+5.  Refused to answer
+6.  Not applicable
+7.  Don't know
 
 smc_08z2: Is there anyone in your family—other than yourself—who regularly smokes inside the **home**? (Indoor home environment. Exposure to secondhand smoke)
 
-1. Yes
-2. No
-7. Refuse to answer
-9. Don't know
+1.  Yes
+2.  No
+3.  Refuse to answer
+4.  Don't know
 
 smc_09z2: Have you been exposed to secondhand smoke from someone else’s cigarette smoking inside your home over the past week? (for those smc_08z2 = 1)
 
-1. Yes
-2. No
-7. Refused to answer
-8. Not applicable
-9. Don't know
+1.  Yes
+2.  No
+3.  Refused to answer
+4.  Not applicable
+5.  Don't know
 
 smc_10z2: In the past week, have you been exposed to secondhand smoke from others while indoors at your workplace? (Experience with secondhand smoke in the workplace)
 
-1. Yes
-2. No
-3. Not employed (not working)
-7. Refused to answer
-9. Don't know
+1.  Yes
+2.  No
+3.  Not employed (not working)
+4.  Refused to answer
+5.  Don't know
 
 smc_07z3: Indoor public spaces (Indoor public spaces include government office buildings, schools, libraries, means of transport, performance venues, tourist accommodation facilities, gaming establishments, restaurants, comic book rental shops, etc.; smoking rooms are excluded.). Experience of secondhand smoke exposure (Indoors) Public places
 
-1. Yes
-2. No
-7. Refused to answer
-9. Don't know
+1.  Yes
+2.  No
+3.  Refused to answer
+4.  Don't know
 
-smc_07z4: Outdoor public spaces (Outdoor public spaces: bus/taxi stops, streets, etc.). Experience of secondhand smoke exposure (Outdoors) Public spaces 
+smc_07z4: Outdoor public spaces (Outdoor public spaces: bus/taxi stops, streets, etc.). Experience of secondhand smoke exposure (Outdoors) Public spaces
 
-1. Yes
-2. No
-7. Refused to answer
-9. Don't know
+1.  Yes
+2.  No
+3.  Refused to answer
+4.  Don't know
 
 smd_08z1: Are you aware that there are designated non-smoking areas?. Awareness of No Smoking Area
 
-1. Knows the designated fact and specific
-2. Knows the designated fact, but Does not know specifically which area
-3. Does not know the designated
-7. Refused to answer
-9. Don't know
+1.  Knows the designated fact and specific
+2.  Knows the designated fact, but Does not know specifically which area
+3.  Does not know the designated
+4.  Refused to answer
+5.  Don't know
 
 ### Alcohol
 
 dra_01z1: Have you consumed at least one alcoholic drink at any point over the past year? (Lifetime alcohol consumption status)
 
-1. Yes
-2. No
-7. Refused to answer
-9. Don't know
+1.  Yes
+2.  No
+3.  Refused to answer
+4.  Don't know
 
 drb_01z3: How often do you drink alcohol? (Annual frequency of alcohol consumption)
 
-1. Have not drunk at all in the past year
-2. Less than once a month
-3. About once a month
-4. About 2–4 times a month
-5. About 2–3 times a week
-6. 4 or more times a week
-7. Refusal to respond
-8. Not applicable
-9. Don't know
+1.  Have not drunk at all in the past year
+2.  Less than once a month
+3.  About once a month
+4.  About 2–4 times a month
+5.  About 2–3 times a week
+6.  4 or more times a week
+7.  Refusal to respond
+8.  Not applicable
+9.  Don't know
 
 drb_03z1: Amount of alcohol consumed per serving
 
-1. 1~2 cups
-2. 3~4 cups
-3. 5~6 cups
-4. 7~9 cups
-5. 10 or more cups
-7. Refusal to respond
-8. Not applicable
-9. Don't know
+1.  1\~2 cups
+2.  3\~4 cups
+3.  5\~6 cups
+4.  7\~9 cups
+5.  10 or more cups
+6.  Refusal to respond
+7.  Not applicable
+8.  Don't know
 
 drb_16z1: (Please answer only if you responded ‘10 glasses or more’) How much alcohol do you consume at one time? Please enter a number. (1 bottle of soju is equivalent to 7 glasses).
 
-continuous input 
-77. Refusal to respond
-88. Not applicable
-99. Don't know
+continuous input 77. Refusal to respond 88. Not applicable 99. Don't know
 
 drb_04z1: (Please respond only if you are male) How often do you consume 7 or more drinks (or approximately 5 cans of beer) in a single drinking session? (drb_03z1 in 1-4)
 
-1. Less than once a month
-2. Never
-3. About once a month
-4. About once a week
-5. Almost every day
-7. Refused to respond
-8. Not applicable
-9. Don't know
+1.  Less than once a month
+2.  Never
+3.  About once a month
+4.  About once a week
+5.  Almost every day
+6.  Refused to respond
+7.  Not applicable
+8.  Don't know
 
 drb_05z1: (Please respond only if you are female) How often do you consume 7 or more drinks (or approximately 5 cans of beer) in a single sitting? (drb_03z1 in 1-4)
 
-1. Less than once a month
-2. Never
-3. About once a month
-4. About once a week
-5. Almost every day
-7. Refused to respond
-8. Not applicable
-9. Don't know
+1.  Less than once a month
+2.  Never
+3.  About once a month
+4.  About once a week
+5.  Almost every day
+6.  Refused to respond
+7.  Not applicable
+8.  Don't know
 
 drg_01z3: Whether there are plans to reduce or stop alcohol consumption?
 
-1. Currently, I have no intention of cutting down on or abstaining from alcohol.
-2. I plan to cut down on or abstain from alcohol within the next 6 months.
-3. I plan to cut down on or abstain from alcohol within the next month.
-4. I am currently cutting down on or abstaining from alcohol, and have been doing so for less than 6 months.
-5. I am currently cutting down on or abstaining from alcohol, and have been doing so for 6 months or longer.
-7. Refused to answer
-8. Not applicable
-9. Don't know
+1.  Currently, I have no intention of cutting down on or abstaining from alcohol.
+2.  I plan to cut down on or abstain from alcohol within the next 6 months.
+3.  I plan to cut down on or abstain from alcohol within the next month.
+4.  I am currently cutting down on or abstaining from alcohol, and have been doing so for less than 6 months.
+5.  I am currently cutting down on or abstaining from alcohol, and have been doing so for 6 months or longer.
+6.  Refused to answer
+7.  Not applicable
+8.  Don't know
 
 dre_03z1: Have you seen or heard any promotional material (such as on TV or radio, or in the form of posters, leaflets, etc.) regarding the prevention of alcohol-related harm or the promotion of moderate drinking within the past year? (Experience with promotion regarding the prevention of alcohol-related harm or moderation)
 
-1. Yes
-2. No
-7. Refusal to respond
-9. Don't know
+1.  Yes
+2.  No
+3.  Refusal to respond
+4.  Don't know
 
-dre_04z1: Have you received any education on the prevention of alcohol-related harm or on moderate drinking within the past year? 
+dre_04z1: Have you received any education on the prevention of alcohol-related harm or on moderate drinking within the past year?
 
-1. Yes
-2. No
-7. Refusal to respond
-9. Don't know
+1.  Yes
+2.  No
+3.  Refusal to respond
+4.  Don't know
 
 ### Safety consciousness
 
@@ -366,17 +357,17 @@ pha_04z1: Over the past week, on how many days did you engage in strenuous physi
 
 continuous input (days)
 
-  - pha_05z1: Duration of vigorous physical activity (hours). Continuous input (hours)
+- pha_05z1: Duration of vigorous physical activity (hours). Continuous input (hours)
 
-  - pha_06z1: Duration of vigorous physical activity (minutes). Continuous input (mins)
+- pha_06z1: Duration of vigorous physical activity (minutes). Continuous input (mins)
 
 pha_07z1: Over the past week, on how many days did you engage in moderate physical activity—defined as activity that made you feel a bit more tired than usual or caused you to become slightly short of breath—for at least 10 minutes at a time? (Please exclude walking.) (Days of moderate-intensity physical activity)
 
 continuous input (days)
 
-  - pha_08z1: Duration of moderate-intensity physical activity (hours). Continuous input (hours)
+- pha_08z1: Duration of moderate-intensity physical activity (hours). Continuous input (hours)
 
-  - pha_09z1: Duration of moderate-intensity physical activity (mins). Continuous input (mins)
+- pha_09z1: Duration of moderate-intensity physical activity (mins). Continuous input (mins)
 
 phb_01z1: On how many days during the past week did you walk for at least 10 minutes at a time? continuous input (days)
 
@@ -388,14 +379,14 @@ On a typical day like this, how much time do you spend walking?
 
 pha_11z1: Number of days for strength training
 
-1. Not at all
-2. 1 day
-3. 2 days
-4. 3 days
-5. 4 days
-6. 5 days or more
-7. Refused to answer
-9. Don't know
+1.  Not at all
+2.  1 day
+3.  2 days
+4.  3 days
+5.  4 days
+6.  5 days or more
+7.  Refused to answer
+8.  Don't know
 
 ### BMI
 
@@ -413,84 +404,76 @@ mtc_18z1: Weekend (or a non-working day, or the day before a non-working day)
 
 mta_01z1: To what extent do you experience stress in your daily life?
 
-1. I feel it very strongly.
-2. I tend to feel it quite a lot.
-3. I tend to feel it a bit.
-4. I hardly feel it.
-7. Refusal to respond
-9. Don't know
+1.  I feel it very strongly.
+2.  I tend to feel it quite a lot.
+3.  I tend to feel it a bit.
+4.  I hardly feel it.
+5.  Refusal to respond
+6.  Don't know
 
 mta_02z1: Have you ever sought professional consultation (from medical institutions, specialized counseling centers, public health centers, etc.) regarding these issues? (for those mta_01z1 = 1,2)
 
-1. Yes
-2. No
-7. Refusal to respond
-8. Not applicable
-9. Don't know
+1.  Yes
+2.  No
+3.  Refusal to respond
+4.  Not applicable
+5.  Don't know
 
 mtb_01z1: In the past year, have you ever felt sad or hopeless for two or more consecutive weeks to the extent that it interfered with your daily life? regarding these issues? (for those mta_01z1 = 3,4)
 
-1. Yes
-2. No
-8. Not applicable
-9. Don't know
+1.  Yes
+2.  No
+3.  Not applicable
+4.  Don't know
 
 mtb_02z1: Have you ever sought professional consultation (from medical institutions, specialized counseling centers, public health centers, etc.) regarding these issues? (for those mtb_01z1 = 1)
 
-1. Yes
-2. No
+1.  Yes
+2.  No
 
 How often have you been bothered by the symptoms listed below over the past two weeks?
 
-mtb_07a1: Prevalence of depressive symptoms - lack of interest or pleasure in activities
-mtb_07b1: Prevalence of Depressive Symptoms - Feelings of Depression or Hopelessness
-mtb_07c1: Prevalence of depressive symptoms - difficulty falling asleep or sleeping too much
-mtb_07d1: Prevalence of depressive symptoms - fatigue, low energy
-mtb_07e1: Prevalence of depressive symptoms - decreased appetite or overeating
+mtb_07a1: Prevalence of depressive symptoms - lack of interest or pleasure in activities mtb_07b1: Prevalence of Depressive Symptoms - Feelings of Depression or Hopelessness mtb_07c1: Prevalence of depressive symptoms - difficulty falling asleep or sleeping too much mtb_07d1: Prevalence of depressive symptoms - fatigue, low energy mtb_07e1: Prevalence of depressive symptoms - decreased appetite or overeating
 
-1. Not at all
-2. For several days
-3. More than a week
-4. Almost every day
-7. Refused to respond
-9. Unknown
+1.  Not at all
+2.  For several days
+3.  More than a week
+4.  Almost every day
+5.  Refused to respond
+6.  Unknown
 
-mtb_07f1: Feeling that I am a bad person or a failure, or feeling that I and my family have become unhappy because of me
-mtb_07g1: Difficulty concentrating when reading a newspaper or watching TV
-mtb_07h1: Movements or speech that are noticeably slow to others, or conversely, a state of extreme agitation and restlessness that leads to moving around or pacing more than usual.
-mtb_07i1: Thoughts such as "I would be better off dead," or any other thoughts that, in one way or another, cause you to harm yourself.
+mtb_07f1: Feeling that I am a bad person or a failure, or feeling that I and my family have become unhappy because of me mtb_07g1: Difficulty concentrating when reading a newspaper or watching TV mtb_07h1: Movements or speech that are noticeably slow to others, or conversely, a state of extreme agitation and restlessness that leads to moving around or pacing more than usual. mtb_07i1: Thoughts such as "I would be better off dead," or any other thoughts that, in one way or another, cause you to harm yourself.
 
-1. Not at all
-2. For several days
-3. More than a week
-4. Almost every day
-7. Refused to respond
-9. Unknown
+1.  Not at all
+2.  For several days
+3.  More than a week
+4.  Almost every day
+5.  Refused to respond
+6.  Unknown
 
 mtg_01z1: In the past year, have you ever experienced disruptions in your daily life due to excessive use of the internet, games (entertainment), or smartphones?
 
-1. Yes 
-2. Never
-3. Less than once a month
-4. About once a month
-5. About once a week
-6. Almost every day
+1.  Yes
+2.  Never
+3.  Less than once a month
+4.  About once a month
+5.  About once a week
+6.  Almost every day
 
 mtg_02z1: Do people around you point out that you spend too much time on the internet, playing games (for entertainment), or using your smartphone?
 
 mti_01z1: Have you experienced any disruption to your daily life due to gambling within the past year?
 
-1. Has never gambled
-2. None at all
-3. Less than once a month
-4. About once a month
-5. About once a week
-6. Almost every day
-7. Refusal to respond
-9. Don't know
+1.  Has never gambled
+2.  None at all
+3.  Less than once a month
+4.  About once a month
+5.  About once a week
+6.  Almost every day
+7.  Refusal to respond
+8.  Don't know
 
 mtj_05z2: (Please respond if you are 40 years of age or older) Over the past year, have you experienced increasing frequency or worsening severity of mental confusion or memory loss?
-
 
 ## Illness experience
 
@@ -498,69 +481,69 @@ mtj_05z2: (Please respond if you are 40 years of age or older) Over the past yea
 
 hya_19z1: Awareness of blood pressure levels
 
-1. Yes
-2. No
-7. Refuse to answer
-9. Don't know
+1.  Yes
+2.  No
+3.  Refuse to answer
+4.  Don't know
 
 hya_04z1: Whether or not you have ever been diagnosed with high blood pressure
 
-1. Yes
-2. No
-7. Refuse to answer
-9. Don't know
+1.  Yes
+2.  No
+3.  Refuse to answer
+4.  Don't know
 
 hya_14c2: Blood Pressure Management: Non-Pharmacological Therapies
 
-1. Yes
-2. No
-7. Refused to answer
-8. Not applicable
-9. Don't know
+1.  Yes
+2.  No
+3.  Refused to answer
+4.  Not applicable
+5.  Don't know
 
 hya_14a2: Blood Pressure Management and Treatment_Taking Blood Pressure Medication
 
-1. Yes
-2. No
-7. Refused to answer
-8. Not applicable
-9. Don't know
+1.  Yes
+2.  No
+3.  Refused to answer
+4.  Not applicable
+5.  Don't know
 
-hya_14b2: Blood Pressure Management and Treatment _ Duration of Blood Pressure Medication Use
+hya_14b2: Blood Pressure Management and Treatment \_ Duration of Blood Pressure Medication Use
 
 continuous variables (days)
 
 hya_10z1: Completion of hypertension management education
 
-1. Yes
-2. No
-7. Refused to answer
-8. Not applicable
-9. Don't know
+1.  Yes
+2.  No
+3.  Refused to answer
+4.  Not applicable
+5.  Don't know
 
 hya_11a2: Hypertension Management Education Venue_Clinics and Hospitals
 
-1. Yes
-2. No
-7. Refused to answer
-8. Not applicable
-9. Don't know
+1.  Yes
+2.  No
+3.  Refused to answer
+4.  Not applicable
+5.  Don't know
 
 hya_11c2: Hypertension Management Education Venue_Public Health Center
 
-1. Yes
-2. No
-7. Refused to answer
-8. Not applicable
-9. Don't know
+1.  Yes
+2.  No
+3.  Refused to answer
+4.  Not applicable
+5.  Don't know
 
 hya_11d2: Hypertension Management Education Location_Others
 
-1. Yes
-2. No
-7. Refused to answer
-8. Not applicable
-9. Don't know
+1.  Yes
+2.  No
+3.  Refused to answer
+4.  Not applicable
+5.  Don't know
 
 ### Diabetes
 
@@ -574,65 +557,65 @@ dia_19z1: Awareness of blood sugar levels
 
 sob_01z1: Education Level
 
-1. No Education
-2. Seodang/Classical Chinese
-3. Elementary School
-4. Middle School
-5. High School
-6. 2-Year/3-Year College
-7. 4-Year University
-8. Graduate School or Higher
-77. Refusal to Respond
-99. Don't know
+1.  No Education
+2.  Seodang/Classical Chinese
+3.  Elementary School
+4.  Middle School
+5.  High School
+6.  2-Year/3-Year College
+7.  4-Year University
+8.  Graduate School or Higher
+9.  Refusal to Respond
+10. Don't know
 
 sob_02z1: Graduation status
 
-1. Graduation
-2. Completion
-3. Dropout
-4. Enrolled/On Leave
-7. Refused to answer
-8. Not applicable
-9. Unknown
+1.  Graduation
+2.  Completion
+3.  Dropout
+4.  Enrolled/On Leave
+5.  Refused to answer
+6.  Not applicable
+7.  Unknown
 
 soa_01z1: Economic activity status
 
-1. Yes
-2. No
-7. Refusal to respond
-9. Unknown
+1.  Yes
+2.  No
+3.  Refusal to respond
+4.  Unknown
 
 soa_06z2: Occupational Classification (Reclassification)
 
-1. Managers
-2. Professionals and related workers
-3. Clerical workers
-4. Service workers
-5. Sales workers
-6. Agricultural, forestry, and fishery workers
-7. Craft and related trades workers
-8. Plant and machine operators and assemblers
-9. Elementary occupations
+1.  Managers
+2.  Professionals and related workers
+3.  Clerical workers
+4.  Service workers
+5.  Sales workers
+6.  Agricultural, forestry, and fishery workers
+7.  Craft and related trades workers
+8.  Plant and machine operators and assemblers
+9.  Elementary occupations
 10. Military personnel (career military)
-77. Refused to answer
-88. Not applicable
-99. Don't know
+11. Refused to answer
+12. Not applicable
+13. Don't know
 
 soa_07z1: Employment status
 
-1. Employers and Self-Employed
-2. Wage Earners
-3. Unpaid Family Workers
-7. Refusal to Respond
-8. Not Applicable
-9. Unknown
+1.  Employers and Self-Employed
+2.  Wage Earners
+3.  Unpaid Family Workers
+4.  Refusal to Respond
+5.  Not Applicable
+6.  Unknown
 
 sod_02z3: Marital status
 
-1. Haves a spouse and lives together
-2. Haves a spouse but does not live together
-3. No spouse due to spouse's death
-4. No spouse due to divorce
-5. No spouse due to being single
-7. Refused to answer
-9. Unknown
+1.  Haves a spouse and lives together
+2.  Haves a spouse but does not live together
+3.  No spouse due to spouse's death
+4.  No spouse due to divorce
+5.  No spouse due to being single
+6.  Refused to answer
+7.  Unknown
