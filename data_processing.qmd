@@ -35,7 +35,6 @@ raw_df <- read_excel("Cancer_Prevention_Awareness_Raw_Data_251203.xlsx", sheet =
 skim(raw_df)
 ```
 
-
 ```{r}
 skim(raw_df) |>
   filter(complete_rate == 1) |>
@@ -146,5 +145,3 @@ save data
 setwd("../Data")
 saveRDS(raw_df, file = "cancer_awareness_2025_processed.rds")
 ```
-
-

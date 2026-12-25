@@ -122,6 +122,6 @@ Model 3: it included model 2 and variables at the community level. The results o
 
 - Smoking cessation and mental health in HTP and e-cigarettes [@han2022].
 
-- Socioeconomic Inequalities in Intention to Quit Smoking Plan Among Korean Adults, 2016–2021 [@park2025a].
+- Socioeconomic Inequalities in Intention to Quit Smoking Plan Among Korean Adults, 2016–2021 [@park2025].
 
 # Reference
