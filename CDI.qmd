@@ -1,0 +1,48 @@
+# Community Deprivation Index Korea version
+
+This is the translated version of the Korean report Developing Health Inequality Indicators and Monitoring the Status of Health Inequalities in Korea [@김동진2013한국의]. This report illustrates the Community Deprivation Index.
+
+## Steps
+
+The calculation of the area deprivation index involves the following five steps:
+
+- First, identify the indicators that constitute the deprivation index—those presumed to reflect the social and economic standing of a given area—and calculate them using data from the population census.
+
+- Second, assess whether each of the calculated indicators follows a standard normal distribution; if an indicator does not, apply a statistical transformation to achieve a normal distribution.
+
+- Third, select the indicators to be included in the deprivation index through factor analysis, and convert the values of these selected indicators into standardized scores (Z-scores).
+
+- Fifth, calculate the area deprivation index by summing the standardized scores of all the individual indicators.
+
+## Data Sources and Variables
+
+The data source for the Area Deprivation Index is the 10% sample data from the 2010 Population and Housing Census. The census, which is conducted every five years, consists of both a population census and a housing census. Because the scope of items covered in the full-scale census is limited, a 10% sample is selected to collect a broader range of information through additional surveying. The Area Deprivation Index is calculated using this 10% sample data from the Population and Housing Census.
+
+## Indicators 
+
+### Economic deprivation
+
+**A substandard living environment**: Number of households that meet at least one of the following five criteria (Lacks a dedicated, modern-style kitchen/ Lacks an independent water supply/ Lacks hot water and private bathing facilities/ Lacks a private flush toilet/ Uses coal briquettes, a traditional hearth (agungi), or other conventional/outdated heating systems)/ Total number of households in the region
+
+**Low educational attainment**: Number of individuals aged 30–64 with less than a high school education/ Population aged 30–64 in the region
+
+**Elderly population**: Number of elderly people aged 65 or older/ Total regional population
+
+**Low social class (based on the head of household)**: Among the population aged 15-64, the number of all household members in households below Class V/ Population aged 15–64 by region
+
+
+### Social deprivation
+
+**Single-person households**: Number of single-person households/ Total number of households in the region 
+
+**Proportion of female-headed households**: Number of households headed by a woman/ Total number of households in the region
+
+**Households not residing in apartments**: 1-(Number of households with apartment housing/ Total number of households in the region)
+
+**Households without a private vehicle**: Number of households that do not own a car/ Total number of households in the region
+
+**The prevalence of divorce or widowhood**: Number of divorced or widowed individuals among the population aged 15 and older/ Population aged 15 and over in the region
+
+=> The final regional deprivation index is calculated by deriving Z-scores for each of these nine indicators and then summing them.
+
+## Reference

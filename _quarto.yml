@@ -3,16 +3,13 @@ project:
   output-dir: docs
 
 book:
-  title: "National Survey on Cancer Prevention Awareness and Practice 2025"
+  title: "Community deprivation on intention to quit smoking: Korea CHS 2025"
   chapters:
     - index.qmd
-    # - questionnaire_2025.qmd
-    # - questionnaire_2023.qmd
-    # - data_processing.qmd
-    # - data_explore.qmd
     - chs25_vars.qmd
     - research_plan2.qmd
     - CHS_preprocessing.qmd
+    - CDI.qmd
 
 warning: false
 message: false
