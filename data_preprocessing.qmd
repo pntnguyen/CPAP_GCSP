@@ -47,7 +47,7 @@ df <- read_sas("../data/CHS/chs25_all.sas7bdat")
 ```
 
 ```{r}
-chs_cleaned <- df |>
+smokers_cleaned <- df |>
   select(
     age, sex, CTPRVN_CODE, signgu_code, kstrata, wt_h, wt_p, smf_01z1,
     sma_03z2, sma_37z1, sma_08z1, smd_01z4, sod_02z3, soa_06z2,
@@ -99,10 +99,10 @@ chs_cleaned <- df |>
 ```
 
 ```{r}
-saveRDS(chs_cleaned, file = paste0(output_dir, "chs_cleaned.rds"))
+saveRDS(smokers_cleaned, file = paste0(output_dir, "smokers_cleaned.rds"))
 ```
 
-## Gugunsi code 
+## Gugunsi code
 
 ```{r}
 ggs_code <- read_excel("../data/gugusi_code/KIKcd_B.20261026(말소코드포함).xlsx")
@@ -111,7 +111,7 @@ ggs_code <- ggs_code |>
   select(1:3) |>
   set_colnames(c("code", "city", "gugunsi")) |>
   mutate(code_5 = str_sub(code, start = 1, end = 5),
-         gugunsi = case_when(code_5 == "36110" ~ city,.default = gugunsi)) |>
+         gugunsi = case_when(code_5 == "36110" ~ "세종시",.default = gugunsi)) |>
   filter(!is.na(gugunsi)) |>
   select(-code) |>
   distinct() |>
@@ -181,7 +181,7 @@ to_reference_address <- function(data, col, reference) {
     ungroup() |>
     mutate(
       address = case_when(
-        .name == "세종시" ~ "세종특별자치시 세종특별자치시",
+        .name == "세종시" ~ "세종특별자치시 세종시",
         .default = str_c(.province, " ",
                          coalesce(str_c(.parent, " "), ""), .name)
       )
@@ -345,7 +345,6 @@ living_evironment_cleaned <- to_reference_address(living_evironment, address, gg
   select(address, substandard_per)
 ```
 
-
 ### Low social class household
 
 Need micro data to calculate it as answer from kosis. Confirmed by the [Q&A](https://kosis.kr/civilComplaint/qnaDetail.do%3Bjsessionid%3DNvSHaB7PKgxO60bXyLG6JrQiTd6oRHAt9PNlEF5208V10jSMnnQUu4lCOdAfa9DK.STAT_WAS1_servlet_engine1?boardIdx=21528){target="_blank"}
@@ -405,7 +404,7 @@ Factor analysis
 x <- cdi_df |> select(ends_with("_z")) |> na.omit()
 ```
 
-Using graphical to select number of factors. Because the eigenvalue > 1. So I select 2 factors
+Using graphical to select number of factors. Because the eigenvalue \> 1. So I select 2 factors
 
 ```{r}
 fa.parallel(x, fa = "fa") 
@@ -427,7 +426,8 @@ cdi_df <- cdi_df |>
          cdi_q5 = factor(cdi_q5,
                          levels = 1:5,
                          labels = c("Q1 (Least deprived)", "Q2", "Q3", "Q4", "Q5 (Most deprived)"))
-         )
+         ) |>
+  left_join(ggs_code, by = join_by("address" == "full_name")) 
 ```
 
 Save data
@@ -435,4 +435,3 @@ Save data
 ```{r}
 saveRDS(cdi_df, file = paste0(output_dir,"cdi.rds"))
 ```
-
