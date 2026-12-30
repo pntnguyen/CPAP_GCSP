@@ -1,0 +1,89 @@
+# Analysis
+
+## Library
+
+```{r}
+required <- c(
+  "readxl",
+  "magrittr",
+  "lubridate",
+  "janitor",
+  "dplyr",
+  "stringr",
+  "tidyr",
+  "sf",
+  "ggplot2",
+  "purrr",
+  "psych",
+  "paletteer",
+  "haven",
+  "gtsummary"
+)
+```
+
+Installing those that are not installed yet:
+
+```{r}
+to_install <- required[!required %in% installed.packages()[, "Package"]]
+if (length(to_install))
+  install.packages(to_install)
+```
+
+Loading the packages for interactive use:
+
+```{r}
+invisible(sapply(required, library, character.only = TRUE))
+```
+
+## Constant
+
+```{r}
+cleaned_dir <- "../data/cleaned/"
+```
+
+
+## Import data
+
+CHS data
+
+```{r}
+chs <- readRDS(paste0(cleaned_dir,"chs_cleaned.rds"))
+```
+
+Gugunsi code
+
+```{r}
+ggs_code <- readRDS(paste0(cleaned_dir,"ggs_code.rds"))
+```
+
+Korea map
+
+```{r}
+kor_map <- readRDS(paste0(cleaned_dir,"kor_map_ggs.rds"))
+```
+
+CDI data
+
+```{r}
+cdi <- readRDS(paste0(cleaned_dir,"cdi.rds"))
+```
+
+## Analysis 
+
+### Area Deprivation Index by district
+
+```{r}
+cols <- as.character(paletteer::paletteer_c("ggthemes::Classic Red", 5))
+
+cdi |>
+  select(1,cdi_q5) |>
+  right_join(kor_map, by = join_by("address" == "full_name")) |>
+  ggplot(aes(fill = cdi_q5, geometry = geometry)) +
+  geom_sf(color = "white") +
+  scale_fill_manual(
+    values   = cols,
+    name     = "Area Deprivation Index (ADI)"
+  ) +
+  theme_void()
+```
+

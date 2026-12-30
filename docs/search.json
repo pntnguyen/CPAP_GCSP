@@ -278,5 +278,45 @@
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Community Deprivation Index Korea version</span>"
     ]
+  },
+  {
+    "objectID": "analysis.html",
+    "href": "analysis.html",
+    "title": "6  Analysis",
+    "section": "",
+    "text": "6.1 Library\nCode\nrequired &lt;- c(\n  \"readxl\",\n  \"magrittr\",\n  \"lubridate\",\n  \"janitor\",\n  \"dplyr\",\n  \"stringr\",\n  \"tidyr\",\n  \"sf\",\n  \"ggplot2\",\n  \"purrr\",\n  \"psych\",\n  \"paletteer\",\n  \"haven\",\n  \"gtsummary\"\n)\nInstalling those that are not installed yet:\nCode\nto_install &lt;- required[!required %in% installed.packages()[, \"Package\"]]\nif (length(to_install))\n  install.packages(to_install)\nLoading the packages for interactive use:\nCode\ninvisible(sapply(required, library, character.only = TRUE))",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "analysis.html#constant",
+    "href": "analysis.html#constant",
+    "title": "6  Analysis",
+    "section": "6.2 Constant",
+    "text": "6.2 Constant\n\n\nCode\ncleaned_dir &lt;- \"../data/cleaned/\"",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "analysis.html#import-data",
+    "href": "analysis.html#import-data",
+    "title": "6  Analysis",
+    "section": "6.3 Import data",
+    "text": "6.3 Import data\nCHS data\n\n\nCode\nchs &lt;- readRDS(paste0(cleaned_dir,\"chs_cleaned.rds\"))\n\n\nGugunsi code\n\n\nCode\nggs_code &lt;- readRDS(paste0(cleaned_dir,\"ggs_code.rds\"))\n\n\nKorea map\n\n\nCode\nkor_map &lt;- readRDS(paste0(cleaned_dir,\"kor_map_ggs.rds\"))\n\n\nCDI data\n\n\nCode\ncdi &lt;- readRDS(paste0(cleaned_dir,\"cdi.rds\"))",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "analysis.html#analysis",
+    "href": "analysis.html#analysis",
+    "title": "6  Analysis",
+    "section": "6.4 Analysis",
+    "text": "6.4 Analysis\n\n6.4.1 Area Deprivation Index by district\n\n\nCode\ncols &lt;- as.character(paletteer::paletteer_c(\"ggthemes::Classic Red\", 5))\n\ncdi |&gt;\n  select(1,cdi_q5) |&gt;\n  right_join(kor_map, by = join_by(\"address\" == \"full_name\")) |&gt;\n  ggplot(aes(fill = cdi_q5, geometry = geometry)) +\n  geom_sf(color = \"white\") +\n  scale_fill_manual(\n    values   = cols,\n    name     = \"Area Deprivation Index (ADI)\"\n  ) +\n  theme_void()",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Analysis</span>"
+    ]
   }
 ]

@@ -10,6 +10,7 @@ book:
     - research_plan2.qmd
     - data_preprocessing.qmd
     - CDI.qmd
+    - analysis.qmd
 
 warning: false
 message: false
