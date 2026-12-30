@@ -18,7 +18,7 @@ The calculation of the area deprivation index involves the following five steps:
 
 The data source for the Area Deprivation Index is the 10% sample data from the 2010 Population and Housing Census. The census, which is conducted every five years, consists of both a population census and a housing census. Because the scope of items covered in the full-scale census is limited, a 10% sample is selected to collect a broader range of information through additional surveying. The Area Deprivation Index is calculated using this 10% sample data from the Population and Housing Census.
 
-## Indicators 
+## Indicators
 
 ### Economic deprivation
 
@@ -30,10 +30,9 @@ The data source for the Area Deprivation Index is the 10% sample data from the 2
 
 **Low social class (based on the head of household)**: Among the population aged 15-64, the number of all household members in households below Class V/ Population aged 15–64 by region
 
-
 ### Social deprivation
 
-**Single-person households**: Number of single-person households/ Total number of households in the region 
+**Single-person households**: Number of single-person households/ Total number of households in the region
 
 **Proportion of female-headed households**: Number of households headed by a woman/ Total number of households in the region
 
@@ -43,6 +42,6 @@ The data source for the Area Deprivation Index is the 10% sample data from the 2
 
 **The prevalence of divorce or widowhood**: Number of divorced or widowed individuals among the population aged 15 and older/ Population aged 15 and over in the region
 
-=> The final regional deprivation index is calculated by deriving Z-scores for each of these nine indicators and then summing them.
+=\> The final regional deprivation index is calculated by deriving Z-scores for each of these nine indicators and then summing them.
 
 ## Reference

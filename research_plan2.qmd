@@ -1,7 +1,3 @@
----
-bibliography: references.bib
----
-
 # Research plan
 
 The Impact of community deprivation on intention to quit smoking among Korean smokers: a multilevel analysis of the Korea Community Health Survey, 2021–2025
@@ -50,7 +46,7 @@ measure of the influence of socioeconomic status at the regional level (district
 
 =\> 2025 Population and Housing Census (Register-based Census). [KOSIS](https://kosis.kr/statHtml/statHtml.do?sso=ok&returnurl=https%3A%2F%2Fkosis.kr%3A443%2FstatHtml%2FstatHtml.do%3Flist_id%3DA11_2015_1_10_10%26obj_var_id%3D%26seqNo%3D%26tblId%3DDT_1IN1502%26vw_cd%3DMT_ZTITLE%26orgId%3D101%26path%3D%252FstatisticsList%252FstatisticsListIndex.do%26conn_path%3DMT_ZTITLE%26itm_id%3D%26lang_mode%3Dko%26scrId%3D%26){target="_blank"}
 
-Each variable was calculated at the municipal level of Si (city), Gun (county) and Gu (borough) using z-scores and all the values were combined.15 Then we categorised the index into four quartiles: Q1 (lowest level of community deprivation), Q4 (highest level of community deprivation).
+Each variable was calculated at the municipal level of Si (city), Gun (county) and Gu (borough) using z-scores and all the values were combined. Then we categorised the index into four quartiles: Q1 (lowest level of community deprivation), Q4 (highest level of community deprivation).
 
 =\> [@jang2021] can calculate so I assume me too.
 
