@@ -8,8 +8,8 @@ book:
     - index.qmd
     - chs25_vars.qmd
     - research_plan2.qmd
-    - data_preprocessing.qmd
     - CDI.qmd
+    - data_preprocessing.qmd
     - analysis.qmd
 
 warning: false

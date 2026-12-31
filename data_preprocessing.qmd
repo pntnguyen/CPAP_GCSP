@@ -51,9 +51,10 @@ smokers_cleaned <- df |>
   select(
     age, sex, CTPRVN_CODE, signgu_code, kstrata, wt_h, wt_p, smf_01z1,
     sma_03z2, sma_37z1, sma_08z1, smd_01z4, sod_02z3, soa_06z2,
-    sob_01z1, mbhld_co, fma_13z1
+    sob_01z1, reside_adult_co, fma_12z1, fma_13z1, fma_14z1
   ) |> 
-  filter(smf_01z1 == 1) |> ## select life-time smokers
+  filter(smf_01z1 == 1 &
+           fma_12z1 %in% c(1, 2)) |> ## select life-time smokers & individual who report income
   mutate(
     age_group = cut(
       age,
@@ -82,7 +83,9 @@ smokers_cleaned <- df |>
       sob_01z1 == 5 ~ "High school",
       sob_01z1 %in% 6:8 ~ "College or over"
     ),
-    hh_income = fma_13z1 / mbhld_co,
+    annual_income = case_when(fma_12z1 %in% c(1, 2) &
+                                fma_13z1 == 88888 ~ fma_14z1 * 12, .default = fma_13z1),
+    hh_income = annual_income / reside_adult_co,
     hh_income_q5 = ntile(hh_income, 5),
     hh_income_q5 = factor(
       hh_income_q5,
@@ -417,7 +420,7 @@ fit <- fa(x, nfactors = 2, rotate = "varimax", fm = "ml")
 print(fit$loadings, cutoff = 0.3)
 ```
 
-And all the indicators have positive correlation. So I just sum all of standarded z-score for each districts
+And all the indicators have positive correlation. So I just sum all of standardized z-score for each districts
 
 ```{r}
 cdi_df <- cdi_df |> 

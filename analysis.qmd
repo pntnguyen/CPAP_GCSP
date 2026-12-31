@@ -17,7 +17,9 @@ required <- c(
   "psych",
   "paletteer",
   "haven",
-  "gtsummary"
+  "gtsummary",
+  "lme4",
+  "broom.mixed"
 )
 ```
 
@@ -43,12 +45,6 @@ cleaned_dir <- "../data/cleaned/"
 
 ## Import data
 
-CHS data
-
-```{r}
-smokers_cleaned <- readRDS(paste0(cleaned_dir,"smokers_cleaned.rds"))
-```
-
 Gugunsi code
 
 ```{r}
@@ -67,36 +63,60 @@ CDI data
 cdi <- readRDS(paste0(cleaned_dir,"cdi.rds"))
 ```
 
+
+CHS data
+
+```{r}
+smokers_cleaned <- readRDS(paste0(cleaned_dir,"smokers_cleaned.rds"))
+
+smokers_cleaned %<>%
+  select(
+    age_group,
+    sex,
+    signgu_code,
+    cigarettes_smoker,
+    htp_smoker,
+    e_cig_smoker,
+    plan_quit,
+    marital_status,
+    occupational_cat,
+    edu_lvl,
+    hh_income_q5
+  ) 
+
+smokers_cleaned <- smokers_cleaned |>
+  filter(plan_quit != "NA") |>
+  mutate(
+    plan_quit = factor(
+      plan_quit,
+      levels = c(0, 1),
+      labels = c("No (No intention)", "Yes (Have intention)")
+    ),
+    marital_status = factor(
+      marital_status,
+      levels = c(0, 1),
+      labels = c("Living with spouse", "Living without spouse")
+    ),
+    occupational_cat = factor(
+      occupational_cat,
+      levels = c("White", "Pink", "Blue", "Inoccupation")
+    ),
+    edu_lvl = factor(
+      edu_lvl,
+      levels = c("Middle school or less", "High school", "College or over")
+    ),
+    hh_income_q5 = factor(hh_income_q5, labels = paste0("Q", 1:5)),
+    signgu_code = factor(signgu_code)
+  ) |>
+  left_join(cdi[, c("code_5", "cdi_q5")], by = join_by(signgu_code == code_5))
+
+```
+
 ## Function
 
 ```{r}
 tbl_1 <- function(data){
   data |>
-    mutate(
-      plan_quit = factor(
-        plan_quit,
-        levels = c(0, 1),
-        labels = c("No (No intention)", "Yes (Have intention)")
-      ),
-      marital_status = factor(
-        marital_status,
-        levels = c(0, 1),
-        labels = c("Living with spouse", "Living without spouse")
-      ),
-      occupational_cat = factor(
-        occupational_cat,
-        levels = c("White", "Pink", "Blue", "Inoccupation")
-      ),
-      edu_lvl = factor(
-        edu_lvl,
-        levels = c("Middle school or less", "High school", "College or over")
-      ),
-      hh_income_q5 = factor(
-        hh_income_q5,
-        labels = paste0("Q",1:5)
-      )
-    ) |>
-    left_join(cdi[, c("code_5", "cdi_q5")], by = join_by(signgu_code == code_5)) |> 
     tbl_summary(by = plan_quit,
                 label = c(sex ~ "Sex",
                           age_group ~ "Age (Years)",
@@ -138,32 +158,17 @@ cdi <- cdi |>
 
 ### Population characteristic
 
-```{r}
-smokers_cleaned %<>%
-  select(
-    age_group,
-    sex,
-    signgu_code,
-    cigarettes_smoker,
-    htp_smoker,
-    e_cig_smoker,
-    plan_quit,
-    marital_status,
-    occupational_cat,
-    edu_lvl,
-    hh_income_q5
-  ) 
-```
-
 ::: {.panel-tabset .nav-pills}
 
 #### Cigarettes smokers
 
 ```{r}
-smokers_cleaned |>
-  filter(cigarettes_smoker == 1 & plan_quit != "NA") |>
+cig_smk <- smokers_cleaned |>
+  filter(cigarettes_smoker == 1) |>
   select(-c(htp_smoker, e_cig_smoker)) |> 
-  drop_na() |>
+  drop_na() 
+
+cig_smk |>
   tbl_1() |> 
   modify_caption("**Table 1: General characteristics of cigarettes smokers**")
 ```
@@ -171,10 +176,12 @@ smokers_cleaned |>
 #### Heated tobacco products smokers
 
 ```{r}
-smokers_cleaned |>
-  filter(htp_smoker == 1 & plan_quit != "NA") |>
+htp_smk <- smokers_cleaned |>
+  filter(htp_smoker == 1) |>
   select(-c(cigarettes_smoker, e_cig_smoker)) |> 
-  drop_na() |>
+  drop_na()
+
+htp_smk |>
   tbl_1() |> 
   modify_caption("**Table 2: General characteristics of heated tobacco products smokers**")
 ```
@@ -182,14 +189,16 @@ smokers_cleaned |>
 #### E-cigarettes smokers
 
 ```{r}
-smokers_cleaned |>
+
+htp_smk <- smokers_cleaned |>
   filter(e_cig_smoker == 1 & plan_quit != "NA") |>
   select(-c(cigarettes_smoker, htp_smoker)) |> 
-  drop_na() |>
+  drop_na()
+
+htp_smk |>
   tbl_1() |> 
   modify_caption("**Table 3: General characteristics of e-cigarettes smokers**")
 ```
-
 
 :::
 
@@ -199,7 +208,7 @@ smokers_cleaned |>
 ```{r}
 cols <- as.character(paletteer::paletteer_c("ggthemes::Classic Red", 5))
 
-cdi |>
+adi_2025 <- cdi |>
   select(1,cdi_q5) |>
   right_join(kor_map, by = join_by("address" == "full_name")) |>
   ggplot(aes(fill = cdi_q5, geometry = geometry)) +
@@ -209,4 +218,146 @@ cdi |>
     name     = "Area Deprivation Index (ADI)"
   ) +
   theme_void()
+
+ggsave(
+  filename = "./fig/adi_2025.svg",
+  plot = adi_2025,
+  width = 8,
+  height = 5,
+  dpi = 300
+)
+
+adi_2025
 ```
+
+## Multilevel analysis
+
+### Model 1: null model
+
+$$
+log(\frac{\pi_{ij}}{1 - \pi_{ij}}) = \beta_0 + u_{0j}
+$$
+
+The intercept $\beta_0$ is shared by all communities while the random effect $u_{0j}$ is specific to community j. The random effect is assumed to follow a normal distribution with variance $\sigma^2_{u0}$
+
+Fitting null model
+
+```{r}
+null_model <- glmer(plan_quit ~ 1 + (1 | signgu_code), family = binomial("logit"), data = cig_smk)
+summary(null_model)
+```
+
+::: {.callout-note title = "Interpretation"}
+
+We observed fixed intercept $\beta_0$ is `{r} summary(null_model)$coefficients[1]`. We can say that the log-odds of having intention to quit in an ‘average’ district (one with $u_{0j} = 0$) is estimated as $\widehat{\beta}_0 = exp(-0.62936)$ = `{r} exp(summary(null_model)$coefficients[1])`
+
+The intercept for district j is $-0.62936 + u_{0j}$, where the variance of $u_{0j}$ is estimated as $\sigma^2_{u0} = 0.0644$
+
+:::
+
+Next I will extract the community effects or residuals $u_{0j}$ obtained from the null model and produce caterpillar plot.
+
+```{r}
+#| fig-width: 10
+#| fig-height: 7
+
+re <- tidy(null_model, effects = "ran_vals", conf.int = TRUE) |>
+  filter(group == "signgu_code") |>
+  arrange(estimate) |>
+  mutate(
+    rank = row_number(),
+    group_type = case_when(
+      conf.low  > 0 ~ "Above average",
+      conf.high < 0 ~ "Below average",
+      .default      = "Not different from average"
+    )
+  ) |> 
+  left_join(cdi[, c("code_5", "cdi_q5")], by = join_by(level == code_5))
+
+
+fig_1 <- ggplot(re, aes(x = rank, y = estimate, ymin = conf.low, ymax = conf.high,
+               color = group_type)) +
+  geom_pointrange(size = 0.25, linewidth = 0.3) +
+  geom_hline(yintercept = 0, linetype = "dashed", color = "grey30") +
+  scale_color_manual(values = c("Below average" = "#0072B2",
+                                "Not different from average" = "grey65",
+                                "Above average" = "#D55E00")) +
+  labs(x = "District rank", y = "District random intercept (log-odds)", color = NULL) +
+  theme_bw() +
+  theme(legend.position = "bottom",
+        panel.grid.minor = element_blank())+
+  facet_wrap(~cdi_q5)+
+  theme(legend.position = "bottom",
+        panel.grid.minor = element_blank())
+
+ggsave(
+  filename = "./fig/fig_1.svg",
+  plot = fig_1,
+  width = 10,
+  height = 6,
+  dpi = 300
+)
+
+fig_1
+```
+
+
+::: {.callout-note title = "Interpretation"}
+
+The caterpillar plot includes a horizontal dashed line representing the reference value of the district-level random effect $u_{0j} = 0$. Each point represents the estimated district-level random effect $u_{0j}$ for district $j$, along with its 95% confidence interval (CI). Districts with $u_{0j} > 0$ and a 95% CI that does not include zero are classified as "above average", whereas those with $u_{0j} < 0$ and a 95% CI that does not include zero are classified as "below average".
+
+I plotted the district-level effects by the Community Deprivation Index (CDI) quintiles to explore their relationship. The least deprived districts (Q1) appear to have more "above average" districts than the most deprived districts (Q5). This may suggest a potential trend between the intention to quit smoking and the CDI. However, the null model does not include any covariates, so these findings should be interpreted as exploratory.
+
+Importantly, "above average" and "below average" refer to random intercepts that are higher or lower than the reference value on the log-odds scale. They do not necessarily indicate a higher or lower percentage of individuals intending to quit smoking.
+
+:::
+
+### Model 2: Included model 1 and the variables at the individual level
+
+```{r}
+m1 <- update(null_model, . ~ . + age_group + sex + marital_status + occupational_cat + edu_lvl + hh_income_q5)
+```
+
+### Model 3: Included model 2 and variables at the community leve
+
+```{r}
+m2 <- update(m1, . ~ cdi_q5 + . )
+```
+
+## Table 4
+
+```{r}
+lab <- list(
+  age_group        ~ "Age group (years)",
+  sex              ~ "Sex",
+  marital_status   ~ "Marital status",
+  occupational_cat ~ "Occupation",
+  edu_lvl          ~ "Education level",
+  hh_income_q5     ~ "Household income quintile",
+  cdi_q5            ~ "Community deprivation index"
+)
+
+t_m0 <- tbl_regression(null_model, exponentiate = TRUE, intercept = TRUE) |>
+  bold_labels() |>
+  bold_p(t = 0.05)
+
+t_m1 <- tbl_regression(m1, exponentiate = TRUE, label = lab[-7], intercept = TRUE) |>
+  bold_labels() |>
+  bold_p(t = 0.05)
+
+t_m2 <- tbl_regression(m2, exponentiate = TRUE, label = lab, intercept = TRUE) |>
+  bold_labels() |>
+  bold_p(t = 0.05)
+
+tbl_all <- tbl_merge(
+  list(t_m0, t_m1, t_m2),
+  tab_spanner = c("**Model 1 (Null)**",
+                  "**Model 2 (Individual)**",
+                  "**Model 3 (Community)**")
+) |>
+  modify_header(label ~ "**Characteristic**") |>
+  modify_caption("**Table 4: ORs for community deprivation and intention to quit smoking using multilevel**")
+
+tbl_all
+```
+
