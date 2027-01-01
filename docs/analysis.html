@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>6&nbsp; Analysis – Community deprivation on intention to quit smoking: Korea CHS 2025</title>
+<title>5&nbsp; Analysis – Community deprivation on intention to quit smoking: Korea CHS 2025</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -152,7 +152,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./analysis.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Analysis</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./analysis.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Analysis</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -180,7 +180,7 @@ window.Quarto = {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Research note</span></span></a>
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Research plan</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -191,26 +191,20 @@ window.Quarto = {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./research_plan2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Research plan</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
   <a href="./CDI.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Community Deprivation Index Korea version</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Community Deprivation Index Korea version</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./data_preprocessing.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Data preprocessing</span></span></a>
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Data preprocessing</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./analysis.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Analysis</span></span></a>
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Analysis</span></span></a>
   </div>
 </li>
     </ul>
@@ -223,22 +217,22 @@ window.Quarto = {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#library" id="toc-library" class="nav-link active" data-scroll-target="#library"><span class="header-section-number">6.1</span> Library</a></li>
-  <li><a href="#constant" id="toc-constant" class="nav-link" data-scroll-target="#constant"><span class="header-section-number">6.2</span> Constant</a></li>
-  <li><a href="#import-data" id="toc-import-data" class="nav-link" data-scroll-target="#import-data"><span class="header-section-number">6.3</span> Import data</a></li>
-  <li><a href="#function" id="toc-function" class="nav-link" data-scroll-target="#function"><span class="header-section-number">6.4</span> Function</a></li>
-  <li><a href="#analysis" id="toc-analysis" class="nav-link" data-scroll-target="#analysis"><span class="header-section-number">6.5</span> Analysis</a>
+  <li><a href="#library" id="toc-library" class="nav-link active" data-scroll-target="#library"><span class="header-section-number">5.1</span> Library</a></li>
+  <li><a href="#constant" id="toc-constant" class="nav-link" data-scroll-target="#constant"><span class="header-section-number">5.2</span> Constant</a></li>
+  <li><a href="#import-data" id="toc-import-data" class="nav-link" data-scroll-target="#import-data"><span class="header-section-number">5.3</span> Import data</a></li>
+  <li><a href="#function" id="toc-function" class="nav-link" data-scroll-target="#function"><span class="header-section-number">5.4</span> Function</a></li>
+  <li><a href="#descriptive-analysis" id="toc-descriptive-analysis" class="nav-link" data-scroll-target="#descriptive-analysis"><span class="header-section-number">5.5</span> Descriptive analysis</a>
   <ul class="collapse">
-  <li><a href="#population-characteristic" id="toc-population-characteristic" class="nav-link" data-scroll-target="#population-characteristic"><span class="header-section-number">6.5.1</span> Population characteristic</a></li>
-  <li><a href="#area-deprivation-index-by-district" id="toc-area-deprivation-index-by-district" class="nav-link" data-scroll-target="#area-deprivation-index-by-district"><span class="header-section-number">6.5.2</span> Area Deprivation Index by district</a></li>
+  <li><a href="#population-characteristic" id="toc-population-characteristic" class="nav-link" data-scroll-target="#population-characteristic"><span class="header-section-number">5.5.1</span> Population characteristic</a></li>
+  <li><a href="#area-deprivation-index-by-district" id="toc-area-deprivation-index-by-district" class="nav-link" data-scroll-target="#area-deprivation-index-by-district"><span class="header-section-number">5.5.2</span> Area Deprivation Index by district</a></li>
   </ul></li>
-  <li><a href="#multilevel-analysis" id="toc-multilevel-analysis" class="nav-link" data-scroll-target="#multilevel-analysis"><span class="header-section-number">6.6</span> Multilevel analysis</a>
+  <li><a href="#multilevel-analysis" id="toc-multilevel-analysis" class="nav-link" data-scroll-target="#multilevel-analysis"><span class="header-section-number">5.6</span> Multilevel analysis</a>
   <ul class="collapse">
-  <li><a href="#model-1-null-model" id="toc-model-1-null-model" class="nav-link" data-scroll-target="#model-1-null-model"><span class="header-section-number">6.6.1</span> Model 1: null model</a></li>
-  <li><a href="#model-2-included-model-1-and-the-variables-at-the-individual-level" id="toc-model-2-included-model-1-and-the-variables-at-the-individual-level" class="nav-link" data-scroll-target="#model-2-included-model-1-and-the-variables-at-the-individual-level"><span class="header-section-number">6.6.2</span> Model 2: Included model 1 and the variables at the individual level</a></li>
-  <li><a href="#model-3-included-model-2-and-variables-at-the-community-leve" id="toc-model-3-included-model-2-and-variables-at-the-community-leve" class="nav-link" data-scroll-target="#model-3-included-model-2-and-variables-at-the-community-leve"><span class="header-section-number">6.6.3</span> Model 3: Included model 2 and variables at the community leve</a></li>
+  <li><a href="#model-1-null-model" id="toc-model-1-null-model" class="nav-link" data-scroll-target="#model-1-null-model"><span class="header-section-number">5.6.1</span> Model 1: null model</a></li>
+  <li><a href="#model-2-included-model-1-and-the-variables-at-the-individual-level" id="toc-model-2-included-model-1-and-the-variables-at-the-individual-level" class="nav-link" data-scroll-target="#model-2-included-model-1-and-the-variables-at-the-individual-level"><span class="header-section-number">5.6.2</span> Model 2: Included model 1 and the variables at the individual level</a></li>
+  <li><a href="#model-3-included-model-2-and-variables-at-the-community-leve" id="toc-model-3-included-model-2-and-variables-at-the-community-leve" class="nav-link" data-scroll-target="#model-3-included-model-2-and-variables-at-the-community-leve"><span class="header-section-number">5.6.3</span> Model 3: Included model 2 and variables at the community leve</a></li>
   </ul></li>
-  <li><a href="#table-4" id="toc-table-4" class="nav-link" data-scroll-target="#table-4"><span class="header-section-number">6.7</span> Table 4</a></li>
+  <li><a href="#results-of-cigarettes-smokers" id="toc-results-of-cigarettes-smokers" class="nav-link" data-scroll-target="#results-of-cigarettes-smokers"><span class="header-section-number">5.7</span> Results of cigarettes smokers</a></li>
   </ul>
 </nav>
     </div>
@@ -247,7 +241,7 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Analysis</span></h1>
+<h1 class="title"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Analysis</span></h1>
 </div>
 
 
@@ -264,8 +258,8 @@ window.Quarto = {
 </header>
 
 
-<section id="library" class="level2" data-number="6.1">
-<h2 data-number="6.1" class="anchored" data-anchor-id="library"><span class="header-section-number">6.1</span> Library</h2>
+<section id="library" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="library"><span class="header-section-number">5.1</span> Library</h2>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -306,136 +300,175 @@ window.Quarto = {
 </details>
 </div>
 </section>
-<section id="constant" class="level2" data-number="6.2">
-<h2 data-number="6.2" class="anchored" data-anchor-id="constant"><span class="header-section-number">6.2</span> Constant</h2>
+<section id="constant" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="constant"><span class="header-section-number">5.2</span> Constant</h2>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>cleaned_dir <span class="ot">&lt;-</span> <span class="st">"../data/cleaned/"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
+<p>Model path</p>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>model_dir <span class="ot">&lt;-</span> <span class="st">"../data/model/"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
 </section>
-<section id="import-data" class="level2" data-number="6.3">
-<h2 data-number="6.3" class="anchored" data-anchor-id="import-data"><span class="header-section-number">6.3</span> Import data</h2>
+<section id="import-data" class="level2" data-number="5.3">
+<h2 data-number="5.3" class="anchored" data-anchor-id="import-data"><span class="header-section-number">5.3</span> Import data</h2>
 <p>Gugunsi code</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>ggs_code <span class="ot">&lt;-</span> <span class="fu">readRDS</span>(<span class="fu">paste0</span>(cleaned_dir,<span class="st">"ggs_code.rds"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>ggs_code <span class="ot">&lt;-</span> <span class="fu">readRDS</span>(<span class="fu">paste0</span>(cleaned_dir,<span class="st">"ggs_code.rds"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 <p>Korea map</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>kor_map <span class="ot">&lt;-</span> <span class="fu">readRDS</span>(<span class="fu">paste0</span>(cleaned_dir,<span class="st">"kor_map_ggs.rds"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>kor_map <span class="ot">&lt;-</span> <span class="fu">readRDS</span>(<span class="fu">paste0</span>(cleaned_dir,<span class="st">"kor_map_ggs.rds"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 <p>CDI data</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>cdi <span class="ot">&lt;-</span> <span class="fu">readRDS</span>(<span class="fu">paste0</span>(cleaned_dir,<span class="st">"cdi.rds"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>cdi <span class="ot">&lt;-</span> <span class="fu">readRDS</span>(<span class="fu">paste0</span>(cleaned_dir,<span class="st">"cdi.rds"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 <p>CHS data</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>smokers_cleaned <span class="ot">&lt;-</span> <span class="fu">readRDS</span>(<span class="fu">paste0</span>(cleaned_dir,<span class="st">"smokers_cleaned.rds"</span>))</span>
-<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>smokers_cleaned <span class="sc">%&lt;&gt;%</span></span>
-<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(</span>
-<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>    age_group,</span>
-<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>    sex,</span>
-<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>    signgu_code,</span>
-<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>    cigarettes_smoker,</span>
-<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>    htp_smoker,</span>
-<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>    e_cig_smoker,</span>
-<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>    plan_quit,</span>
-<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a>    marital_status,</span>
-<span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a>    occupational_cat,</span>
-<span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a>    edu_lvl,</span>
-<span id="cb8-15"><a href="#cb8-15" aria-hidden="true" tabindex="-1"></a>    hh_income_q5</span>
-<span id="cb8-16"><a href="#cb8-16" aria-hidden="true" tabindex="-1"></a>  ) </span>
-<span id="cb8-17"><a href="#cb8-17" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-18"><a href="#cb8-18" aria-hidden="true" tabindex="-1"></a>smokers_cleaned <span class="ot">&lt;-</span> smokers_cleaned <span class="sc">|&gt;</span></span>
-<span id="cb8-19"><a href="#cb8-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(plan_quit <span class="sc">!=</span> <span class="st">"NA"</span>) <span class="sc">|&gt;</span></span>
-<span id="cb8-20"><a href="#cb8-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
-<span id="cb8-21"><a href="#cb8-21" aria-hidden="true" tabindex="-1"></a>    <span class="at">plan_quit =</span> <span class="fu">factor</span>(</span>
-<span id="cb8-22"><a href="#cb8-22" aria-hidden="true" tabindex="-1"></a>      plan_quit,</span>
-<span id="cb8-23"><a href="#cb8-23" aria-hidden="true" tabindex="-1"></a>      <span class="at">levels =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">1</span>),</span>
-<span id="cb8-24"><a href="#cb8-24" aria-hidden="true" tabindex="-1"></a>      <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">"No (No intention)"</span>, <span class="st">"Yes (Have intention)"</span>)</span>
-<span id="cb8-25"><a href="#cb8-25" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb8-26"><a href="#cb8-26" aria-hidden="true" tabindex="-1"></a>    <span class="at">marital_status =</span> <span class="fu">factor</span>(</span>
-<span id="cb8-27"><a href="#cb8-27" aria-hidden="true" tabindex="-1"></a>      marital_status,</span>
-<span id="cb8-28"><a href="#cb8-28" aria-hidden="true" tabindex="-1"></a>      <span class="at">levels =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">1</span>),</span>
-<span id="cb8-29"><a href="#cb8-29" aria-hidden="true" tabindex="-1"></a>      <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">"Living with spouse"</span>, <span class="st">"Living without spouse"</span>)</span>
-<span id="cb8-30"><a href="#cb8-30" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb8-31"><a href="#cb8-31" aria-hidden="true" tabindex="-1"></a>    <span class="at">occupational_cat =</span> <span class="fu">factor</span>(</span>
-<span id="cb8-32"><a href="#cb8-32" aria-hidden="true" tabindex="-1"></a>      occupational_cat,</span>
-<span id="cb8-33"><a href="#cb8-33" aria-hidden="true" tabindex="-1"></a>      <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">"White"</span>, <span class="st">"Pink"</span>, <span class="st">"Blue"</span>, <span class="st">"Inoccupation"</span>)</span>
-<span id="cb8-34"><a href="#cb8-34" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb8-35"><a href="#cb8-35" aria-hidden="true" tabindex="-1"></a>    <span class="at">edu_lvl =</span> <span class="fu">factor</span>(</span>
-<span id="cb8-36"><a href="#cb8-36" aria-hidden="true" tabindex="-1"></a>      edu_lvl,</span>
-<span id="cb8-37"><a href="#cb8-37" aria-hidden="true" tabindex="-1"></a>      <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">"Middle school or less"</span>, <span class="st">"High school"</span>, <span class="st">"College or over"</span>)</span>
-<span id="cb8-38"><a href="#cb8-38" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb8-39"><a href="#cb8-39" aria-hidden="true" tabindex="-1"></a>    <span class="at">hh_income_q5 =</span> <span class="fu">factor</span>(hh_income_q5, <span class="at">labels =</span> <span class="fu">paste0</span>(<span class="st">"Q"</span>, <span class="dv">1</span><span class="sc">:</span><span class="dv">5</span>)),</span>
-<span id="cb8-40"><a href="#cb8-40" aria-hidden="true" tabindex="-1"></a>    <span class="at">signgu_code =</span> <span class="fu">factor</span>(signgu_code)</span>
-<span id="cb8-41"><a href="#cb8-41" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
-<span id="cb8-42"><a href="#cb8-42" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(cdi[, <span class="fu">c</span>(<span class="st">"code_5"</span>, <span class="st">"cdi_q5"</span>)], <span class="at">by =</span> <span class="fu">join_by</span>(signgu_code <span class="sc">==</span> code_5))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>smokers_cleaned <span class="ot">&lt;-</span> <span class="fu">readRDS</span>(<span class="fu">paste0</span>(cleaned_dir,<span class="st">"smokers_cleaned.rds"</span>))</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>smokers_cleaned <span class="sc">%&lt;&gt;%</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(</span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>    age_group,</span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>    sex,</span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>    signgu_code,</span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>    cigarettes_smoker,</span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>    htp_smoker,</span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>    e_cig_smoker,</span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a>    plan_quit,</span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a>    marital_status,</span>
+<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a>    occupational_cat,</span>
+<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a>    edu_lvl,</span>
+<span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a>    hh_income_q5</span>
+<span id="cb9-16"><a href="#cb9-16" aria-hidden="true" tabindex="-1"></a>  ) </span>
+<span id="cb9-17"><a href="#cb9-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-18"><a href="#cb9-18" aria-hidden="true" tabindex="-1"></a>smokers_cleaned <span class="ot">&lt;-</span> smokers_cleaned <span class="sc">|&gt;</span></span>
+<span id="cb9-19"><a href="#cb9-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(plan_quit <span class="sc">!=</span> <span class="st">"NA"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb9-20"><a href="#cb9-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb9-21"><a href="#cb9-21" aria-hidden="true" tabindex="-1"></a>    <span class="at">plan_quit =</span> <span class="fu">factor</span>(</span>
+<span id="cb9-22"><a href="#cb9-22" aria-hidden="true" tabindex="-1"></a>      plan_quit,</span>
+<span id="cb9-23"><a href="#cb9-23" aria-hidden="true" tabindex="-1"></a>      <span class="at">levels =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">1</span>),</span>
+<span id="cb9-24"><a href="#cb9-24" aria-hidden="true" tabindex="-1"></a>      <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">"No (No intention)"</span>, <span class="st">"Yes (Have intention)"</span>)</span>
+<span id="cb9-25"><a href="#cb9-25" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb9-26"><a href="#cb9-26" aria-hidden="true" tabindex="-1"></a>    <span class="at">marital_status =</span> <span class="fu">factor</span>(</span>
+<span id="cb9-27"><a href="#cb9-27" aria-hidden="true" tabindex="-1"></a>      marital_status,</span>
+<span id="cb9-28"><a href="#cb9-28" aria-hidden="true" tabindex="-1"></a>      <span class="at">levels =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">1</span>),</span>
+<span id="cb9-29"><a href="#cb9-29" aria-hidden="true" tabindex="-1"></a>      <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">"Living with spouse"</span>, <span class="st">"Living without spouse"</span>)</span>
+<span id="cb9-30"><a href="#cb9-30" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb9-31"><a href="#cb9-31" aria-hidden="true" tabindex="-1"></a>    <span class="at">occupational_cat =</span> <span class="fu">factor</span>(</span>
+<span id="cb9-32"><a href="#cb9-32" aria-hidden="true" tabindex="-1"></a>      occupational_cat,</span>
+<span id="cb9-33"><a href="#cb9-33" aria-hidden="true" tabindex="-1"></a>      <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">"White"</span>, <span class="st">"Pink"</span>, <span class="st">"Blue"</span>, <span class="st">"Inoccupation"</span>)</span>
+<span id="cb9-34"><a href="#cb9-34" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb9-35"><a href="#cb9-35" aria-hidden="true" tabindex="-1"></a>    <span class="at">edu_lvl =</span> <span class="fu">factor</span>(</span>
+<span id="cb9-36"><a href="#cb9-36" aria-hidden="true" tabindex="-1"></a>      edu_lvl,</span>
+<span id="cb9-37"><a href="#cb9-37" aria-hidden="true" tabindex="-1"></a>      <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">"Middle school or less"</span>, <span class="st">"High school"</span>, <span class="st">"College or over"</span>)</span>
+<span id="cb9-38"><a href="#cb9-38" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb9-39"><a href="#cb9-39" aria-hidden="true" tabindex="-1"></a>    <span class="at">hh_income_q5 =</span> <span class="fu">factor</span>(hh_income_q5, <span class="at">labels =</span> <span class="fu">paste0</span>(<span class="st">"Q"</span>, <span class="dv">1</span><span class="sc">:</span><span class="dv">5</span>)),</span>
+<span id="cb9-40"><a href="#cb9-40" aria-hidden="true" tabindex="-1"></a>    <span class="at">signgu_code =</span> <span class="fu">factor</span>(signgu_code)</span>
+<span id="cb9-41"><a href="#cb9-41" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb9-42"><a href="#cb9-42" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(cdi[, <span class="fu">c</span>(<span class="st">"code_5"</span>, <span class="st">"cdi_q5"</span>)], <span class="at">by =</span> <span class="fu">join_by</span>(signgu_code <span class="sc">==</span> code_5))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 </section>
-<section id="function" class="level2" data-number="6.4">
-<h2 data-number="6.4" class="anchored" data-anchor-id="function"><span class="header-section-number">6.4</span> Function</h2>
+<section id="function" class="level2" data-number="5.4">
+<h2 data-number="5.4" class="anchored" data-anchor-id="function"><span class="header-section-number">5.4</span> Function</h2>
+<p>To generate table 1</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>tbl_1 <span class="ot">&lt;-</span> <span class="cf">function</span>(data){</span>
-<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>  data <span class="sc">|&gt;</span></span>
-<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tbl_summary</span>(<span class="at">by =</span> plan_quit,</span>
-<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>                <span class="at">label =</span> <span class="fu">c</span>(sex <span class="sc">~</span> <span class="st">"Sex"</span>,</span>
-<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>                          age_group <span class="sc">~</span> <span class="st">"Age (Years)"</span>,</span>
-<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>                          marital_status <span class="sc">~</span> <span class="st">"Marital Status"</span>,</span>
-<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>                          occupational_cat <span class="sc">~</span> <span class="st">"Occupational categories"</span>,</span>
-<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>                          edu_lvl <span class="sc">~</span> <span class="st">"Education level"</span>,</span>
-<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>                          hh_income_q5 <span class="sc">~</span> <span class="st">"Income quintiles"</span>,</span>
-<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>                          cdi_q5 <span class="sc">~</span> <span class="st">"Community Deprivation Index"</span>),</span>
-<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a>                <span class="at">digits =</span> <span class="fu">all_categorical</span>() <span class="sc">~</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">1</span>),</span>
-<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a>                <span class="at">include =</span> <span class="fu">c</span>(cdi_q5, plan_quit,sex,age_group,marital_status,occupational_cat, edu_lvl,hh_income_q5)) <span class="sc">|&gt;</span></span>
-<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a>    <span class="fu">add_overall</span>(</span>
-<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a>      <span class="at">last =</span> <span class="cn">FALSE</span>, <span class="co"># Set to TRUE to place the Overall column on the right</span></span>
-<span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a>      <span class="at">col_label =</span> <span class="st">"**Total**  </span><span class="sc">\n</span><span class="st">N = {style_number(N)}"</span> <span class="co"># Customize header text</span></span>
-<span id="cb9-16"><a href="#cb9-16" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
-<span id="cb9-17"><a href="#cb9-17" aria-hidden="true" tabindex="-1"></a>    <span class="fu">modify_table_body</span>(<span class="sc">~</span> .x <span class="sc">|&gt;</span> <span class="fu">relocate</span>(stat_2, <span class="at">.before =</span> stat_1)) <span class="sc">|&gt;</span></span>
-<span id="cb9-18"><a href="#cb9-18" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bold_labels</span>() <span class="sc">|&gt;</span></span>
-<span id="cb9-19"><a href="#cb9-19" aria-hidden="true" tabindex="-1"></a>    <span class="fu">add_variable_group_header</span>(</span>
-<span id="cb9-20"><a href="#cb9-20" aria-hidden="true" tabindex="-1"></a>      <span class="at">header =</span> <span class="st">"Community-level"</span>,</span>
-<span id="cb9-21"><a href="#cb9-21" aria-hidden="true" tabindex="-1"></a>      <span class="at">variables =</span> <span class="fu">c</span>(cdi_q5)</span>
-<span id="cb9-22"><a href="#cb9-22" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
-<span id="cb9-23"><a href="#cb9-23" aria-hidden="true" tabindex="-1"></a>    <span class="fu">add_variable_group_header</span>(</span>
-<span id="cb9-24"><a href="#cb9-24" aria-hidden="true" tabindex="-1"></a>      <span class="at">header =</span> <span class="st">"Individual-level"</span>,</span>
-<span id="cb9-25"><a href="#cb9-25" aria-hidden="true" tabindex="-1"></a>      <span class="at">variables =</span> <span class="fu">c</span>(sex,age_group,marital_status,occupational_cat, edu_lvl, hh_income_q5)</span>
-<span id="cb9-26"><a href="#cb9-26" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span> </span>
-<span id="cb9-27"><a href="#cb9-27" aria-hidden="true" tabindex="-1"></a>    <span class="fu">add_p</span>() </span>
-<span id="cb9-28"><a href="#cb9-28" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>tbl_1 <span class="ot">&lt;-</span> <span class="cf">function</span>(data){</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>  data <span class="sc">|&gt;</span></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tbl_summary</span>(<span class="at">by =</span> plan_quit,</span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>                <span class="at">label =</span> <span class="fu">c</span>(sex <span class="sc">~</span> <span class="st">"Sex"</span>,</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>                          age_group <span class="sc">~</span> <span class="st">"Age (Years)"</span>,</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>                          marital_status <span class="sc">~</span> <span class="st">"Marital Status"</span>,</span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>                          occupational_cat <span class="sc">~</span> <span class="st">"Occupational categories"</span>,</span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>                          edu_lvl <span class="sc">~</span> <span class="st">"Education level"</span>,</span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a>                          hh_income_q5 <span class="sc">~</span> <span class="st">"Income quintiles"</span>,</span>
+<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a>                          cdi_q5 <span class="sc">~</span> <span class="st">"Community Deprivation Index"</span>),</span>
+<span id="cb10-11"><a href="#cb10-11" aria-hidden="true" tabindex="-1"></a>                <span class="at">digits =</span> <span class="fu">all_categorical</span>() <span class="sc">~</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">1</span>),</span>
+<span id="cb10-12"><a href="#cb10-12" aria-hidden="true" tabindex="-1"></a>                <span class="at">include =</span> <span class="fu">c</span>(cdi_q5, plan_quit,sex,age_group,marital_status,occupational_cat, edu_lvl,hh_income_q5)) <span class="sc">|&gt;</span></span>
+<span id="cb10-13"><a href="#cb10-13" aria-hidden="true" tabindex="-1"></a>    <span class="fu">add_overall</span>(</span>
+<span id="cb10-14"><a href="#cb10-14" aria-hidden="true" tabindex="-1"></a>      <span class="at">last =</span> <span class="cn">FALSE</span>, <span class="co"># Set to TRUE to place the Overall column on the right</span></span>
+<span id="cb10-15"><a href="#cb10-15" aria-hidden="true" tabindex="-1"></a>      <span class="at">col_label =</span> <span class="st">"**Total**  </span><span class="sc">\n</span><span class="st">N = {style_number(N)}"</span> <span class="co"># Customize header text</span></span>
+<span id="cb10-16"><a href="#cb10-16" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
+<span id="cb10-17"><a href="#cb10-17" aria-hidden="true" tabindex="-1"></a>    <span class="fu">modify_table_body</span>(<span class="sc">~</span> .x <span class="sc">|&gt;</span> <span class="fu">relocate</span>(stat_2, <span class="at">.before =</span> stat_1)) <span class="sc">|&gt;</span></span>
+<span id="cb10-18"><a href="#cb10-18" aria-hidden="true" tabindex="-1"></a>    <span class="fu">bold_labels</span>() <span class="sc">|&gt;</span></span>
+<span id="cb10-19"><a href="#cb10-19" aria-hidden="true" tabindex="-1"></a>    <span class="fu">add_variable_group_header</span>(</span>
+<span id="cb10-20"><a href="#cb10-20" aria-hidden="true" tabindex="-1"></a>      <span class="at">header =</span> <span class="st">"Community-level"</span>,</span>
+<span id="cb10-21"><a href="#cb10-21" aria-hidden="true" tabindex="-1"></a>      <span class="at">variables =</span> <span class="fu">c</span>(cdi_q5)</span>
+<span id="cb10-22"><a href="#cb10-22" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span></span>
+<span id="cb10-23"><a href="#cb10-23" aria-hidden="true" tabindex="-1"></a>    <span class="fu">add_variable_group_header</span>(</span>
+<span id="cb10-24"><a href="#cb10-24" aria-hidden="true" tabindex="-1"></a>      <span class="at">header =</span> <span class="st">"Individual-level"</span>,</span>
+<span id="cb10-25"><a href="#cb10-25" aria-hidden="true" tabindex="-1"></a>      <span class="at">variables =</span> <span class="fu">c</span>(sex,age_group,marital_status,occupational_cat, edu_lvl, hh_income_q5)</span>
+<span id="cb10-26"><a href="#cb10-26" aria-hidden="true" tabindex="-1"></a>    ) <span class="sc">|&gt;</span> </span>
+<span id="cb10-27"><a href="#cb10-27" aria-hidden="true" tabindex="-1"></a>    <span class="fu">add_p</span>() </span>
+<span id="cb10-28"><a href="#cb10-28" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<p>To generate table for multilevel analysis</p>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>glance_re <span class="ot">&lt;-</span> <span class="cf">function</span>(x, ...) <span class="fu">re_stats</span>(x)</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>add_re <span class="ot">&lt;-</span> <span class="cf">function</span>(tbl) {</span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>  tbl <span class="sc">|&gt;</span></span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">add_glance_table</span>(</span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>      <span class="at">include =</span> <span class="fu">c</span>(var_district),</span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>      <span class="at">label =</span> <span class="fu">list</span>(</span>
+<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>        var_district <span class="sc">~</span> <span class="st">"District variance"</span></span>
+<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a>        <span class="co"># icc          ~ "ICC (%)"</span></span>
+<span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a>      ),</span>
+<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a>      <span class="at">glance_fun =</span> glance_re,</span>
+<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a>      <span class="at">fmt_fun =</span> <span class="fu">list</span>(</span>
+<span id="cb11-13"><a href="#cb11-13" aria-hidden="true" tabindex="-1"></a>        var_district <span class="sc">~</span> <span class="cf">function</span>(x) <span class="fu">sprintf</span>(<span class="st">"%.3f"</span>, x)</span>
+<span id="cb11-14"><a href="#cb11-14" aria-hidden="true" tabindex="-1"></a>        <span class="co"># icc          ~ function(x) sprintf("%.1f", 100 * x)</span></span>
+<span id="cb11-15"><a href="#cb11-15" aria-hidden="true" tabindex="-1"></a>      )</span>
+<span id="cb11-16"><a href="#cb11-16" aria-hidden="true" tabindex="-1"></a>    ) </span>
+<span id="cb11-17"><a href="#cb11-17" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb11-18"><a href="#cb11-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-19"><a href="#cb11-19" aria-hidden="true" tabindex="-1"></a>re_stats <span class="ot">&lt;-</span> <span class="cf">function</span>(m, <span class="at">grp =</span> <span class="st">"signgu_code"</span>) {</span>
+<span id="cb11-20"><a href="#cb11-20" aria-hidden="true" tabindex="-1"></a>  v <span class="ot">&lt;-</span> <span class="fu">as.numeric</span>(<span class="fu">VarCorr</span>(m)[[grp]])</span>
+<span id="cb11-21"><a href="#cb11-21" aria-hidden="true" tabindex="-1"></a>  tibble<span class="sc">::</span><span class="fu">tibble</span>(</span>
+<span id="cb11-22"><a href="#cb11-22" aria-hidden="true" tabindex="-1"></a>    <span class="at">var_district =</span> v,                                  <span class="co"># district variance (log-odds scale)</span></span>
+<span id="cb11-23"><a href="#cb11-23" aria-hidden="true" tabindex="-1"></a>    <span class="at">icc          =</span> v <span class="sc">/</span> (v <span class="sc">+</span> pi<span class="sc">^</span><span class="dv">2</span> <span class="sc">/</span> <span class="dv">3</span>)</span>
+<span id="cb11-24"><a href="#cb11-24" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb11-25"><a href="#cb11-25" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 </section>
-<section id="analysis" class="level2" data-number="6.5">
-<h2 data-number="6.5" class="anchored" data-anchor-id="analysis"><span class="header-section-number">6.5</span> Analysis</h2>
+<section id="descriptive-analysis" class="level2" data-number="5.5">
+<h2 data-number="5.5" class="anchored" data-anchor-id="descriptive-analysis"><span class="header-section-number">5.5</span> Descriptive analysis</h2>
 <p>Join cdi and ggs code</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>cdi <span class="ot">&lt;-</span> cdi <span class="sc">|&gt;</span></span>
-<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(address, cdi_q5) <span class="sc">|&gt;</span></span>
-<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(ggs_code, <span class="at">by =</span> <span class="fu">join_by</span>(<span class="st">"address"</span> <span class="sc">==</span> <span class="st">"full_name"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>cdi <span class="ot">&lt;-</span> cdi <span class="sc">|&gt;</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(address, cdi_q5) <span class="sc">|&gt;</span></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(ggs_code, <span class="at">by =</span> <span class="fu">join_by</span>(<span class="st">"address"</span> <span class="sc">==</span> <span class="st">"full_name"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
-<section id="population-characteristic" class="level3" data-number="6.5.1">
-<h3 data-number="6.5.1" class="anchored" data-anchor-id="population-characteristic"><span class="header-section-number">6.5.1</span> Population characteristic</h3>
+<section id="population-characteristic" class="level3" data-number="5.5.1">
+<h3 data-number="5.5.1" class="anchored" data-anchor-id="population-characteristic"><span class="header-section-number">5.5.1</span> Population characteristic</h3>
 <div class="tabset-margin-container"></div><div class="panel-tabset nav-pills">
 <ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">Cigarettes smokers</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">Heated tobacco products smokers</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href="">E-cigarettes smokers</a></li></ul>
 <div class="tab-content nav-pills">
@@ -443,33 +476,33 @@ window.Quarto = {
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>cig_smk <span class="ot">&lt;-</span> smokers_cleaned <span class="sc">|&gt;</span></span>
-<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(cigarettes_smoker <span class="sc">==</span> <span class="dv">1</span>) <span class="sc">|&gt;</span></span>
-<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="sc">-</span><span class="fu">c</span>(htp_smoker, e_cig_smoker)) <span class="sc">|&gt;</span> </span>
-<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">drop_na</span>() </span>
-<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>cig_smk <span class="sc">|&gt;</span></span>
-<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tbl_1</span>() <span class="sc">|&gt;</span> </span>
-<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">modify_caption</span>(<span class="st">"**Table 1: General characteristics of cigarettes smokers**"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>cig_smk <span class="ot">&lt;-</span> smokers_cleaned <span class="sc">|&gt;</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(cigarettes_smoker <span class="sc">==</span> <span class="dv">1</span>) <span class="sc">|&gt;</span></span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="sc">-</span><span class="fu">c</span>(htp_smoker, e_cig_smoker)) <span class="sc">|&gt;</span> </span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">drop_na</span>() </span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>cig_smk <span class="sc">|&gt;</span></span>
+<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tbl_1</span>() <span class="sc">|&gt;</span> </span>
+<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">modify_caption</span>(<span class="st">"**Table 1: General characteristics of cigarettes smokers**"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="rgbcznrbtt" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#rgbcznrbtt table {
+<div id="ghsyakxuvg" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#ghsyakxuvg table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#rgbcznrbtt thead, #rgbcznrbtt tbody, #rgbcznrbtt tfoot, #rgbcznrbtt tr, #rgbcznrbtt td, #rgbcznrbtt th {
+#ghsyakxuvg thead, #ghsyakxuvg tbody, #ghsyakxuvg tfoot, #ghsyakxuvg tr, #ghsyakxuvg td, #ghsyakxuvg th {
   border-style: none;
 }
 
-#rgbcznrbtt p {
+#ghsyakxuvg p {
   margin: 0;
   padding: 0;
 }
 
-#rgbcznrbtt .gt_table {
+#ghsyakxuvg .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -495,12 +528,12 @@ window.Quarto = {
   border-left-color: #D3D3D3;
 }
 
-#rgbcznrbtt .gt_caption {
+#ghsyakxuvg .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#rgbcznrbtt .gt_title {
+#ghsyakxuvg .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -512,7 +545,7 @@ window.Quarto = {
   border-bottom-width: 0;
 }
 
-#rgbcznrbtt .gt_subtitle {
+#ghsyakxuvg .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -524,7 +557,7 @@ window.Quarto = {
   border-top-width: 0;
 }
 
-#rgbcznrbtt .gt_heading {
+#ghsyakxuvg .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -536,13 +569,13 @@ window.Quarto = {
   border-right-color: #D3D3D3;
 }
 
-#rgbcznrbtt .gt_bottom_border {
+#ghsyakxuvg .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#rgbcznrbtt .gt_col_headings {
+#ghsyakxuvg .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -557,7 +590,7 @@ window.Quarto = {
   border-right-color: #D3D3D3;
 }
 
-#rgbcznrbtt .gt_col_heading {
+#ghsyakxuvg .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -577,7 +610,7 @@ window.Quarto = {
   overflow-x: hidden;
 }
 
-#rgbcznrbtt .gt_column_spanner_outer {
+#ghsyakxuvg .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -589,15 +622,15 @@ window.Quarto = {
   padding-right: 4px;
 }
 
-#rgbcznrbtt .gt_column_spanner_outer:first-child {
+#ghsyakxuvg .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#rgbcznrbtt .gt_column_spanner_outer:last-child {
+#ghsyakxuvg .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#rgbcznrbtt .gt_column_spanner {
+#ghsyakxuvg .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -609,11 +642,11 @@ window.Quarto = {
   width: 100%;
 }
 
-#rgbcznrbtt .gt_spanner_row {
+#ghsyakxuvg .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#rgbcznrbtt .gt_group_heading {
+#ghsyakxuvg .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -639,7 +672,7 @@ window.Quarto = {
   text-align: left;
 }
 
-#rgbcznrbtt .gt_empty_group_heading {
+#ghsyakxuvg .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -654,15 +687,15 @@ window.Quarto = {
   vertical-align: middle;
 }
 
-#rgbcznrbtt .gt_from_md > :first-child {
+#ghsyakxuvg .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#rgbcznrbtt .gt_from_md > :last-child {
+#ghsyakxuvg .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#rgbcznrbtt .gt_row {
+#ghsyakxuvg .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -681,7 +714,7 @@ window.Quarto = {
   overflow-x: hidden;
 }
 
-#rgbcznrbtt .gt_stub {
+#ghsyakxuvg .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -694,7 +727,7 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#rgbcznrbtt .gt_stub_row_group {
+#ghsyakxuvg .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -708,15 +741,15 @@ window.Quarto = {
   vertical-align: top;
 }
 
-#rgbcznrbtt .gt_row_group_first td {
+#ghsyakxuvg .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#rgbcznrbtt .gt_row_group_first th {
+#ghsyakxuvg .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#rgbcznrbtt .gt_summary_row {
+#ghsyakxuvg .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -726,16 +759,16 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#rgbcznrbtt .gt_first_summary_row {
+#ghsyakxuvg .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#rgbcznrbtt .gt_first_summary_row.thick {
+#ghsyakxuvg .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#rgbcznrbtt .gt_last_summary_row {
+#ghsyakxuvg .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -745,7 +778,7 @@ window.Quarto = {
   border-bottom-color: #D3D3D3;
 }
 
-#rgbcznrbtt .gt_grand_summary_row {
+#ghsyakxuvg .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -755,7 +788,7 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#rgbcznrbtt .gt_first_grand_summary_row {
+#ghsyakxuvg .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -765,7 +798,7 @@ window.Quarto = {
   border-top-color: #D3D3D3;
 }
 
-#rgbcznrbtt .gt_last_grand_summary_row_top {
+#ghsyakxuvg .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -775,11 +808,11 @@ window.Quarto = {
   border-bottom-color: #D3D3D3;
 }
 
-#rgbcznrbtt .gt_striped {
+#ghsyakxuvg .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#rgbcznrbtt .gt_table_body {
+#ghsyakxuvg .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -788,7 +821,7 @@ window.Quarto = {
   border-bottom-color: #D3D3D3;
 }
 
-#rgbcznrbtt .gt_footnotes {
+#ghsyakxuvg .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -802,7 +835,7 @@ window.Quarto = {
   border-right-color: #D3D3D3;
 }
 
-#rgbcznrbtt .gt_footnote {
+#ghsyakxuvg .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -811,7 +844,7 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#rgbcznrbtt .gt_sourcenotes {
+#ghsyakxuvg .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -825,7 +858,7 @@ window.Quarto = {
   border-right-color: #D3D3D3;
 }
 
-#rgbcznrbtt .gt_sourcenote {
+#ghsyakxuvg .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -833,72 +866,72 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#rgbcznrbtt .gt_left {
+#ghsyakxuvg .gt_left {
   text-align: left;
 }
 
-#rgbcznrbtt .gt_center {
+#ghsyakxuvg .gt_center {
   text-align: center;
 }
 
-#rgbcznrbtt .gt_right {
+#ghsyakxuvg .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#rgbcznrbtt .gt_font_normal {
+#ghsyakxuvg .gt_font_normal {
   font-weight: normal;
 }
 
-#rgbcznrbtt .gt_font_bold {
+#ghsyakxuvg .gt_font_bold {
   font-weight: bold;
 }
 
-#rgbcznrbtt .gt_font_italic {
+#ghsyakxuvg .gt_font_italic {
   font-style: italic;
 }
 
-#rgbcznrbtt .gt_super {
+#ghsyakxuvg .gt_super {
   font-size: 65%;
 }
 
-#rgbcznrbtt .gt_footnote_marks {
+#ghsyakxuvg .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#rgbcznrbtt .gt_asterisk {
+#ghsyakxuvg .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#rgbcznrbtt .gt_indent_1 {
+#ghsyakxuvg .gt_indent_1 {
   text-indent: 5px;
 }
 
-#rgbcznrbtt .gt_indent_2 {
+#ghsyakxuvg .gt_indent_2 {
   text-indent: 10px;
 }
 
-#rgbcznrbtt .gt_indent_3 {
+#ghsyakxuvg .gt_indent_3 {
   text-indent: 15px;
 }
 
-#rgbcznrbtt .gt_indent_4 {
+#ghsyakxuvg .gt_indent_4 {
   text-indent: 20px;
 }
 
-#rgbcznrbtt .gt_indent_5 {
+#ghsyakxuvg .gt_indent_5 {
   text-indent: 25px;
 }
 
-#rgbcznrbtt .katex-display {
+#ghsyakxuvg .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#rgbcznrbtt div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#ghsyakxuvg div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1244,33 +1277,33 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>htp_smk <span class="ot">&lt;-</span> smokers_cleaned <span class="sc">|&gt;</span></span>
-<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(htp_smoker <span class="sc">==</span> <span class="dv">1</span>) <span class="sc">|&gt;</span></span>
-<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="sc">-</span><span class="fu">c</span>(cigarettes_smoker, e_cig_smoker)) <span class="sc">|&gt;</span> </span>
-<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">drop_na</span>()</span>
-<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>htp_smk <span class="sc">|&gt;</span></span>
-<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tbl_1</span>() <span class="sc">|&gt;</span> </span>
-<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">modify_caption</span>(<span class="st">"**Table 2: General characteristics of heated tobacco products smokers**"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>htp_smk <span class="ot">&lt;-</span> smokers_cleaned <span class="sc">|&gt;</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(htp_smoker <span class="sc">==</span> <span class="dv">1</span>) <span class="sc">|&gt;</span></span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="sc">-</span><span class="fu">c</span>(cigarettes_smoker, e_cig_smoker)) <span class="sc">|&gt;</span> </span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">drop_na</span>()</span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>htp_smk <span class="sc">|&gt;</span></span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tbl_1</span>() <span class="sc">|&gt;</span> </span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">modify_caption</span>(<span class="st">"**Table 2: General characteristics of heated tobacco products smokers**"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="pydqegywbs" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#pydqegywbs table {
+<div id="ehrjqcercu" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#ehrjqcercu table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#pydqegywbs thead, #pydqegywbs tbody, #pydqegywbs tfoot, #pydqegywbs tr, #pydqegywbs td, #pydqegywbs th {
+#ehrjqcercu thead, #ehrjqcercu tbody, #ehrjqcercu tfoot, #ehrjqcercu tr, #ehrjqcercu td, #ehrjqcercu th {
   border-style: none;
 }
 
-#pydqegywbs p {
+#ehrjqcercu p {
   margin: 0;
   padding: 0;
 }
 
-#pydqegywbs .gt_table {
+#ehrjqcercu .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1296,12 +1329,12 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   border-left-color: #D3D3D3;
 }
 
-#pydqegywbs .gt_caption {
+#ehrjqcercu .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#pydqegywbs .gt_title {
+#ehrjqcercu .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1313,7 +1346,7 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   border-bottom-width: 0;
 }
 
-#pydqegywbs .gt_subtitle {
+#ehrjqcercu .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1325,7 +1358,7 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   border-top-width: 0;
 }
 
-#pydqegywbs .gt_heading {
+#ehrjqcercu .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1337,13 +1370,13 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   border-right-color: #D3D3D3;
 }
 
-#pydqegywbs .gt_bottom_border {
+#ehrjqcercu .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#pydqegywbs .gt_col_headings {
+#ehrjqcercu .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1358,7 +1391,7 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   border-right-color: #D3D3D3;
 }
 
-#pydqegywbs .gt_col_heading {
+#ehrjqcercu .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1378,7 +1411,7 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   overflow-x: hidden;
 }
 
-#pydqegywbs .gt_column_spanner_outer {
+#ehrjqcercu .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1390,15 +1423,15 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   padding-right: 4px;
 }
 
-#pydqegywbs .gt_column_spanner_outer:first-child {
+#ehrjqcercu .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#pydqegywbs .gt_column_spanner_outer:last-child {
+#ehrjqcercu .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#pydqegywbs .gt_column_spanner {
+#ehrjqcercu .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1410,11 +1443,11 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   width: 100%;
 }
 
-#pydqegywbs .gt_spanner_row {
+#ehrjqcercu .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#pydqegywbs .gt_group_heading {
+#ehrjqcercu .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1440,7 +1473,7 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   text-align: left;
 }
 
-#pydqegywbs .gt_empty_group_heading {
+#ehrjqcercu .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1455,15 +1488,15 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   vertical-align: middle;
 }
 
-#pydqegywbs .gt_from_md > :first-child {
+#ehrjqcercu .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#pydqegywbs .gt_from_md > :last-child {
+#ehrjqcercu .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#pydqegywbs .gt_row {
+#ehrjqcercu .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1482,7 +1515,7 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   overflow-x: hidden;
 }
 
-#pydqegywbs .gt_stub {
+#ehrjqcercu .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1495,7 +1528,7 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   padding-right: 5px;
 }
 
-#pydqegywbs .gt_stub_row_group {
+#ehrjqcercu .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1509,15 +1542,15 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   vertical-align: top;
 }
 
-#pydqegywbs .gt_row_group_first td {
+#ehrjqcercu .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#pydqegywbs .gt_row_group_first th {
+#ehrjqcercu .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#pydqegywbs .gt_summary_row {
+#ehrjqcercu .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1527,16 +1560,16 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   padding-right: 5px;
 }
 
-#pydqegywbs .gt_first_summary_row {
+#ehrjqcercu .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#pydqegywbs .gt_first_summary_row.thick {
+#ehrjqcercu .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#pydqegywbs .gt_last_summary_row {
+#ehrjqcercu .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1546,7 +1579,7 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   border-bottom-color: #D3D3D3;
 }
 
-#pydqegywbs .gt_grand_summary_row {
+#ehrjqcercu .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1556,7 +1589,7 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   padding-right: 5px;
 }
 
-#pydqegywbs .gt_first_grand_summary_row {
+#ehrjqcercu .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1566,7 +1599,7 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   border-top-color: #D3D3D3;
 }
 
-#pydqegywbs .gt_last_grand_summary_row_top {
+#ehrjqcercu .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1576,11 +1609,11 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   border-bottom-color: #D3D3D3;
 }
 
-#pydqegywbs .gt_striped {
+#ehrjqcercu .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#pydqegywbs .gt_table_body {
+#ehrjqcercu .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1589,7 +1622,7 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   border-bottom-color: #D3D3D3;
 }
 
-#pydqegywbs .gt_footnotes {
+#ehrjqcercu .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1603,7 +1636,7 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   border-right-color: #D3D3D3;
 }
 
-#pydqegywbs .gt_footnote {
+#ehrjqcercu .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1612,7 +1645,7 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   padding-right: 5px;
 }
 
-#pydqegywbs .gt_sourcenotes {
+#ehrjqcercu .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1626,7 +1659,7 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   border-right-color: #D3D3D3;
 }
 
-#pydqegywbs .gt_sourcenote {
+#ehrjqcercu .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1634,72 +1667,72 @@ N = 22,081<span class="gt_footnote_marks" style="white-space:nowrap;font-style:i
   padding-right: 5px;
 }
 
-#pydqegywbs .gt_left {
+#ehrjqcercu .gt_left {
   text-align: left;
 }
 
-#pydqegywbs .gt_center {
+#ehrjqcercu .gt_center {
   text-align: center;
 }
 
-#pydqegywbs .gt_right {
+#ehrjqcercu .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#pydqegywbs .gt_font_normal {
+#ehrjqcercu .gt_font_normal {
   font-weight: normal;
 }
 
-#pydqegywbs .gt_font_bold {
+#ehrjqcercu .gt_font_bold {
   font-weight: bold;
 }
 
-#pydqegywbs .gt_font_italic {
+#ehrjqcercu .gt_font_italic {
   font-style: italic;
 }
 
-#pydqegywbs .gt_super {
+#ehrjqcercu .gt_super {
   font-size: 65%;
 }
 
-#pydqegywbs .gt_footnote_marks {
+#ehrjqcercu .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#pydqegywbs .gt_asterisk {
+#ehrjqcercu .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#pydqegywbs .gt_indent_1 {
+#ehrjqcercu .gt_indent_1 {
   text-indent: 5px;
 }
 
-#pydqegywbs .gt_indent_2 {
+#ehrjqcercu .gt_indent_2 {
   text-indent: 10px;
 }
 
-#pydqegywbs .gt_indent_3 {
+#ehrjqcercu .gt_indent_3 {
   text-indent: 15px;
 }
 
-#pydqegywbs .gt_indent_4 {
+#ehrjqcercu .gt_indent_4 {
   text-indent: 20px;
 }
 
-#pydqegywbs .gt_indent_5 {
+#ehrjqcercu .gt_indent_5 {
   text-indent: 25px;
 }
 
-#pydqegywbs .katex-display {
+#ehrjqcercu .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#pydqegywbs div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#ehrjqcercu div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -2045,33 +2078,33 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>htp_smk <span class="ot">&lt;-</span> smokers_cleaned <span class="sc">|&gt;</span></span>
-<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(e_cig_smoker <span class="sc">==</span> <span class="dv">1</span> <span class="sc">&amp;</span> plan_quit <span class="sc">!=</span> <span class="st">"NA"</span>) <span class="sc">|&gt;</span></span>
-<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="sc">-</span><span class="fu">c</span>(cigarettes_smoker, htp_smoker)) <span class="sc">|&gt;</span> </span>
-<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">drop_na</span>()</span>
-<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>htp_smk <span class="sc">|&gt;</span></span>
-<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tbl_1</span>() <span class="sc">|&gt;</span> </span>
-<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">modify_caption</span>(<span class="st">"**Table 3: General characteristics of e-cigarettes smokers**"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>htp_smk <span class="ot">&lt;-</span> smokers_cleaned <span class="sc">|&gt;</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(e_cig_smoker <span class="sc">==</span> <span class="dv">1</span> <span class="sc">&amp;</span> plan_quit <span class="sc">!=</span> <span class="st">"NA"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="sc">-</span><span class="fu">c</span>(cigarettes_smoker, htp_smoker)) <span class="sc">|&gt;</span> </span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">drop_na</span>()</span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>htp_smk <span class="sc">|&gt;</span></span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tbl_1</span>() <span class="sc">|&gt;</span> </span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">modify_caption</span>(<span class="st">"**Table 3: General characteristics of e-cigarettes smokers**"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="zyabzswmzp" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#zyabzswmzp table {
+<div id="dmnuswzieq" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#dmnuswzieq table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#zyabzswmzp thead, #zyabzswmzp tbody, #zyabzswmzp tfoot, #zyabzswmzp tr, #zyabzswmzp td, #zyabzswmzp th {
+#dmnuswzieq thead, #dmnuswzieq tbody, #dmnuswzieq tfoot, #dmnuswzieq tr, #dmnuswzieq td, #dmnuswzieq th {
   border-style: none;
 }
 
-#zyabzswmzp p {
+#dmnuswzieq p {
   margin: 0;
   padding: 0;
 }
 
-#zyabzswmzp .gt_table {
+#dmnuswzieq .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -2097,12 +2130,12 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   border-left-color: #D3D3D3;
 }
 
-#zyabzswmzp .gt_caption {
+#dmnuswzieq .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#zyabzswmzp .gt_title {
+#dmnuswzieq .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -2114,7 +2147,7 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   border-bottom-width: 0;
 }
 
-#zyabzswmzp .gt_subtitle {
+#dmnuswzieq .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -2126,7 +2159,7 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   border-top-width: 0;
 }
 
-#zyabzswmzp .gt_heading {
+#dmnuswzieq .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -2138,13 +2171,13 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   border-right-color: #D3D3D3;
 }
 
-#zyabzswmzp .gt_bottom_border {
+#dmnuswzieq .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#zyabzswmzp .gt_col_headings {
+#dmnuswzieq .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2159,7 +2192,7 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   border-right-color: #D3D3D3;
 }
 
-#zyabzswmzp .gt_col_heading {
+#dmnuswzieq .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2179,7 +2212,7 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   overflow-x: hidden;
 }
 
-#zyabzswmzp .gt_column_spanner_outer {
+#dmnuswzieq .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2191,15 +2224,15 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   padding-right: 4px;
 }
 
-#zyabzswmzp .gt_column_spanner_outer:first-child {
+#dmnuswzieq .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#zyabzswmzp .gt_column_spanner_outer:last-child {
+#dmnuswzieq .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#zyabzswmzp .gt_column_spanner {
+#dmnuswzieq .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -2211,11 +2244,11 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   width: 100%;
 }
 
-#zyabzswmzp .gt_spanner_row {
+#dmnuswzieq .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#zyabzswmzp .gt_group_heading {
+#dmnuswzieq .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2241,7 +2274,7 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   text-align: left;
 }
 
-#zyabzswmzp .gt_empty_group_heading {
+#dmnuswzieq .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -2256,15 +2289,15 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   vertical-align: middle;
 }
 
-#zyabzswmzp .gt_from_md > :first-child {
+#dmnuswzieq .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#zyabzswmzp .gt_from_md > :last-child {
+#dmnuswzieq .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#zyabzswmzp .gt_row {
+#dmnuswzieq .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2283,7 +2316,7 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   overflow-x: hidden;
 }
 
-#zyabzswmzp .gt_stub {
+#dmnuswzieq .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2296,7 +2329,7 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   padding-right: 5px;
 }
 
-#zyabzswmzp .gt_stub_row_group {
+#dmnuswzieq .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2310,15 +2343,15 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   vertical-align: top;
 }
 
-#zyabzswmzp .gt_row_group_first td {
+#dmnuswzieq .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#zyabzswmzp .gt_row_group_first th {
+#dmnuswzieq .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#zyabzswmzp .gt_summary_row {
+#dmnuswzieq .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2328,16 +2361,16 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   padding-right: 5px;
 }
 
-#zyabzswmzp .gt_first_summary_row {
+#dmnuswzieq .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#zyabzswmzp .gt_first_summary_row.thick {
+#dmnuswzieq .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#zyabzswmzp .gt_last_summary_row {
+#dmnuswzieq .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2347,7 +2380,7 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   border-bottom-color: #D3D3D3;
 }
 
-#zyabzswmzp .gt_grand_summary_row {
+#dmnuswzieq .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2357,7 +2390,7 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   padding-right: 5px;
 }
 
-#zyabzswmzp .gt_first_grand_summary_row {
+#dmnuswzieq .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2367,7 +2400,7 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   border-top-color: #D3D3D3;
 }
 
-#zyabzswmzp .gt_last_grand_summary_row_top {
+#dmnuswzieq .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2377,11 +2410,11 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   border-bottom-color: #D3D3D3;
 }
 
-#zyabzswmzp .gt_striped {
+#dmnuswzieq .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#zyabzswmzp .gt_table_body {
+#dmnuswzieq .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2390,7 +2423,7 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   border-bottom-color: #D3D3D3;
 }
 
-#zyabzswmzp .gt_footnotes {
+#dmnuswzieq .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2404,7 +2437,7 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   border-right-color: #D3D3D3;
 }
 
-#zyabzswmzp .gt_footnote {
+#dmnuswzieq .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -2413,7 +2446,7 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   padding-right: 5px;
 }
 
-#zyabzswmzp .gt_sourcenotes {
+#dmnuswzieq .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2427,7 +2460,7 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   border-right-color: #D3D3D3;
 }
 
-#zyabzswmzp .gt_sourcenote {
+#dmnuswzieq .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -2435,72 +2468,72 @@ N = 4,955<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
   padding-right: 5px;
 }
 
-#zyabzswmzp .gt_left {
+#dmnuswzieq .gt_left {
   text-align: left;
 }
 
-#zyabzswmzp .gt_center {
+#dmnuswzieq .gt_center {
   text-align: center;
 }
 
-#zyabzswmzp .gt_right {
+#dmnuswzieq .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#zyabzswmzp .gt_font_normal {
+#dmnuswzieq .gt_font_normal {
   font-weight: normal;
 }
 
-#zyabzswmzp .gt_font_bold {
+#dmnuswzieq .gt_font_bold {
   font-weight: bold;
 }
 
-#zyabzswmzp .gt_font_italic {
+#dmnuswzieq .gt_font_italic {
   font-style: italic;
 }
 
-#zyabzswmzp .gt_super {
+#dmnuswzieq .gt_super {
   font-size: 65%;
 }
 
-#zyabzswmzp .gt_footnote_marks {
+#dmnuswzieq .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#zyabzswmzp .gt_asterisk {
+#dmnuswzieq .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#zyabzswmzp .gt_indent_1 {
+#dmnuswzieq .gt_indent_1 {
   text-indent: 5px;
 }
 
-#zyabzswmzp .gt_indent_2 {
+#dmnuswzieq .gt_indent_2 {
   text-indent: 10px;
 }
 
-#zyabzswmzp .gt_indent_3 {
+#dmnuswzieq .gt_indent_3 {
   text-indent: 15px;
 }
 
-#zyabzswmzp .gt_indent_4 {
+#dmnuswzieq .gt_indent_4 {
   text-indent: 20px;
 }
 
-#zyabzswmzp .gt_indent_5 {
+#dmnuswzieq .gt_indent_5 {
   text-indent: 25px;
 }
 
-#zyabzswmzp .katex-display {
+#dmnuswzieq .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#zyabzswmzp div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#dmnuswzieq div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -2845,84 +2878,67 @@ N = 5,597<span class="gt_footnote_marks" style="white-space:nowrap;font-style:it
 </div>
 </div>
 </section>
-<section id="area-deprivation-index-by-district" class="level3" data-number="6.5.2">
-<h3 data-number="6.5.2" class="anchored" data-anchor-id="area-deprivation-index-by-district"><span class="header-section-number">6.5.2</span> Area Deprivation Index by district</h3>
+<section id="area-deprivation-index-by-district" class="level3" data-number="5.5.2">
+<h3 data-number="5.5.2" class="anchored" data-anchor-id="area-deprivation-index-by-district"><span class="header-section-number">5.5.2</span> Area Deprivation Index by district</h3>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>cols <span class="ot">&lt;-</span> <span class="fu">as.character</span>(paletteer<span class="sc">::</span><span class="fu">paletteer_c</span>(<span class="st">"ggthemes::Classic Red"</span>, <span class="dv">5</span>))</span>
-<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>adi_2025 <span class="ot">&lt;-</span> cdi <span class="sc">|&gt;</span></span>
-<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="dv">1</span>,cdi_q5) <span class="sc">|&gt;</span></span>
-<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">right_join</span>(kor_map, <span class="at">by =</span> <span class="fu">join_by</span>(<span class="st">"address"</span> <span class="sc">==</span> <span class="st">"full_name"</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">fill =</span> cdi_q5, <span class="at">geometry =</span> geometry)) <span class="sc">+</span></span>
-<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_sf</span>(<span class="at">color =</span> <span class="st">"white"</span>) <span class="sc">+</span></span>
-<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_fill_manual</span>(</span>
-<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">values   =</span> cols,</span>
-<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">name     =</span> <span class="st">"Area Deprivation Index (ADI)"</span></span>
-<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb14-12"><a href="#cb14-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_void</span>()</span>
-<span id="cb14-13"><a href="#cb14-13" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb14-14"><a href="#cb14-14" aria-hidden="true" tabindex="-1"></a><span class="fu">ggsave</span>(</span>
-<span id="cb14-15"><a href="#cb14-15" aria-hidden="true" tabindex="-1"></a>  <span class="at">filename =</span> <span class="st">"./fig/adi_2025.svg"</span>,</span>
-<span id="cb14-16"><a href="#cb14-16" aria-hidden="true" tabindex="-1"></a>  <span class="at">plot =</span> adi_2025,</span>
-<span id="cb14-17"><a href="#cb14-17" aria-hidden="true" tabindex="-1"></a>  <span class="at">width =</span> <span class="dv">8</span>,</span>
-<span id="cb14-18"><a href="#cb14-18" aria-hidden="true" tabindex="-1"></a>  <span class="at">height =</span> <span class="dv">5</span>,</span>
-<span id="cb14-19"><a href="#cb14-19" aria-hidden="true" tabindex="-1"></a>  <span class="at">dpi =</span> <span class="dv">300</span></span>
-<span id="cb14-20"><a href="#cb14-20" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb14-21"><a href="#cb14-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb14-22"><a href="#cb14-22" aria-hidden="true" tabindex="-1"></a>adi_2025</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="co"># cols &lt;- as.character(paletteer::paletteer_c("ggthemes::Classic Red", 5))</span></span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a><span class="co"># </span></span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="co"># adi_2025 &lt;- cdi |&gt;</span></span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a><span class="co">#   select(1,cdi_q5) |&gt;</span></span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a><span class="co">#   right_join(kor_map, by = join_by("address" == "full_name")) |&gt;</span></span>
+<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a><span class="co">#   ggplot(aes(fill = cdi_q5, geometry = geometry)) +</span></span>
+<span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a><span class="co">#   geom_sf(color = "white") +</span></span>
+<span id="cb16-8"><a href="#cb16-8" aria-hidden="true" tabindex="-1"></a><span class="co">#   scale_fill_manual(</span></span>
+<span id="cb16-9"><a href="#cb16-9" aria-hidden="true" tabindex="-1"></a><span class="co">#     values   = cols,</span></span>
+<span id="cb16-10"><a href="#cb16-10" aria-hidden="true" tabindex="-1"></a><span class="co">#     name     = "Area Deprivation Index (ADI)"</span></span>
+<span id="cb16-11"><a href="#cb16-11" aria-hidden="true" tabindex="-1"></a><span class="co">#   ) +</span></span>
+<span id="cb16-12"><a href="#cb16-12" aria-hidden="true" tabindex="-1"></a><span class="co">#   theme_void()</span></span>
+<span id="cb16-13"><a href="#cb16-13" aria-hidden="true" tabindex="-1"></a><span class="co"># </span></span>
+<span id="cb16-14"><a href="#cb16-14" aria-hidden="true" tabindex="-1"></a><span class="co"># ggsave(</span></span>
+<span id="cb16-15"><a href="#cb16-15" aria-hidden="true" tabindex="-1"></a><span class="co">#   filename = "./fig/adi_2025.svg",</span></span>
+<span id="cb16-16"><a href="#cb16-16" aria-hidden="true" tabindex="-1"></a><span class="co">#   plot = adi_2025,</span></span>
+<span id="cb16-17"><a href="#cb16-17" aria-hidden="true" tabindex="-1"></a><span class="co">#   width = 8,</span></span>
+<span id="cb16-18"><a href="#cb16-18" aria-hidden="true" tabindex="-1"></a><span class="co">#   height = 5,</span></span>
+<span id="cb16-19"><a href="#cb16-19" aria-hidden="true" tabindex="-1"></a><span class="co">#   dpi = 300</span></span>
+<span id="cb16-20"><a href="#cb16-20" aria-hidden="true" tabindex="-1"></a><span class="co"># )</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
-<div class="cell-output-display">
-<div>
-<figure class="figure">
-<p><img src="analysis_files/figure-html/unnamed-chunk-14-1.png" style="width:100.0%;height:100.0%" class="figure-img"></p>
+</div>
+<div id="fig-label" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" width="80%">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-label-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="./fig/adi_2025.svg" id="fig-label" class="img-fluid quarto-figure quarto-figure-center anchored figure-img" style="width:80.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-label-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5.1
+</figcaption>
 </figure>
 </div>
-</div>
-</div>
 </section>
 </section>
-<section id="multilevel-analysis" class="level2" data-number="6.6">
-<h2 data-number="6.6" class="anchored" data-anchor-id="multilevel-analysis"><span class="header-section-number">6.6</span> Multilevel analysis</h2>
-<section id="model-1-null-model" class="level3" data-number="6.6.1">
-<h3 data-number="6.6.1" class="anchored" data-anchor-id="model-1-null-model"><span class="header-section-number">6.6.1</span> Model 1: null model</h3>
-<p><span class="math display">\[
-log(\frac{\pi_{ij}}{1 - \pi_{ij}}) = \beta_0 + u_{0j}
-\]</span></p>
+<section id="multilevel-analysis" class="level2" data-number="5.6">
+<h2 data-number="5.6" class="anchored" data-anchor-id="multilevel-analysis"><span class="header-section-number">5.6</span> Multilevel analysis</h2>
+<section id="model-1-null-model" class="level3" data-number="5.6.1">
+<h3 data-number="5.6.1" class="anchored" data-anchor-id="model-1-null-model"><span class="header-section-number">5.6.1</span> Model 1: null model</h3>
+<p><span id="eq-model1"><span class="math display">\[
+\begin{aligned}
+log(\frac{\pi_{ij}}{1 - \pi_{ij}}) &amp;= \beta_0 + u_{0j} \\
+u_{0j} &amp;\sim N(0, \sigma^2_{u})
+\end{aligned}
+\tag{5.1}\]</span></span></p>
 <p>The intercept <span class="math inline">\(\beta_0\)</span> is shared by all communities while the random effect <span class="math inline">\(u_{0j}\)</span> is specific to community j. The random effect is assumed to follow a normal distribution with variance <span class="math inline">\(\sigma^2_{u0}\)</span></p>
 <p>Fitting null model</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>null_model <span class="ot">&lt;-</span> <span class="fu">glmer</span>(plan_quit <span class="sc">~</span> <span class="dv">1</span> <span class="sc">+</span> (<span class="dv">1</span> <span class="sc">|</span> signgu_code), <span class="at">family =</span> <span class="fu">binomial</span>(<span class="st">"logit"</span>), <span class="at">data =</span> cig_smk)</span>
-<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(null_model)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="co"># null_model &lt;- glmer(plan_quit ~ 1 + (1 | signgu_code), family = binomial("logit"), data = cig_smk)</span></span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a><span class="co"># summary(null_model)</span></span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a><span class="co"># </span></span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a><span class="co"># saveRDS(null_model, paste0(model_dir,"null_model.rds"))</span></span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a>null_model <span class="ot">&lt;-</span> <span class="fu">readRDS</span>(<span class="fu">paste0</span>(model_dir,<span class="st">"null_model.rds"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
-<div class="cell-output cell-output-stdout">
-<pre><code>Generalized linear mixed model fit by maximum likelihood (Laplace
-  Approximation) [glmerMod]
- Family: binomial  ( logit )
-Formula: plan_quit ~ 1 + (1 | signgu_code)
-   Data: cig_smk
-
-      AIC       BIC    logLik -2*log(L)  df.resid 
-  43782.2   43799.1  -21889.1   43778.2     33959 
-
-Scaled residuals: 
-    Min      1Q  Median      3Q     Max 
--0.9744 -0.7477 -0.6813  1.2663  1.8857 
-
-Random effects:
- Groups      Name        Variance Std.Dev.
- signgu_code (Intercept) 0.0644   0.2538  
-Number of obs: 33961, groups:  signgu_code, 252
-
-Fixed effects:
-            Estimate Std. Error z value Pr(&gt;|z|)    
-(Intercept) -0.62936    0.01985  -31.71   &lt;2e-16 ***
----
-Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
-</div>
 </div>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -2942,52 +2958,53 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>re <span class="ot">&lt;-</span> <span class="fu">tidy</span>(null_model, <span class="at">effects =</span> <span class="st">"ran_vals"</span>, <span class="at">conf.int =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
-<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(group <span class="sc">==</span> <span class="st">"signgu_code"</span>) <span class="sc">|&gt;</span></span>
-<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(estimate) <span class="sc">|&gt;</span></span>
-<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
-<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">rank =</span> <span class="fu">row_number</span>(),</span>
-<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">group_type =</span> <span class="fu">case_when</span>(</span>
-<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a>      conf.low  <span class="sc">&gt;</span> <span class="dv">0</span> <span class="sc">~</span> <span class="st">"Above average"</span>,</span>
-<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a>      conf.high <span class="sc">&lt;</span> <span class="dv">0</span> <span class="sc">~</span> <span class="st">"Below average"</span>,</span>
-<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a>      <span class="at">.default      =</span> <span class="st">"Not different from average"</span></span>
-<span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span> </span>
-<span id="cb17-12"><a href="#cb17-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(cdi[, <span class="fu">c</span>(<span class="st">"code_5"</span>, <span class="st">"cdi_q5"</span>)], <span class="at">by =</span> <span class="fu">join_by</span>(level <span class="sc">==</span> code_5))</span>
-<span id="cb17-13"><a href="#cb17-13" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb17-14"><a href="#cb17-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb17-15"><a href="#cb17-15" aria-hidden="true" tabindex="-1"></a>fig_1 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(re, <span class="fu">aes</span>(<span class="at">x =</span> rank, <span class="at">y =</span> estimate, <span class="at">ymin =</span> conf.low, <span class="at">ymax =</span> conf.high,</span>
-<span id="cb17-16"><a href="#cb17-16" aria-hidden="true" tabindex="-1"></a>               <span class="at">color =</span> group_type)) <span class="sc">+</span></span>
-<span id="cb17-17"><a href="#cb17-17" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_pointrange</span>(<span class="at">size =</span> <span class="fl">0.25</span>, <span class="at">linewidth =</span> <span class="fl">0.3</span>) <span class="sc">+</span></span>
-<span id="cb17-18"><a href="#cb17-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">0</span>, <span class="at">linetype =</span> <span class="st">"dashed"</span>, <span class="at">color =</span> <span class="st">"grey30"</span>) <span class="sc">+</span></span>
-<span id="cb17-19"><a href="#cb17-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_color_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">"Below average"</span> <span class="ot">=</span> <span class="st">"#0072B2"</span>,</span>
-<span id="cb17-20"><a href="#cb17-20" aria-hidden="true" tabindex="-1"></a>                                <span class="st">"Not different from average"</span> <span class="ot">=</span> <span class="st">"grey65"</span>,</span>
-<span id="cb17-21"><a href="#cb17-21" aria-hidden="true" tabindex="-1"></a>                                <span class="st">"Above average"</span> <span class="ot">=</span> <span class="st">"#D55E00"</span>)) <span class="sc">+</span></span>
-<span id="cb17-22"><a href="#cb17-22" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"District rank"</span>, <span class="at">y =</span> <span class="st">"District random intercept (log-odds)"</span>, <span class="at">color =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
-<span id="cb17-23"><a href="#cb17-23" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_bw</span>() <span class="sc">+</span></span>
-<span id="cb17-24"><a href="#cb17-24" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"bottom"</span>,</span>
-<span id="cb17-25"><a href="#cb17-25" aria-hidden="true" tabindex="-1"></a>        <span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>())<span class="sc">+</span></span>
-<span id="cb17-26"><a href="#cb17-26" aria-hidden="true" tabindex="-1"></a>  <span class="fu">facet_wrap</span>(<span class="sc">~</span>cdi_q5)<span class="sc">+</span></span>
-<span id="cb17-27"><a href="#cb17-27" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"bottom"</span>,</span>
-<span id="cb17-28"><a href="#cb17-28" aria-hidden="true" tabindex="-1"></a>        <span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>())</span>
-<span id="cb17-29"><a href="#cb17-29" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb17-30"><a href="#cb17-30" aria-hidden="true" tabindex="-1"></a><span class="fu">ggsave</span>(</span>
-<span id="cb17-31"><a href="#cb17-31" aria-hidden="true" tabindex="-1"></a>  <span class="at">filename =</span> <span class="st">"./fig/fig_1.svg"</span>,</span>
-<span id="cb17-32"><a href="#cb17-32" aria-hidden="true" tabindex="-1"></a>  <span class="at">plot =</span> fig_1,</span>
-<span id="cb17-33"><a href="#cb17-33" aria-hidden="true" tabindex="-1"></a>  <span class="at">width =</span> <span class="dv">10</span>,</span>
-<span id="cb17-34"><a href="#cb17-34" aria-hidden="true" tabindex="-1"></a>  <span class="at">height =</span> <span class="dv">6</span>,</span>
-<span id="cb17-35"><a href="#cb17-35" aria-hidden="true" tabindex="-1"></a>  <span class="at">dpi =</span> <span class="dv">300</span></span>
-<span id="cb17-36"><a href="#cb17-36" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb17-37"><a href="#cb17-37" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb17-38"><a href="#cb17-38" aria-hidden="true" tabindex="-1"></a>fig_1</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>re <span class="ot">&lt;-</span> <span class="fu">tidy</span>(null_model, <span class="at">effects =</span> <span class="st">"ran_vals"</span>, <span class="at">conf.int =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(group <span class="sc">==</span> <span class="st">"signgu_code"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(estimate) <span class="sc">|&gt;</span></span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">rank =</span> <span class="fu">row_number</span>(),</span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">group_type =</span> <span class="fu">case_when</span>(</span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>      conf.low  <span class="sc">&gt;</span> <span class="dv">0</span> <span class="sc">~</span> <span class="st">"Above average"</span>,</span>
+<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a>      conf.high <span class="sc">&lt;</span> <span class="dv">0</span> <span class="sc">~</span> <span class="st">"Below average"</span>,</span>
+<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a>      <span class="at">.default      =</span> <span class="st">"Not different from average"</span></span>
+<span id="cb18-10"><a href="#cb18-10" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb18-11"><a href="#cb18-11" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span> </span>
+<span id="cb18-12"><a href="#cb18-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(cdi[, <span class="fu">c</span>(<span class="st">"code_5"</span>, <span class="st">"cdi_q5"</span>)], <span class="at">by =</span> <span class="fu">join_by</span>(level <span class="sc">==</span> code_5))</span>
+<span id="cb18-13"><a href="#cb18-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-14"><a href="#cb18-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-15"><a href="#cb18-15" aria-hidden="true" tabindex="-1"></a>fig_1 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(re, <span class="fu">aes</span>(<span class="at">x =</span> rank, <span class="at">y =</span> estimate, <span class="at">ymin =</span> conf.low, <span class="at">ymax =</span> conf.high,</span>
+<span id="cb18-16"><a href="#cb18-16" aria-hidden="true" tabindex="-1"></a>               <span class="at">color =</span> group_type)) <span class="sc">+</span></span>
+<span id="cb18-17"><a href="#cb18-17" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_pointrange</span>(<span class="at">size =</span> <span class="fl">0.25</span>, <span class="at">linewidth =</span> <span class="fl">0.3</span>) <span class="sc">+</span></span>
+<span id="cb18-18"><a href="#cb18-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">0</span>, <span class="at">linetype =</span> <span class="st">"dashed"</span>, <span class="at">color =</span> <span class="st">"grey30"</span>) <span class="sc">+</span></span>
+<span id="cb18-19"><a href="#cb18-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_color_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">"Below average"</span> <span class="ot">=</span> <span class="st">"#0072B2"</span>,</span>
+<span id="cb18-20"><a href="#cb18-20" aria-hidden="true" tabindex="-1"></a>                                <span class="st">"Not different from average"</span> <span class="ot">=</span> <span class="st">"grey65"</span>,</span>
+<span id="cb18-21"><a href="#cb18-21" aria-hidden="true" tabindex="-1"></a>                                <span class="st">"Above average"</span> <span class="ot">=</span> <span class="st">"#D55E00"</span>)) <span class="sc">+</span></span>
+<span id="cb18-22"><a href="#cb18-22" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"District rank"</span>, <span class="at">y =</span> <span class="st">"District random intercept (log-odds)"</span>, <span class="at">color =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
+<span id="cb18-23"><a href="#cb18-23" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_bw</span>() <span class="sc">+</span></span>
+<span id="cb18-24"><a href="#cb18-24" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"bottom"</span>,</span>
+<span id="cb18-25"><a href="#cb18-25" aria-hidden="true" tabindex="-1"></a>        <span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>())<span class="sc">+</span></span>
+<span id="cb18-26"><a href="#cb18-26" aria-hidden="true" tabindex="-1"></a>  <span class="fu">facet_wrap</span>(<span class="sc">~</span>cdi_q5)<span class="sc">+</span></span>
+<span id="cb18-27"><a href="#cb18-27" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"bottom"</span>,</span>
+<span id="cb18-28"><a href="#cb18-28" aria-hidden="true" tabindex="-1"></a>        <span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>())</span>
+<span id="cb18-29"><a href="#cb18-29" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-30"><a href="#cb18-30" aria-hidden="true" tabindex="-1"></a><span class="fu">ggsave</span>(</span>
+<span id="cb18-31"><a href="#cb18-31" aria-hidden="true" tabindex="-1"></a>  <span class="at">filename =</span> <span class="st">"./fig/fig_1.svg"</span>,</span>
+<span id="cb18-32"><a href="#cb18-32" aria-hidden="true" tabindex="-1"></a>  <span class="at">plot =</span> fig_1,</span>
+<span id="cb18-33"><a href="#cb18-33" aria-hidden="true" tabindex="-1"></a>  <span class="at">width =</span> <span class="dv">10</span>,</span>
+<span id="cb18-34"><a href="#cb18-34" aria-hidden="true" tabindex="-1"></a>  <span class="at">height =</span> <span class="dv">6</span>,</span>
+<span id="cb18-35"><a href="#cb18-35" aria-hidden="true" tabindex="-1"></a>  <span class="at">dpi =</span> <span class="dv">300</span></span>
+<span id="cb18-36"><a href="#cb18-36" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
-<div class="cell-output-display">
-<div>
-<figure class="figure">
-<p><img src="analysis_files/figure-html/unnamed-chunk-16-1.png" style="width:100.0%;height:100.0%" class="figure-img"></p>
+</div>
+<div id="fig-label" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" width="80%">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-label-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="./fig/fig_1.svg" id="fig-label" class="img-fluid quarto-figure quarto-figure-center anchored figure-img" style="width:80.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-label-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5.2
+</figcaption>
 </figure>
-</div>
-</div>
 </div>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -3004,82 +3021,170 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <p>Importantly, “above average” and “below average” refer to random intercepts that are higher or lower than the reference value on the log-odds scale. They do not necessarily indicate a higher or lower percentage of individuals intending to quit smoking.</p>
 </div>
 </div>
-</section>
-<section id="model-2-included-model-1-and-the-variables-at-the-individual-level" class="level3" data-number="6.6.2">
-<h3 data-number="6.6.2" class="anchored" data-anchor-id="model-2-included-model-1-and-the-variables-at-the-individual-level"><span class="header-section-number">6.6.2</span> Model 2: Included model 1 and the variables at the individual level</h3>
+<p>Likelihood ratio test to test the null hypothesis <span class="math inline">\(H_0: u_{0j} = 0\)</span>.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>m1 <span class="ot">&lt;-</span> <span class="fu">update</span>(null_model, . <span class="sc">~</span> . <span class="sc">+</span> age_group <span class="sc">+</span> sex <span class="sc">+</span> marital_status <span class="sc">+</span> occupational_cat <span class="sc">+</span> edu_lvl <span class="sc">+</span> hh_income_q5)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>fita <span class="ot">&lt;-</span> <span class="fu">glm</span>(plan_quit <span class="sc">~</span> <span class="dv">1</span>, <span class="at">data =</span> cig_smk, <span class="at">family =</span> <span class="fu">binomial</span>(<span class="st">"logit"</span>))</span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>lrt <span class="ot">&lt;-</span> <span class="sc">-</span><span class="dv">2</span><span class="sc">*</span>(<span class="fu">logLik</span>(fita)<span class="sc">-</span><span class="fu">logLik</span>(null_model)) <span class="sc">|&gt;</span> <span class="fu">as.numeric</span>()</span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a>p_naive   <span class="ot">&lt;-</span> <span class="fu">pchisq</span>(lrt, <span class="at">df =</span> <span class="dv">1</span>, <span class="at">lower.tail =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a>p_correct <span class="ot">&lt;-</span> <span class="fl">0.5</span> <span class="sc">*</span> p_naive</span>
+<span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-8"><a href="#cb19-8" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">LRT =</span> lrt, <span class="at">p_naive =</span> p_naive, <span class="at">p_correct =</span> p_correct)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>         LRT      p_naive    p_correct 
+1.897930e+02 3.527848e-43 1.763924e-43 </code></pre>
+</div>
+</div>
+<p>so there is strong evidence that the between-district variance is non-zero</p>
+</section>
+<section id="model-2-included-model-1-and-the-variables-at-the-individual-level" class="level3" data-number="5.6.2">
+<h3 data-number="5.6.2" class="anchored" data-anchor-id="model-2-included-model-1-and-the-variables-at-the-individual-level"><span class="header-section-number">5.6.2</span> Model 2: Included model 1 and the variables at the individual level</h3>
+<p><span id="eq-model2"><span class="math display">\[
+\begin{aligned}
+log(\frac{\pi_{ij}}{1 - \pi_{ij}}) ={}&amp; \beta_0 + \beta_1\,\text{Age group}_{ij} + \beta_2\,\text{Sex}_{ij} + \beta_3\,\text{Marital status}_{ij} \\
+&amp; + \beta_4\,\text{Occupation}_{ij} + \beta_5\,\text{Education}_{ij} + \beta_6\,\text{Income quintile}_{ij} + u_{0j} \\
+u_{0j} \sim{}&amp; N(0, \sigma^2_{u})
+\end{aligned}
+\tag{5.2}\]</span></span></p>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="co"># m1 &lt;- update(null_model, . ~ . + age_group + sex + marital_status + occupational_cat + edu_lvl + hh_income_q5)</span></span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a><span class="co"># saveRDS(m1, paste0(model_dir,"m1.rds"))</span></span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a>m1 <span class="ot">&lt;-</span> <span class="fu">readRDS</span>(<span class="fu">paste0</span>(model_dir,<span class="st">"m1.rds"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 </section>
-<section id="model-3-included-model-2-and-variables-at-the-community-leve" class="level3" data-number="6.6.3">
-<h3 data-number="6.6.3" class="anchored" data-anchor-id="model-3-included-model-2-and-variables-at-the-community-leve"><span class="header-section-number">6.6.3</span> Model 3: Included model 2 and variables at the community leve</h3>
+<section id="model-3-included-model-2-and-variables-at-the-community-leve" class="level3" data-number="5.6.3">
+<h3 data-number="5.6.3" class="anchored" data-anchor-id="model-3-included-model-2-and-variables-at-the-community-leve"><span class="header-section-number">5.6.3</span> Model 3: Included model 2 and variables at the community leve</h3>
+<p><span id="eq-model3"><span class="math display">\[
+\begin{aligned}
+log(\frac{\pi_{ij}}{1 - \pi_{ij}}) ={}&amp; \beta_0 + \beta_1\,\text{Age group}_{ij} + \beta_2\,\text{Sex}_{ij} + \beta_3\,\text{Marital status}_{ij} \\
+&amp; + \beta_4\,\text{Occupation}_{ij} + \beta_5\,\text{Education}_{ij} + \beta_6\,\text{Income quintile}_{ij} \\
+&amp; + \beta_7\,\text{CDI}_{j} + u_{0j} \\
+u_{0j} \sim{}&amp; N(0, \sigma^2_{u})
+\end{aligned}
+\tag{5.3}\]</span></span></p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>m2 <span class="ot">&lt;-</span> <span class="fu">update</span>(m1, . <span class="sc">~</span> cdi_q5 <span class="sc">+</span> . )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="co"># m2 &lt;- update(m1, . ~ cdi_q5 + . )</span></span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a><span class="co"># saveRDS(m2, paste0(model_dir,"m2.rds"))</span></span>
+<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a>m2 <span class="ot">&lt;-</span> <span class="fu">readRDS</span>(<span class="fu">paste0</span>(model_dir,<span class="st">"m2.rds"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 </section>
 </section>
-<section id="table-4" class="level2" data-number="6.7">
-<h2 data-number="6.7" class="anchored" data-anchor-id="table-4"><span class="header-section-number">6.7</span> Table 4</h2>
+<section id="results-of-cigarettes-smokers" class="level2" data-number="5.7">
+<h2 data-number="5.7" class="anchored" data-anchor-id="results-of-cigarettes-smokers"><span class="header-section-number">5.7</span> Results of cigarettes smokers</h2>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>lab <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
-<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>  age_group        <span class="sc">~</span> <span class="st">"Age group (years)"</span>,</span>
-<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>  sex              <span class="sc">~</span> <span class="st">"Sex"</span>,</span>
-<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a>  marital_status   <span class="sc">~</span> <span class="st">"Marital status"</span>,</span>
-<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a>  occupational_cat <span class="sc">~</span> <span class="st">"Occupation"</span>,</span>
-<span id="cb20-6"><a href="#cb20-6" aria-hidden="true" tabindex="-1"></a>  edu_lvl          <span class="sc">~</span> <span class="st">"Education level"</span>,</span>
-<span id="cb20-7"><a href="#cb20-7" aria-hidden="true" tabindex="-1"></a>  hh_income_q5     <span class="sc">~</span> <span class="st">"Household income quintile"</span>,</span>
-<span id="cb20-8"><a href="#cb20-8" aria-hidden="true" tabindex="-1"></a>  cdi_q5            <span class="sc">~</span> <span class="st">"Community deprivation index"</span></span>
-<span id="cb20-9"><a href="#cb20-9" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb20-10"><a href="#cb20-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-11"><a href="#cb20-11" aria-hidden="true" tabindex="-1"></a>t_m0 <span class="ot">&lt;-</span> <span class="fu">tbl_regression</span>(null_model, <span class="at">exponentiate =</span> <span class="cn">TRUE</span>, <span class="at">intercept =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
-<span id="cb20-12"><a href="#cb20-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">bold_labels</span>() <span class="sc">|&gt;</span></span>
-<span id="cb20-13"><a href="#cb20-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">bold_p</span>(<span class="at">t =</span> <span class="fl">0.05</span>)</span>
-<span id="cb20-14"><a href="#cb20-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-15"><a href="#cb20-15" aria-hidden="true" tabindex="-1"></a>t_m1 <span class="ot">&lt;-</span> <span class="fu">tbl_regression</span>(m1, <span class="at">exponentiate =</span> <span class="cn">TRUE</span>, <span class="at">label =</span> lab[<span class="sc">-</span><span class="dv">7</span>], <span class="at">intercept =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
-<span id="cb20-16"><a href="#cb20-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">bold_labels</span>() <span class="sc">|&gt;</span></span>
-<span id="cb20-17"><a href="#cb20-17" aria-hidden="true" tabindex="-1"></a>  <span class="fu">bold_p</span>(<span class="at">t =</span> <span class="fl">0.05</span>)</span>
-<span id="cb20-18"><a href="#cb20-18" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-19"><a href="#cb20-19" aria-hidden="true" tabindex="-1"></a>t_m2 <span class="ot">&lt;-</span> <span class="fu">tbl_regression</span>(m2, <span class="at">exponentiate =</span> <span class="cn">TRUE</span>, <span class="at">label =</span> lab, <span class="at">intercept =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
-<span id="cb20-20"><a href="#cb20-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">bold_labels</span>() <span class="sc">|&gt;</span></span>
-<span id="cb20-21"><a href="#cb20-21" aria-hidden="true" tabindex="-1"></a>  <span class="fu">bold_p</span>(<span class="at">t =</span> <span class="fl">0.05</span>)</span>
-<span id="cb20-22"><a href="#cb20-22" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-23"><a href="#cb20-23" aria-hidden="true" tabindex="-1"></a>tbl_all <span class="ot">&lt;-</span> <span class="fu">tbl_merge</span>(</span>
-<span id="cb20-24"><a href="#cb20-24" aria-hidden="true" tabindex="-1"></a>  <span class="fu">list</span>(t_m0, t_m1, t_m2),</span>
-<span id="cb20-25"><a href="#cb20-25" aria-hidden="true" tabindex="-1"></a>  <span class="at">tab_spanner =</span> <span class="fu">c</span>(<span class="st">"**Model 1 (Null)**"</span>,</span>
-<span id="cb20-26"><a href="#cb20-26" aria-hidden="true" tabindex="-1"></a>                  <span class="st">"**Model 2 (Individual)**"</span>,</span>
-<span id="cb20-27"><a href="#cb20-27" aria-hidden="true" tabindex="-1"></a>                  <span class="st">"**Model 3 (Community)**"</span>)</span>
-<span id="cb20-28"><a href="#cb20-28" aria-hidden="true" tabindex="-1"></a>) <span class="sc">|&gt;</span></span>
-<span id="cb20-29"><a href="#cb20-29" aria-hidden="true" tabindex="-1"></a>  <span class="fu">modify_header</span>(label <span class="sc">~</span> <span class="st">"**Characteristic**"</span>) <span class="sc">|&gt;</span></span>
-<span id="cb20-30"><a href="#cb20-30" aria-hidden="true" tabindex="-1"></a>  <span class="fu">modify_caption</span>(<span class="st">"**Table 4: ORs for community deprivation and intention to quit smoking using multilevel**"</span>)</span>
-<span id="cb20-31"><a href="#cb20-31" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-32"><a href="#cb20-32" aria-hidden="true" tabindex="-1"></a>tbl_all</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>lab <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>  age_group        <span class="sc">~</span> <span class="st">"Age group (years)"</span>,</span>
+<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>  sex              <span class="sc">~</span> <span class="st">"Sex"</span>,</span>
+<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a>  marital_status   <span class="sc">~</span> <span class="st">"Marital status"</span>,</span>
+<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a>  occupational_cat <span class="sc">~</span> <span class="st">"Occupation"</span>,</span>
+<span id="cb23-6"><a href="#cb23-6" aria-hidden="true" tabindex="-1"></a>  edu_lvl          <span class="sc">~</span> <span class="st">"Education level"</span>,</span>
+<span id="cb23-7"><a href="#cb23-7" aria-hidden="true" tabindex="-1"></a>  hh_income_q5     <span class="sc">~</span> <span class="st">"Household income quintile"</span>,</span>
+<span id="cb23-8"><a href="#cb23-8" aria-hidden="true" tabindex="-1"></a>  cdi_q5            <span class="sc">~</span> <span class="st">"Community deprivation index"</span></span>
+<span id="cb23-9"><a href="#cb23-9" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb23-10"><a href="#cb23-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-11"><a href="#cb23-11" aria-hidden="true" tabindex="-1"></a>re_tbl <span class="ot">&lt;-</span> <span class="fu">bind_rows</span>(</span>
+<span id="cb23-12"><a href="#cb23-12" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Model 1 (Null)"</span>       <span class="ot">=</span> <span class="fu">re_stats</span>(null_model),</span>
+<span id="cb23-13"><a href="#cb23-13" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Model 2 (Individual)"</span> <span class="ot">=</span> <span class="fu">re_stats</span>(m1),</span>
+<span id="cb23-14"><a href="#cb23-14" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Model 3 (Community)"</span>  <span class="ot">=</span> <span class="fu">re_stats</span>(m2),</span>
+<span id="cb23-15"><a href="#cb23-15" aria-hidden="true" tabindex="-1"></a>  <span class="at">.id =</span> <span class="st">"model"</span></span>
+<span id="cb23-16"><a href="#cb23-16" aria-hidden="true" tabindex="-1"></a>) </span>
+<span id="cb23-17"><a href="#cb23-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-18"><a href="#cb23-18" aria-hidden="true" tabindex="-1"></a>t_m0 <span class="ot">&lt;-</span> <span class="fu">tbl_regression</span>(null_model, <span class="at">exponentiate =</span> <span class="cn">TRUE</span>, <span class="at">intercept =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb23-19"><a href="#cb23-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">bold_labels</span>() <span class="sc">|&gt;</span></span>
+<span id="cb23-20"><a href="#cb23-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">bold_p</span>(<span class="at">t =</span> <span class="fl">0.05</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb23-21"><a href="#cb23-21" aria-hidden="true" tabindex="-1"></a>  <span class="fu">add_re</span>()</span>
+<span id="cb23-22"><a href="#cb23-22" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-23"><a href="#cb23-23" aria-hidden="true" tabindex="-1"></a>t_m1 <span class="ot">&lt;-</span> <span class="fu">tbl_regression</span>(m1, <span class="at">exponentiate =</span> <span class="cn">TRUE</span>, <span class="at">label =</span> lab[<span class="sc">-</span><span class="dv">7</span>], <span class="at">intercept =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb23-24"><a href="#cb23-24" aria-hidden="true" tabindex="-1"></a>  <span class="fu">bold_labels</span>() <span class="sc">|&gt;</span></span>
+<span id="cb23-25"><a href="#cb23-25" aria-hidden="true" tabindex="-1"></a>  <span class="fu">bold_p</span>(<span class="at">t =</span> <span class="fl">0.05</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb23-26"><a href="#cb23-26" aria-hidden="true" tabindex="-1"></a>  <span class="fu">add_re</span>()</span>
+<span id="cb23-27"><a href="#cb23-27" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-28"><a href="#cb23-28" aria-hidden="true" tabindex="-1"></a>t_m2 <span class="ot">&lt;-</span> <span class="fu">tbl_regression</span>(m2, <span class="at">exponentiate =</span> <span class="cn">TRUE</span>, <span class="at">label =</span> lab, <span class="at">intercept =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb23-29"><a href="#cb23-29" aria-hidden="true" tabindex="-1"></a>  <span class="fu">bold_labels</span>() <span class="sc">|&gt;</span></span>
+<span id="cb23-30"><a href="#cb23-30" aria-hidden="true" tabindex="-1"></a>  <span class="fu">bold_p</span>(<span class="at">t =</span> <span class="fl">0.05</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb23-31"><a href="#cb23-31" aria-hidden="true" tabindex="-1"></a>  <span class="fu">add_re</span>()</span>
+<span id="cb23-32"><a href="#cb23-32" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-33"><a href="#cb23-33" aria-hidden="true" tabindex="-1"></a>s0 <span class="ot">&lt;-</span> <span class="fu">re_stats</span>(null_model); s1 <span class="ot">&lt;-</span> <span class="fu">re_stats</span>(m1); s2 <span class="ot">&lt;-</span> <span class="fu">re_stats</span>(m2)</span>
+<span id="cb23-34"><a href="#cb23-34" aria-hidden="true" tabindex="-1"></a>note <span class="ot">&lt;-</span> <span class="fu">sprintf</span>(</span>
+<span id="cb23-35"><a href="#cb23-35" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Intraclass correlation coefficient (ICC): null model: %.1f%%; Model 1: %.1f%%; Model: 2 %.1f%%."</span>,</span>
+<span id="cb23-36"><a href="#cb23-36" aria-hidden="true" tabindex="-1"></a>  <span class="dv">100</span> <span class="sc">*</span> s0[[<span class="st">"icc"</span>]],</span>
+<span id="cb23-37"><a href="#cb23-37" aria-hidden="true" tabindex="-1"></a>  <span class="dv">100</span> <span class="sc">*</span> s1[[<span class="st">"icc"</span>]],</span>
+<span id="cb23-38"><a href="#cb23-38" aria-hidden="true" tabindex="-1"></a>  <span class="dv">100</span> <span class="sc">*</span> s2[[<span class="st">"icc"</span>]]</span>
+<span id="cb23-39"><a href="#cb23-39" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb23-40"><a href="#cb23-40" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-41"><a href="#cb23-41" aria-hidden="true" tabindex="-1"></a>tbl_all <span class="ot">&lt;-</span> <span class="fu">tbl_merge</span>(</span>
+<span id="cb23-42"><a href="#cb23-42" aria-hidden="true" tabindex="-1"></a>  <span class="fu">list</span>(t_m0, t_m1, t_m2),</span>
+<span id="cb23-43"><a href="#cb23-43" aria-hidden="true" tabindex="-1"></a>  <span class="at">tab_spanner =</span> <span class="fu">c</span>(</span>
+<span id="cb23-44"><a href="#cb23-44" aria-hidden="true" tabindex="-1"></a>    <span class="st">"**Model 1 (Null)**"</span>,</span>
+<span id="cb23-45"><a href="#cb23-45" aria-hidden="true" tabindex="-1"></a>    <span class="st">"**Model 2 (Individual)**"</span>,</span>
+<span id="cb23-46"><a href="#cb23-46" aria-hidden="true" tabindex="-1"></a>    <span class="st">"**Model 3 (Community)**"</span></span>
+<span id="cb23-47"><a href="#cb23-47" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb23-48"><a href="#cb23-48" aria-hidden="true" tabindex="-1"></a>) <span class="sc">|&gt;</span></span>
+<span id="cb23-49"><a href="#cb23-49" aria-hidden="true" tabindex="-1"></a>  <span class="fu">modify_header</span>(label <span class="sc">~</span> <span class="st">"**Characteristic**"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb23-50"><a href="#cb23-50" aria-hidden="true" tabindex="-1"></a>  <span class="fu">modify_caption</span>(</span>
+<span id="cb23-51"><a href="#cb23-51" aria-hidden="true" tabindex="-1"></a>    <span class="st">"**Table 4: ORs for community deprivation and intention to quit smoking using multilevel models**"</span></span>
+<span id="cb23-52"><a href="#cb23-52" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb23-53"><a href="#cb23-53" aria-hidden="true" tabindex="-1"></a>  <span class="fu">modify_table_body</span>(<span class="sc">~</span> .x <span class="sc">|&gt;</span></span>
+<span id="cb23-54"><a href="#cb23-54" aria-hidden="true" tabindex="-1"></a>                      dplyr<span class="sc">::</span><span class="fu">arrange</span>(</span>
+<span id="cb23-55"><a href="#cb23-55" aria-hidden="true" tabindex="-1"></a>                        dplyr<span class="sc">::</span><span class="fu">case_when</span>(</span>
+<span id="cb23-56"><a href="#cb23-56" aria-hidden="true" tabindex="-1"></a>                          variable <span class="sc">==</span> <span class="st">"(Intercept)"</span> <span class="sc">~</span> <span class="dv">1</span>L,</span>
+<span id="cb23-57"><a href="#cb23-57" aria-hidden="true" tabindex="-1"></a>                          variable <span class="sc">==</span> <span class="st">"cdi_q5"</span>      <span class="sc">~</span> <span class="dv">2</span>L,</span>
+<span id="cb23-58"><a href="#cb23-58" aria-hidden="true" tabindex="-1"></a>                          variable <span class="sc">==</span> <span class="st">"var_district"</span> <span class="sc">~</span> <span class="dv">4</span>L,</span>
+<span id="cb23-59"><a href="#cb23-59" aria-hidden="true" tabindex="-1"></a>                          variable <span class="sc">==</span> <span class="st">"icc"</span>          <span class="sc">~</span> <span class="dv">5</span>L,</span>
+<span id="cb23-60"><a href="#cb23-60" aria-hidden="true" tabindex="-1"></a>                          <span class="cn">TRUE</span>                       <span class="sc">~</span> <span class="dv">3</span>L</span>
+<span id="cb23-61"><a href="#cb23-61" aria-hidden="true" tabindex="-1"></a>                        )</span>
+<span id="cb23-62"><a href="#cb23-62" aria-hidden="true" tabindex="-1"></a>                      )) <span class="sc">|&gt;</span></span>
+<span id="cb23-63"><a href="#cb23-63" aria-hidden="true" tabindex="-1"></a>  <span class="fu">add_variable_group_header</span>(<span class="at">header =</span> <span class="st">"Community-level"</span>, <span class="at">variables =</span> <span class="fu">c</span>(cdi_q5)) <span class="sc">|&gt;</span></span>
+<span id="cb23-64"><a href="#cb23-64" aria-hidden="true" tabindex="-1"></a>  <span class="fu">add_variable_group_header</span>(</span>
+<span id="cb23-65"><a href="#cb23-65" aria-hidden="true" tabindex="-1"></a>    <span class="at">header =</span> <span class="st">"Individual-level"</span>,</span>
+<span id="cb23-66"><a href="#cb23-66" aria-hidden="true" tabindex="-1"></a>    <span class="at">variables =</span> <span class="fu">c</span>(</span>
+<span id="cb23-67"><a href="#cb23-67" aria-hidden="true" tabindex="-1"></a>      sex,</span>
+<span id="cb23-68"><a href="#cb23-68" aria-hidden="true" tabindex="-1"></a>      age_group,</span>
+<span id="cb23-69"><a href="#cb23-69" aria-hidden="true" tabindex="-1"></a>      marital_status,</span>
+<span id="cb23-70"><a href="#cb23-70" aria-hidden="true" tabindex="-1"></a>      occupational_cat,</span>
+<span id="cb23-71"><a href="#cb23-71" aria-hidden="true" tabindex="-1"></a>      edu_lvl,</span>
+<span id="cb23-72"><a href="#cb23-72" aria-hidden="true" tabindex="-1"></a>      hh_income_q5</span>
+<span id="cb23-73"><a href="#cb23-73" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb23-74"><a href="#cb23-74" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb23-75"><a href="#cb23-75" aria-hidden="true" tabindex="-1"></a>  <span class="fu">add_variable_group_header</span>(<span class="at">header =</span> <span class="st">"Error variance"</span>, <span class="at">variables =</span> <span class="fu">c</span>(var_district)) <span class="sc">|&gt;</span></span>
+<span id="cb23-76"><a href="#cb23-76" aria-hidden="true" tabindex="-1"></a>  <span class="fu">add_variable_group_header</span>(<span class="at">header =</span> <span class="st">"Fixed effects"</span>, <span class="at">variables =</span> <span class="st">"(Intercept)"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb23-77"><a href="#cb23-77" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as_gt</span>() <span class="sc">|&gt;</span></span>
+<span id="cb23-78"><a href="#cb23-78" aria-hidden="true" tabindex="-1"></a>  gt<span class="sc">::</span><span class="fu">tab_source_note</span>(note)</span>
+<span id="cb23-79"><a href="#cb23-79" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-80"><a href="#cb23-80" aria-hidden="true" tabindex="-1"></a>tbl_all</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
-<div id="qjwcbhrwxd" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#qjwcbhrwxd table {
+<div id="tvaexgppdf" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#tvaexgppdf table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#qjwcbhrwxd thead, #qjwcbhrwxd tbody, #qjwcbhrwxd tfoot, #qjwcbhrwxd tr, #qjwcbhrwxd td, #qjwcbhrwxd th {
+#tvaexgppdf thead, #tvaexgppdf tbody, #tvaexgppdf tfoot, #tvaexgppdf tr, #tvaexgppdf td, #tvaexgppdf th {
   border-style: none;
 }
 
-#qjwcbhrwxd p {
+#tvaexgppdf p {
   margin: 0;
   padding: 0;
 }
 
-#qjwcbhrwxd .gt_table {
+#tvaexgppdf .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -3105,12 +3210,12 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   border-left-color: #D3D3D3;
 }
 
-#qjwcbhrwxd .gt_caption {
+#tvaexgppdf .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#qjwcbhrwxd .gt_title {
+#tvaexgppdf .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -3122,7 +3227,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   border-bottom-width: 0;
 }
 
-#qjwcbhrwxd .gt_subtitle {
+#tvaexgppdf .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -3134,7 +3239,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   border-top-width: 0;
 }
 
-#qjwcbhrwxd .gt_heading {
+#tvaexgppdf .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -3146,13 +3251,13 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   border-right-color: #D3D3D3;
 }
 
-#qjwcbhrwxd .gt_bottom_border {
+#tvaexgppdf .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#qjwcbhrwxd .gt_col_headings {
+#tvaexgppdf .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3167,7 +3272,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   border-right-color: #D3D3D3;
 }
 
-#qjwcbhrwxd .gt_col_heading {
+#tvaexgppdf .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3187,7 +3292,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   overflow-x: hidden;
 }
 
-#qjwcbhrwxd .gt_column_spanner_outer {
+#tvaexgppdf .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3199,15 +3304,15 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   padding-right: 4px;
 }
 
-#qjwcbhrwxd .gt_column_spanner_outer:first-child {
+#tvaexgppdf .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#qjwcbhrwxd .gt_column_spanner_outer:last-child {
+#tvaexgppdf .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#qjwcbhrwxd .gt_column_spanner {
+#tvaexgppdf .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -3219,11 +3324,11 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   width: 100%;
 }
 
-#qjwcbhrwxd .gt_spanner_row {
+#tvaexgppdf .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#qjwcbhrwxd .gt_group_heading {
+#tvaexgppdf .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3249,7 +3354,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   text-align: left;
 }
 
-#qjwcbhrwxd .gt_empty_group_heading {
+#tvaexgppdf .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -3264,15 +3369,15 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   vertical-align: middle;
 }
 
-#qjwcbhrwxd .gt_from_md > :first-child {
+#tvaexgppdf .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#qjwcbhrwxd .gt_from_md > :last-child {
+#tvaexgppdf .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#qjwcbhrwxd .gt_row {
+#tvaexgppdf .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3291,7 +3396,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   overflow-x: hidden;
 }
 
-#qjwcbhrwxd .gt_stub {
+#tvaexgppdf .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3304,7 +3409,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   padding-right: 5px;
 }
 
-#qjwcbhrwxd .gt_stub_row_group {
+#tvaexgppdf .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -3318,15 +3423,15 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   vertical-align: top;
 }
 
-#qjwcbhrwxd .gt_row_group_first td {
+#tvaexgppdf .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#qjwcbhrwxd .gt_row_group_first th {
+#tvaexgppdf .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#qjwcbhrwxd .gt_summary_row {
+#tvaexgppdf .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3336,16 +3441,16 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   padding-right: 5px;
 }
 
-#qjwcbhrwxd .gt_first_summary_row {
+#tvaexgppdf .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#qjwcbhrwxd .gt_first_summary_row.thick {
+#tvaexgppdf .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#qjwcbhrwxd .gt_last_summary_row {
+#tvaexgppdf .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3355,7 +3460,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   border-bottom-color: #D3D3D3;
 }
 
-#qjwcbhrwxd .gt_grand_summary_row {
+#tvaexgppdf .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -3365,7 +3470,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   padding-right: 5px;
 }
 
-#qjwcbhrwxd .gt_first_grand_summary_row {
+#tvaexgppdf .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3375,7 +3480,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   border-top-color: #D3D3D3;
 }
 
-#qjwcbhrwxd .gt_last_grand_summary_row_top {
+#tvaexgppdf .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -3385,11 +3490,11 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   border-bottom-color: #D3D3D3;
 }
 
-#qjwcbhrwxd .gt_striped {
+#tvaexgppdf .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#qjwcbhrwxd .gt_table_body {
+#tvaexgppdf .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -3398,7 +3503,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   border-bottom-color: #D3D3D3;
 }
 
-#qjwcbhrwxd .gt_footnotes {
+#tvaexgppdf .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3412,7 +3517,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   border-right-color: #D3D3D3;
 }
 
-#qjwcbhrwxd .gt_footnote {
+#tvaexgppdf .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -3421,7 +3526,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   padding-right: 5px;
 }
 
-#qjwcbhrwxd .gt_sourcenotes {
+#tvaexgppdf .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -3435,7 +3540,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   border-right-color: #D3D3D3;
 }
 
-#qjwcbhrwxd .gt_sourcenote {
+#tvaexgppdf .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -3443,78 +3548,78 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
   padding-right: 5px;
 }
 
-#qjwcbhrwxd .gt_left {
+#tvaexgppdf .gt_left {
   text-align: left;
 }
 
-#qjwcbhrwxd .gt_center {
+#tvaexgppdf .gt_center {
   text-align: center;
 }
 
-#qjwcbhrwxd .gt_right {
+#tvaexgppdf .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#qjwcbhrwxd .gt_font_normal {
+#tvaexgppdf .gt_font_normal {
   font-weight: normal;
 }
 
-#qjwcbhrwxd .gt_font_bold {
+#tvaexgppdf .gt_font_bold {
   font-weight: bold;
 }
 
-#qjwcbhrwxd .gt_font_italic {
+#tvaexgppdf .gt_font_italic {
   font-style: italic;
 }
 
-#qjwcbhrwxd .gt_super {
+#tvaexgppdf .gt_super {
   font-size: 65%;
 }
 
-#qjwcbhrwxd .gt_footnote_marks {
+#tvaexgppdf .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#qjwcbhrwxd .gt_asterisk {
+#tvaexgppdf .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#qjwcbhrwxd .gt_indent_1 {
+#tvaexgppdf .gt_indent_1 {
   text-indent: 5px;
 }
 
-#qjwcbhrwxd .gt_indent_2 {
+#tvaexgppdf .gt_indent_2 {
   text-indent: 10px;
 }
 
-#qjwcbhrwxd .gt_indent_3 {
+#tvaexgppdf .gt_indent_3 {
   text-indent: 15px;
 }
 
-#qjwcbhrwxd .gt_indent_4 {
+#tvaexgppdf .gt_indent_4 {
   text-indent: 20px;
 }
 
-#qjwcbhrwxd .gt_indent_5 {
+#tvaexgppdf .gt_indent_5 {
   text-indent: 25px;
 }
 
-#qjwcbhrwxd .katex-display {
+#tvaexgppdf .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#qjwcbhrwxd div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#tvaexgppdf div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
 
 <table class="gt_table caption-top table table-sm table-striped small" data-quarto-bootstrap="false">
-<caption><strong>Table 4: ORs for community deprivation and intention to quit smoking using multilevel</strong></caption>
+<caption><strong>Table 4: ORs for community deprivation and intention to quit smoking using multilevel models</strong></caption>
 <colgroup>
 <col style="width: 10%">
 <col style="width: 10%">
@@ -3554,7 +3659,28 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 </thead>
 <tbody class="gt_table_body">
 <tr class="odd">
-<td class="gt_row gt_left" headers="label" style="font-weight: bold">(Intercept)</td>
+<td class="gt_row gt_left" headers="label">Fixed effects</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_2"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_2"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_3"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_3"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_3"><br>
+</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left" headers="label" style="font-weight: bold">&nbsp;&nbsp;&nbsp;&nbsp;(Intercept)</td>
 <td class="gt_row gt_center" headers="estimate_1">0.53</td>
 <td class="gt_row gt_center" headers="conf.low_1">0.51, 0.55</td>
 <td class="gt_row gt_center" headers="p.value_1" style="font-weight: bold">&lt;0.001</td>
@@ -3565,159 +3691,8 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <td class="gt_row gt_center" headers="conf.low_3">0.37, 0.51</td>
 <td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">&lt;0.001</td>
 </tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label" style="font-weight: bold">Age group (years)</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_2"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_2"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_3"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_3"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_3"><br>
-</td>
-</tr>
 <tr class="odd">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;19-29</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">—</td>
-<td class="gt_row gt_center" headers="conf.low_2">—</td>
-<td class="gt_row gt_center" headers="p.value_2"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_3">—</td>
-<td class="gt_row gt_center" headers="conf.low_3">—</td>
-<td class="gt_row gt_center" headers="p.value_3"><br>
-</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;30-39</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">0.96</td>
-<td class="gt_row gt_center" headers="conf.low_2">0.86, 1.06</td>
-<td class="gt_row gt_center" headers="p.value_2">0.4</td>
-<td class="gt_row gt_center" headers="estimate_3">0.95</td>
-<td class="gt_row gt_center" headers="conf.low_3">0.86, 1.06</td>
-<td class="gt_row gt_center" headers="p.value_3">0.4</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;40-49</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">0.99</td>
-<td class="gt_row gt_center" headers="conf.low_2">0.90, 1.09</td>
-<td class="gt_row gt_center" headers="p.value_2">0.9</td>
-<td class="gt_row gt_center" headers="estimate_3">1.0</td>
-<td class="gt_row gt_center" headers="conf.low_3">0.90, 1.10</td>
-<td class="gt_row gt_center" headers="p.value_3">&gt;0.9</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;50-59</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">1.15</td>
-<td class="gt_row gt_center" headers="conf.low_2">1.05, 1.27</td>
-<td class="gt_row gt_center" headers="p.value_2" style="font-weight: bold">0.003</td>
-<td class="gt_row gt_center" headers="estimate_3">1.16</td>
-<td class="gt_row gt_center" headers="conf.low_3">1.06, 1.27</td>
-<td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">0.002</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;&gt;=60</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">1.19</td>
-<td class="gt_row gt_center" headers="conf.low_2">1.08, 1.32</td>
-<td class="gt_row gt_center" headers="p.value_2" style="font-weight: bold">&lt;0.001</td>
-<td class="gt_row gt_center" headers="estimate_3">1.20</td>
-<td class="gt_row gt_center" headers="conf.low_3">1.09, 1.33</td>
-<td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">&lt;0.001</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label" style="font-weight: bold">Sex</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_2"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_2"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_3"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_3"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_3"><br>
-</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Male</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">—</td>
-<td class="gt_row gt_center" headers="conf.low_2">—</td>
-<td class="gt_row gt_center" headers="p.value_2"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_3">—</td>
-<td class="gt_row gt_center" headers="conf.low_3">—</td>
-<td class="gt_row gt_center" headers="p.value_3"><br>
-</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Female</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">1.23</td>
-<td class="gt_row gt_center" headers="conf.low_2">1.14, 1.33</td>
-<td class="gt_row gt_center" headers="p.value_2" style="font-weight: bold">&lt;0.001</td>
-<td class="gt_row gt_center" headers="estimate_3">1.23</td>
-<td class="gt_row gt_center" headers="conf.low_3">1.14, 1.32</td>
-<td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">&lt;0.001</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_left" headers="label" style="font-weight: bold">Marital status</td>
+<td class="gt_row gt_left" headers="label">Community-level</td>
 <td class="gt_row gt_center" headers="estimate_1"><br>
 </td>
 <td class="gt_row gt_center" headers="conf.low_1"><br>
@@ -3738,39 +3713,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 </td>
 </tr>
 <tr class="even">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Living with spouse</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">—</td>
-<td class="gt_row gt_center" headers="conf.low_2">—</td>
-<td class="gt_row gt_center" headers="p.value_2"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_3">—</td>
-<td class="gt_row gt_center" headers="conf.low_3">—</td>
-<td class="gt_row gt_center" headers="p.value_3"><br>
-</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Living without spouse</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">0.83</td>
-<td class="gt_row gt_center" headers="conf.low_2">0.79, 0.87</td>
-<td class="gt_row gt_center" headers="p.value_2" style="font-weight: bold">&lt;0.001</td>
-<td class="gt_row gt_center" headers="estimate_3">0.83</td>
-<td class="gt_row gt_center" headers="conf.low_3">0.79, 0.87</td>
-<td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">&lt;0.001</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label" style="font-weight: bold">Occupation</td>
+<td class="gt_row gt_left" headers="label" style="font-weight: bold">&nbsp;&nbsp;&nbsp;&nbsp;Community deprivation index</td>
 <td class="gt_row gt_center" headers="estimate_1"><br>
 </td>
 <td class="gt_row gt_center" headers="conf.low_1"><br>
@@ -3791,255 +3734,6 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 </td>
 </tr>
 <tr class="odd">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;White</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">—</td>
-<td class="gt_row gt_center" headers="conf.low_2">—</td>
-<td class="gt_row gt_center" headers="p.value_2"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_3">—</td>
-<td class="gt_row gt_center" headers="conf.low_3">—</td>
-<td class="gt_row gt_center" headers="p.value_3"><br>
-</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Pink</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">0.97</td>
-<td class="gt_row gt_center" headers="conf.low_2">0.89, 1.05</td>
-<td class="gt_row gt_center" headers="p.value_2">0.4</td>
-<td class="gt_row gt_center" headers="estimate_3">0.97</td>
-<td class="gt_row gt_center" headers="conf.low_3">0.89, 1.05</td>
-<td class="gt_row gt_center" headers="p.value_3">0.4</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Blue</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">0.90</td>
-<td class="gt_row gt_center" headers="conf.low_2">0.84, 0.96</td>
-<td class="gt_row gt_center" headers="p.value_2" style="font-weight: bold">0.002</td>
-<td class="gt_row gt_center" headers="estimate_3">0.90</td>
-<td class="gt_row gt_center" headers="conf.low_3">0.84, 0.97</td>
-<td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">0.003</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Inoccupation</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">0.97</td>
-<td class="gt_row gt_center" headers="conf.low_2">0.89, 1.05</td>
-<td class="gt_row gt_center" headers="p.value_2">0.5</td>
-<td class="gt_row gt_center" headers="estimate_3">0.97</td>
-<td class="gt_row gt_center" headers="conf.low_3">0.89, 1.05</td>
-<td class="gt_row gt_center" headers="p.value_3">0.4</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_left" headers="label" style="font-weight: bold">Education level</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_2"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_2"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_3"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_3"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_3"><br>
-</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Middle school or less</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">—</td>
-<td class="gt_row gt_center" headers="conf.low_2">—</td>
-<td class="gt_row gt_center" headers="p.value_2"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_3">—</td>
-<td class="gt_row gt_center" headers="conf.low_3">—</td>
-<td class="gt_row gt_center" headers="p.value_3"><br>
-</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;High school</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">1.28</td>
-<td class="gt_row gt_center" headers="conf.low_2">1.19, 1.38</td>
-<td class="gt_row gt_center" headers="p.value_2" style="font-weight: bold">&lt;0.001</td>
-<td class="gt_row gt_center" headers="estimate_3">1.28</td>
-<td class="gt_row gt_center" headers="conf.low_3">1.19, 1.37</td>
-<td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">&lt;0.001</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;College or over</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">1.70</td>
-<td class="gt_row gt_center" headers="conf.low_2">1.57, 1.85</td>
-<td class="gt_row gt_center" headers="p.value_2" style="font-weight: bold">&lt;0.001</td>
-<td class="gt_row gt_center" headers="estimate_3">1.69</td>
-<td class="gt_row gt_center" headers="conf.low_3">1.56, 1.84</td>
-<td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">&lt;0.001</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_left" headers="label" style="font-weight: bold">Household income quintile</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_2"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_2"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_3"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_3"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_3"><br>
-</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Q1</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">—</td>
-<td class="gt_row gt_center" headers="conf.low_2">—</td>
-<td class="gt_row gt_center" headers="p.value_2"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_3">—</td>
-<td class="gt_row gt_center" headers="conf.low_3">—</td>
-<td class="gt_row gt_center" headers="p.value_3"><br>
-</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Q2</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">1.00</td>
-<td class="gt_row gt_center" headers="conf.low_2">0.92, 1.08</td>
-<td class="gt_row gt_center" headers="p.value_2">&gt;0.9</td>
-<td class="gt_row gt_center" headers="estimate_3">0.99</td>
-<td class="gt_row gt_center" headers="conf.low_3">0.92, 1.07</td>
-<td class="gt_row gt_center" headers="p.value_3">0.8</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Q3</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">1.01</td>
-<td class="gt_row gt_center" headers="conf.low_2">0.93, 1.10</td>
-<td class="gt_row gt_center" headers="p.value_2">0.8</td>
-<td class="gt_row gt_center" headers="estimate_3">1.00</td>
-<td class="gt_row gt_center" headers="conf.low_3">0.93, 1.09</td>
-<td class="gt_row gt_center" headers="p.value_3">&gt;0.9</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Q4</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">1.02</td>
-<td class="gt_row gt_center" headers="conf.low_2">0.94, 1.11</td>
-<td class="gt_row gt_center" headers="p.value_2">0.6</td>
-<td class="gt_row gt_center" headers="estimate_3">1.01</td>
-<td class="gt_row gt_center" headers="conf.low_3">0.93, 1.10</td>
-<td class="gt_row gt_center" headers="p.value_3">0.8</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Q5</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2">1.11</td>
-<td class="gt_row gt_center" headers="conf.low_2">1.02, 1.21</td>
-<td class="gt_row gt_center" headers="p.value_2" style="font-weight: bold">0.019</td>
-<td class="gt_row gt_center" headers="estimate_3">1.09</td>
-<td class="gt_row gt_center" headers="conf.low_3">1.00, 1.19</td>
-<td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">0.040</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_left" headers="label" style="font-weight: bold">Community deprivation index</td>
-<td class="gt_row gt_center" headers="estimate_1"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_1"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_1"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_2"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_2"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_2"><br>
-</td>
-<td class="gt_row gt_center" headers="estimate_3"><br>
-</td>
-<td class="gt_row gt_center" headers="conf.low_3"><br>
-</td>
-<td class="gt_row gt_center" headers="p.value_3"><br>
-</td>
-</tr>
-<tr class="even">
 <td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Q1 (Least deprived)</td>
 <td class="gt_row gt_center" headers="estimate_1"><br>
 </td>
@@ -4058,7 +3752,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <td class="gt_row gt_center" headers="p.value_3"><br>
 </td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Q2</td>
 <td class="gt_row gt_center" headers="estimate_1"><br>
 </td>
@@ -4076,7 +3770,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <td class="gt_row gt_center" headers="conf.low_3">0.80, 1.01</td>
 <td class="gt_row gt_center" headers="p.value_3">0.063</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Q3</td>
 <td class="gt_row gt_center" headers="estimate_1"><br>
 </td>
@@ -4094,7 +3788,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <td class="gt_row gt_center" headers="conf.low_3">0.80, 1.01</td>
 <td class="gt_row gt_center" headers="p.value_3">0.073</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Q4</td>
 <td class="gt_row gt_center" headers="estimate_1"><br>
 </td>
@@ -4112,7 +3806,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <td class="gt_row gt_center" headers="conf.low_3">0.75, 0.95</td>
 <td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">0.005</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Q5 (Most deprived)</td>
 <td class="gt_row gt_center" headers="estimate_1"><br>
 </td>
@@ -4130,15 +3824,548 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <td class="gt_row gt_center" headers="conf.low_3">0.71, 0.90</td>
 <td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">&lt;0.001</td>
 </tr>
+<tr class="even">
+<td class="gt_row gt_left" headers="label">Individual-level</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_2"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_2"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_3"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_3"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_3"><br>
+</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_left" headers="label" style="font-weight: bold">&nbsp;&nbsp;&nbsp;&nbsp;Age group (years)</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_2"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_2"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_3"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_3"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_3"><br>
+</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;19-29</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">—</td>
+<td class="gt_row gt_center" headers="conf.low_2">—</td>
+<td class="gt_row gt_center" headers="p.value_2"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_3">—</td>
+<td class="gt_row gt_center" headers="conf.low_3">—</td>
+<td class="gt_row gt_center" headers="p.value_3"><br>
+</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;30-39</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">0.96</td>
+<td class="gt_row gt_center" headers="conf.low_2">0.86, 1.06</td>
+<td class="gt_row gt_center" headers="p.value_2">0.4</td>
+<td class="gt_row gt_center" headers="estimate_3">0.95</td>
+<td class="gt_row gt_center" headers="conf.low_3">0.86, 1.06</td>
+<td class="gt_row gt_center" headers="p.value_3">0.4</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;40-49</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">0.99</td>
+<td class="gt_row gt_center" headers="conf.low_2">0.90, 1.09</td>
+<td class="gt_row gt_center" headers="p.value_2">0.9</td>
+<td class="gt_row gt_center" headers="estimate_3">1.0</td>
+<td class="gt_row gt_center" headers="conf.low_3">0.90, 1.10</td>
+<td class="gt_row gt_center" headers="p.value_3">&gt;0.9</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;50-59</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">1.15</td>
+<td class="gt_row gt_center" headers="conf.low_2">1.05, 1.27</td>
+<td class="gt_row gt_center" headers="p.value_2" style="font-weight: bold">0.003</td>
+<td class="gt_row gt_center" headers="estimate_3">1.16</td>
+<td class="gt_row gt_center" headers="conf.low_3">1.06, 1.27</td>
+<td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">0.002</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;&gt;=60</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">1.19</td>
+<td class="gt_row gt_center" headers="conf.low_2">1.08, 1.32</td>
+<td class="gt_row gt_center" headers="p.value_2" style="font-weight: bold">&lt;0.001</td>
+<td class="gt_row gt_center" headers="estimate_3">1.20</td>
+<td class="gt_row gt_center" headers="conf.low_3">1.09, 1.33</td>
+<td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">&lt;0.001</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_left" headers="label" style="font-weight: bold">&nbsp;&nbsp;&nbsp;&nbsp;Sex</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_2"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_2"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_3"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_3"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_3"><br>
+</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Male</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">—</td>
+<td class="gt_row gt_center" headers="conf.low_2">—</td>
+<td class="gt_row gt_center" headers="p.value_2"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_3">—</td>
+<td class="gt_row gt_center" headers="conf.low_3">—</td>
+<td class="gt_row gt_center" headers="p.value_3"><br>
+</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Female</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">1.23</td>
+<td class="gt_row gt_center" headers="conf.low_2">1.14, 1.33</td>
+<td class="gt_row gt_center" headers="p.value_2" style="font-weight: bold">&lt;0.001</td>
+<td class="gt_row gt_center" headers="estimate_3">1.23</td>
+<td class="gt_row gt_center" headers="conf.low_3">1.14, 1.32</td>
+<td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">&lt;0.001</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left" headers="label" style="font-weight: bold">&nbsp;&nbsp;&nbsp;&nbsp;Marital status</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_2"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_2"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_3"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_3"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_3"><br>
+</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Living with spouse</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">—</td>
+<td class="gt_row gt_center" headers="conf.low_2">—</td>
+<td class="gt_row gt_center" headers="p.value_2"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_3">—</td>
+<td class="gt_row gt_center" headers="conf.low_3">—</td>
+<td class="gt_row gt_center" headers="p.value_3"><br>
+</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Living without spouse</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">0.83</td>
+<td class="gt_row gt_center" headers="conf.low_2">0.79, 0.87</td>
+<td class="gt_row gt_center" headers="p.value_2" style="font-weight: bold">&lt;0.001</td>
+<td class="gt_row gt_center" headers="estimate_3">0.83</td>
+<td class="gt_row gt_center" headers="conf.low_3">0.79, 0.87</td>
+<td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">&lt;0.001</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_left" headers="label" style="font-weight: bold">&nbsp;&nbsp;&nbsp;&nbsp;Occupation</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_2"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_2"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_3"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_3"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_3"><br>
+</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;White</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">—</td>
+<td class="gt_row gt_center" headers="conf.low_2">—</td>
+<td class="gt_row gt_center" headers="p.value_2"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_3">—</td>
+<td class="gt_row gt_center" headers="conf.low_3">—</td>
+<td class="gt_row gt_center" headers="p.value_3"><br>
+</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Pink</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">0.97</td>
+<td class="gt_row gt_center" headers="conf.low_2">0.89, 1.05</td>
+<td class="gt_row gt_center" headers="p.value_2">0.4</td>
+<td class="gt_row gt_center" headers="estimate_3">0.97</td>
+<td class="gt_row gt_center" headers="conf.low_3">0.89, 1.05</td>
+<td class="gt_row gt_center" headers="p.value_3">0.4</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Blue</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">0.90</td>
+<td class="gt_row gt_center" headers="conf.low_2">0.84, 0.96</td>
+<td class="gt_row gt_center" headers="p.value_2" style="font-weight: bold">0.002</td>
+<td class="gt_row gt_center" headers="estimate_3">0.90</td>
+<td class="gt_row gt_center" headers="conf.low_3">0.84, 0.97</td>
+<td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">0.003</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Inoccupation</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">0.97</td>
+<td class="gt_row gt_center" headers="conf.low_2">0.89, 1.05</td>
+<td class="gt_row gt_center" headers="p.value_2">0.5</td>
+<td class="gt_row gt_center" headers="estimate_3">0.97</td>
+<td class="gt_row gt_center" headers="conf.low_3">0.89, 1.05</td>
+<td class="gt_row gt_center" headers="p.value_3">0.4</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left" headers="label" style="font-weight: bold">&nbsp;&nbsp;&nbsp;&nbsp;Education level</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_2"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_2"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_3"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_3"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_3"><br>
+</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Middle school or less</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">—</td>
+<td class="gt_row gt_center" headers="conf.low_2">—</td>
+<td class="gt_row gt_center" headers="p.value_2"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_3">—</td>
+<td class="gt_row gt_center" headers="conf.low_3">—</td>
+<td class="gt_row gt_center" headers="p.value_3"><br>
+</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;High school</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">1.28</td>
+<td class="gt_row gt_center" headers="conf.low_2">1.19, 1.38</td>
+<td class="gt_row gt_center" headers="p.value_2" style="font-weight: bold">&lt;0.001</td>
+<td class="gt_row gt_center" headers="estimate_3">1.28</td>
+<td class="gt_row gt_center" headers="conf.low_3">1.19, 1.37</td>
+<td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">&lt;0.001</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;College or over</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">1.70</td>
+<td class="gt_row gt_center" headers="conf.low_2">1.57, 1.85</td>
+<td class="gt_row gt_center" headers="p.value_2" style="font-weight: bold">&lt;0.001</td>
+<td class="gt_row gt_center" headers="estimate_3">1.69</td>
+<td class="gt_row gt_center" headers="conf.low_3">1.56, 1.84</td>
+<td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">&lt;0.001</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left" headers="label" style="font-weight: bold">&nbsp;&nbsp;&nbsp;&nbsp;Household income quintile</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_2"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_2"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_3"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_3"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_3"><br>
+</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Q1</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">—</td>
+<td class="gt_row gt_center" headers="conf.low_2">—</td>
+<td class="gt_row gt_center" headers="p.value_2"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_3">—</td>
+<td class="gt_row gt_center" headers="conf.low_3">—</td>
+<td class="gt_row gt_center" headers="p.value_3"><br>
+</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Q2</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">1.00</td>
+<td class="gt_row gt_center" headers="conf.low_2">0.92, 1.08</td>
+<td class="gt_row gt_center" headers="p.value_2">&gt;0.9</td>
+<td class="gt_row gt_center" headers="estimate_3">0.99</td>
+<td class="gt_row gt_center" headers="conf.low_3">0.92, 1.07</td>
+<td class="gt_row gt_center" headers="p.value_3">0.8</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Q3</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">1.01</td>
+<td class="gt_row gt_center" headers="conf.low_2">0.93, 1.10</td>
+<td class="gt_row gt_center" headers="p.value_2">0.8</td>
+<td class="gt_row gt_center" headers="estimate_3">1.00</td>
+<td class="gt_row gt_center" headers="conf.low_3">0.93, 1.09</td>
+<td class="gt_row gt_center" headers="p.value_3">&gt;0.9</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Q4</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">1.02</td>
+<td class="gt_row gt_center" headers="conf.low_2">0.94, 1.11</td>
+<td class="gt_row gt_center" headers="p.value_2">0.6</td>
+<td class="gt_row gt_center" headers="estimate_3">1.01</td>
+<td class="gt_row gt_center" headers="conf.low_3">0.93, 1.10</td>
+<td class="gt_row gt_center" headers="p.value_3">0.8</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Q5</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2">1.11</td>
+<td class="gt_row gt_center" headers="conf.low_2">1.02, 1.21</td>
+<td class="gt_row gt_center" headers="p.value_2" style="font-weight: bold">0.019</td>
+<td class="gt_row gt_center" headers="estimate_3">1.09</td>
+<td class="gt_row gt_center" headers="conf.low_3">1.00, 1.19</td>
+<td class="gt_row gt_center" headers="p.value_3" style="font-weight: bold">0.040</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_left" headers="label">Error variance</td>
+<td class="gt_row gt_center" headers="estimate_1"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_1"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_2"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_2"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_3"><br>
+</td>
+<td class="gt_row gt_center" headers="conf.low_3"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_3"><br>
+</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_left" headers="label" style="border-top-width: 2px; border-top-style: solid; border-top-color: #D3D3D3">&nbsp;&nbsp;&nbsp;&nbsp;District variance</td>
+<td class="gt_row gt_center" headers="estimate_1" style="border-top-width: 2px; border-top-style: solid; border-top-color: #D3D3D3">0.064</td>
+<td class="gt_row gt_center" headers="conf.low_1" style="border-top-width: 2px; border-top-style: solid; border-top-color: #D3D3D3"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_1" style="border-top-width: 2px; border-top-style: solid; border-top-color: #D3D3D3"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_2" style="border-top-width: 2px; border-top-style: solid; border-top-color: #D3D3D3">0.058</td>
+<td class="gt_row gt_center" headers="conf.low_2" style="border-top-width: 2px; border-top-style: solid; border-top-color: #D3D3D3"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_2" style="border-top-width: 2px; border-top-style: solid; border-top-color: #D3D3D3"><br>
+</td>
+<td class="gt_row gt_center" headers="estimate_3" style="border-top-width: 2px; border-top-style: solid; border-top-color: #D3D3D3">0.052</td>
+<td class="gt_row gt_center" headers="conf.low_3" style="border-top-width: 2px; border-top-style: solid; border-top-color: #D3D3D3"><br>
+</td>
+<td class="gt_row gt_center" headers="p.value_3" style="border-top-width: 2px; border-top-style: solid; border-top-color: #D3D3D3"><br>
+</td>
+</tr>
 </tbody><tfoot>
 <tr class="gt_sourcenotes odd">
 <td colspan="10" class="gt_sourcenote">Abbreviations: CI = Confidence Interval, OR = Odds Ratio</td>
+</tr>
+<tr class="gt_sourcenotes even">
+<td colspan="10" class="gt_sourcenote">Intraclass correlation coefficient (ICC): null model: 1.9%; Model 1: 1.7%; Model: 2 1.6%.</td>
 </tr>
 </tfoot>
 
 </table>
 
 </div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Methodology
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The intraclass correlation coefficient (ICC), which measures how much variation in the outcome variable remains between level-two units. The following equation was used for calculating ICC:</p>
+<p><span class="math display">\[
+ICC = \frac{\tau_{00}}{\tau_{00} + \frac{\pi^2}{3}}
+\]</span></p>
+<p><span class="math inline">\(\tau_{00}\)</span> is the district level variance and <span class="math inline">\(\frac{\pi^2}{3}\)</span> corresponds to individual level variance, because this study has a binary outcome variable.</p>
 </div>
 </div>
 
@@ -4625,7 +4852,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
       <a href="./data_preprocessing.html" class="pagination-link" aria-label="Data preprocessing">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Data preprocessing</span></span>
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Data preprocessing</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">

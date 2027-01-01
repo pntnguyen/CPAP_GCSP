@@ -1,194 +1,123 @@
-# Research note
+# Research plan
 
-## Literature review
+The Impact of community deprivation on intention to quit smoking among Korean smokers: a multilevel analysis of the Korea Community Health Survey, 2021–2025
 
-[@choi2025korean]
+## Research question
 
-- The Korean Code Against Cancer comprises a set of recommendations intended to prevent cancer. 
+Is community-level deprivation associated with intention to quit smoking among Korean smokers, after accounting for individual-level characteristics?
 
-- The National Cancer Control Committee approved the currently published 10 codes for cancer prevention.
+## Variables definition
 
-  (1) no smoking and avoidance of secondhand smoke; 
-  (2) consuming sufficient fruits and vegetables as part of a balanced diet;
-  (3) reducing salt intake and avoiding burnt or charred foods; 
-  (4) limiting alcohol consumption; 
-  (5) engaging in regular physical activity (at least 30 minutes a day, 5 days a week); 
-  (6) maintaining a healthy body weight; 
-  (7) receiving immunization against hepatitis B virus and human papillomavirus; 
-  (8) practicing safe sex by maintaining a single sexual partner and using condoms; 
-  (9) following health and safety guidelines to avoid exposure to occupational carcinogens; 
-  (10) undergoing regular cancer screening
+### Korean smokers: cigarettes, heated tobacco products, e-cigarettes.
 
-### Related works
+- cigarettes smokers: those who reported daily or intermittent smoking were considered current smokers. sma_03z2-Do you currently smoke regular cigarettes?
 
-[@oh2022awareness] 
+  - Yes: 1. Smoke every day, 2. Smoke occasionally
 
-- reports data regarding the awareness and practice of cancer prevention among Koreans in 2021 and behavioral changes during the coronavirus disease 2019 
+  - No: 3. Used to smoke in the past, but do not smoke now)
 
-- evaluated their associations with potential risk factors through multiple logistic regression analysis adjusted for age, gender, residence, marital status, education, and income.
+- htp smokers. sma_37z1-Do you currently use heated tobacco products (such as IQOS, glo, lil, etc.)?
 
-Finding:
+  - Yes: 1. Smoke every day. 2. Smoke occasionally
 
-- 80% aware, 45% practice. Characteristics among  
+  - No: 3. I used to smoke, but I do not smoke now.
 
-- The level of awareness and practice regarding cancer prevention **has not changed significantly** over the last 15 years, even though various campaigns and social events to raise awareness have been conducted. 
+- e-cigarettes: sma_08z1-Lifetime use of nicotine-containing liquid e-cigarettes
 
-=> Overall of the awareness and practice of 10 codes from 2007 to 2021
+  - 1: Yes
 
-[@choi2025gender]
+  - 2: No
 
-- This study found that while awareness was reasonably high among both men and women, there was a **significant gender gap** in **practice**
+### Intention to quit smoking
 
-=> access the awareness and practice of 10 codes among 2 groups (men and women) from 2007 to 2023
+smd_01z4: Do you plan to quit smoking in the future?
 
-[@kwon2025longitudinal]
+- Have plan: 2. Plan to quit smoking Within the next 6 months, 3. Plan to quit smoking within the next month.[@park2025]
 
-- mediation analysis: knowledge(exposure), attidude (mediator), practice (outcome) between 2014 and 2023 to assess both the direct and indirect effects of these variables on smoking behavior
+- No: 1. Currently have no intention to quit smoking
 
-- only consider in ex-smoker and current-smoker
+### Community deprivation index:
 
-Finding:
+measure of the influence of socioeconomic status at the regional level (district level. Gu/gun/si). Has 9 indicators
 
-- **Knowledge** that smoking causes cancer was associated with a higher likelihood of having a **positive attitude** toward quitting smoking to prevent cancer
+- Economic deprivation (low socioeconomic level, poor quality of housing, low educational level and the number of elder people)
 
-- **Knowledge** was associated with a higher likelihood of **practicing** smoking cessation 
+- Social deprivation (not owning a car, the portion of divorced or bereaved, the number of one-person households, female householder, and not living in an apartment)
 
-- **Attitude** was also associated with a higher likelihood of **practicing** smoking cessation
+=\> 2025 Population and Housing Census (Register-based Census). [KOSIS](https://kosis.kr/statHtml/statHtml.do?sso=ok&returnurl=https%3A%2F%2Fkosis.kr%3A443%2FstatHtml%2FstatHtml.do%3Flist_id%3DA11_2015_1_10_10%26obj_var_id%3D%26seqNo%3D%26tblId%3DDT_1IN1502%26vw_cd%3DMT_ZTITLE%26orgId%3D101%26path%3D%252FstatisticsList%252FstatisticsListIndex.do%26conn_path%3DMT_ZTITLE%26itm_id%3D%26lang_mode%3Dko%26scrId%3D%26){target="_blank"}
 
-- KAP model: **attitude** toward smoking cessation for cancer prevention **mediated** the relationship between **knowledge** of smoking’s role in causing cancer and the **practice** of smoking cessation
+Each variable was calculated at the municipal level of Si (city), Gun (county) and Gu (borough) using z-scores and all the values were combined. Then we categorised the index into four quartiles: Q1 (lowest level of community deprivation), Q4 (highest level of community deprivation).
 
-- Prioritizing the identification of factors that influence smoking cessation behaviors is essential for the development and implementation of effective policies, as these factors may serve as mediating variables in smoking cessation practices
+=\> [@jang2021] can calculate so I assume me too.
 
-=> health education programs could effectively **promote better attitudes** and support healthy behaviors 
+### Potential confounding variables
 
-- Based on these findings, if current tobacco control policies have predominantly focused on “cigarettes” and reducing tobacco consumption among
-smokers, future policies should pivot toward “comprehensive regulation” and smoking prevention, **emphasizing the importance of “attitudes” and “knowledge”** among both smokers and non-smokers
+Sex, age, marital status, occupation category, educational level, income quintiles. Followed [@jang2021a]
 
-Research limitation:
+- sex: 1 male - Reference group, 2 female
 
-- future investigations should incorporate gender analyses
+- age: 19-100 years
 
-- future research should also include individuals affected by secondhand and thirdhand smoke
+  - age group: 19–29 - Reference group, 30–39, 40–49, 50–59, ≥60
 
-[@choi2025awareness]
+- marital status: (sod_02z3-Marital status)
 
-- Surveyed Korean adults to identify the awareness and practice of the recommended guidelines for dietary factors.
+  - Living with spouse (1. Haves a spouse and lives together) - Reference group
 
-[@nguyen2025determinants]
+  - Living withou spouse (2. Haves a spouse but does not live together, 3. No spouse due to spouse's death, 4. No spouse due to divorce, 5. No spouse due to being single)
 
-- Identify the factors influencing PCa screening behavior and explore the underlying motivations among Korean men
+- Occupational categories: occupation was categorised according to the Korean version of the Standard Classification of Occupations, based on the International Standard Classification of Occupations by the International Labour Organization. (soa_06z2-Occupational Classification)
 
-## Idea
+  - white (office work) - Reference group
 
-Population description: age, gender, residential region, marriage, education level, monthly income
+  - pink (sales and service)
 
-- Awareness and practice of no smoking and avoidance of secondhand smoke in Korea, 2025
+  - blue (agriculture, forestry, fishery and armed forces)
 
-::: {.callout-note title = "Contribution"}
+  - inoccupation (those with no jobs, housewives and students)
 
-Another descriptive research
+- Educational level: (sob_01z1-Education Level)
 
-:::
+  - Middle school or less - Reference group
 
-- Among who ever smoker, which profile has higher risk to fail smoking dissertation:
+  - High school
 
-  - Knowledge, attitude
-  
-  - Practice of limiting alcohol consumption, physical activities
-  
-  - Smoking history (pack-year)
-  
-  - Social demographic
-  
-  - Job (working hours, day/night shift)
-  
-  - Family background
+  - College or over
 
-Hypothesis: who success to quit have different characteristics like practicing of other cancer prevention recommendation, short smoking history
+- income quintiles: dividing the total household income by the number of family members aged \> 19 years (mbhld_co-Number of household members. fma_13z1-Household Income\_(Year)). [@nguyen2024]
 
-::: {.callout-note title = "Contribution"}
+  - the first quintile (bottom quintile): 0-20% of income
 
-Identify risk factors related to fail smoking dissertation or who successfully dissertation smoking, 
+  - the second quintile: 20-40% of income
 
-policy implement
+  - the third quintile: 40-60% of income
 
-:::
+  - the fourth quintile: 60-80% of income
 
-[@hosseinpoor2012socioeconomic]
+  - the fifth quintile (top quintile): 80-100% of income
 
-Background
+## Statistical analysis
 
-- Monitoring inequalities in non communicable disease risk factor prevalence can help to inform and target effective interventions. The prevalence of current daily smoking, low fruit and vegetable consumption, physical inactivity, and heavy episodic alcohol drinking were quantified and compared across wealth and education levels in low- and middle-income country groups
+Two levels: individuals level and districts level
 
-Methodology
+Model 1: null model
 
-- Data were divided into four pooled datasets according to sex and LIC or MIC status, four NCD risk factors:
-  - Current daily smoking was the current daily use of any tobacco product including cigarettes, cigars, pipes, and local tobacco products 
-  - Low fruit and vegetable consumption referred to an intake of fewer than five total servings of fruits and/or vegetables (about 400 grams) per day
-  - Physical inactivity was classified as the failure to meet WHO recommendations on physical activity for health, which are defined as engaging in at least 150 minutes of moderate-intensity activity per week or 75 minutes of vigorous-intensity activity per week
-  - Heavy episodic alcohol drinking was the consumption of five or more (in men) or four or more (in women) standard alcoholic drinks on at least one day during the preceding week
+- did not include any variables. This model was used to calculate the intraclass correlation coefficient (ICC) which measures how much variation in the outcome variable remains between level-two units
 
-- Socioeconomic status: household wealth status
+Model 2: included model 1 and the variables at the individual level
 
-- Education was ranked according to five categories: no formal schooling, less than primary school, primary school completed, secondary/high school completed, and college completed or above.
-  
-- Socioeconomic inequality in each risk factor prevalence was
-measured using the slope index of inequality (SII) and the relative index of inequality (RII) 
+- The results of this model indicated the relationship between the individual variables and the outcome
 
-- SII and RII can be interpreted as the prevalence rate difference and the
-prevalence rate ratio
+Model 3: it included model 2 and variables at the community level. The results of this model indicated the relationship between the community variables and the outcome.
 
-  - SII > 0 and RII > 1: regular inequality (i.e. an inverse association between socioeconomic status and risk factor prevalence)
+## Current literature
 
-  - Conversely, reverse inequality referred to higher risk factor prevalence among populations of higher socioeconomic position
-  
-Finding:
+- Depression in secondhand smoking exposure [@jung2015].
 
-- The strongest regular relative inequalities were reported for current daily smoking, particularly for educationrelated inequality.
+- Associations Between Neighborhood Deprivation and Smoking Behaviors Among Lifetime Adult Smokers in the Republic of Korea: A Multilevel Analysis [@kim2024].
 
-- Low fruit and vegetable consumption demonstrated regular inequality, with consistently higher prevalence among the disadvantaged across all study groups
+- Smoking cessation and mental health in HTP and e-cigarettes [@han2022].
 
-- For heavy episodic alcohol drinking, data indicated a mixed pattern of inequality
+- Socioeconomic Inequalities in Intention to Quit Smoking Plan Among Korean Adults, 2016–2021 [@park2025].
 
-=> wealth- and education-related inequalities showed similar directional trends for each risk factor, with varying magnitude across sex-country income groups, indicating a concerted need for educational and povertyreduction oriented policies
-
-::: {.callout-note title = "Idea"}
-
-we can monitor inequalities in awareness and practice among smoking, balanced diet, physical inactivity, and alcohol drinking quantified and compared across income and education levels in large and medium/county city
-
-:::
-
-## Smoking-related knowledge, attitude, and practice for cancer prevention
-
--   Knowlegde:
-
-Evaluated by assessing whether individuals were aware of the no-smoking guidelines and whether they understood that smoking causes cancer
-
--   Awareness:
-
-The following questions were posed:
-
-“Do you think smoking causes cancer?”
-
-“Do you think that not smoking (i.e., avoiding smoking and secondhand smoke) prevents cancer?”
-
-=\> Knowledge of the link between smoking and cancer was determined by considering only those respondents who answered “yes” to these questions
-
--   Attitude:
-
-Assessed by asking “Do you think about the recommendation to quit smoking for cancer prevention?” with the following response categories: “I do not think about it,” “I have not decided to quit smoking yet,” “I do not try to quit smoking,” and “I will quit smoking.”
-
-=\> positive attitude toward smoking cessation was operationally defined as responding “I will quit smoking.”
-
--   Practice:
-
-Assessed by asking, “Have you ever smoked?” with the following response categories: “non-smoker,” “ex-smoker,” and “current smoker.”
-
-This study included only individuals with a history of smoking, thereby excluding those who had never smoked.
-
-
-## Reference
-
-
-
-
+# Reference

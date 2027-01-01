@@ -43,6 +43,12 @@ invisible(sapply(required, library, character.only = TRUE))
 cleaned_dir <- "../data/cleaned/"
 ```
 
+Model path
+
+```{r}
+model_dir <- "../data/model/"
+```
+
 ## Import data
 
 Gugunsi code
@@ -114,6 +120,8 @@ smokers_cleaned <- smokers_cleaned |>
 
 ## Function
 
+To generate table 1
+
 ```{r}
 tbl_1 <- function(data){
   data |>
@@ -145,8 +153,38 @@ tbl_1 <- function(data){
 }
 ```
 
+To generate table for multilevel analysis 
 
-## Analysis
+```{r}
+glance_re <- function(x, ...) re_stats(x)
+
+add_re <- function(tbl) {
+  tbl |>
+    add_glance_table(
+      include = c(var_district),
+      label = list(
+        var_district ~ "District variance"
+        # icc          ~ "ICC (%)"
+      ),
+      glance_fun = glance_re,
+      fmt_fun = list(
+        var_district ~ function(x) sprintf("%.3f", x)
+        # icc          ~ function(x) sprintf("%.1f", 100 * x)
+      )
+    ) 
+}
+
+re_stats <- function(m, grp = "signgu_code") {
+  v <- as.numeric(VarCorr(m)[[grp]])
+  tibble::tibble(
+    var_district = v,                                  # district variance (log-odds scale)
+    icc          = v / (v + pi^2 / 3)
+  )
+}
+```
+
+
+## Descriptive analysis
 
 Join cdi and ggs code
 
@@ -206,45 +244,53 @@ htp_smk |>
 ### Area Deprivation Index by district
 
 ```{r}
-cols <- as.character(paletteer::paletteer_c("ggthemes::Classic Red", 5))
+# cols <- as.character(paletteer::paletteer_c("ggthemes::Classic Red", 5))
+# 
+# adi_2025 <- cdi |>
+#   select(1,cdi_q5) |>
+#   right_join(kor_map, by = join_by("address" == "full_name")) |>
+#   ggplot(aes(fill = cdi_q5, geometry = geometry)) +
+#   geom_sf(color = "white") +
+#   scale_fill_manual(
+#     values   = cols,
+#     name     = "Area Deprivation Index (ADI)"
+#   ) +
+#   theme_void()
+# 
+# ggsave(
+#   filename = "./fig/adi_2025.svg",
+#   plot = adi_2025,
+#   width = 8,
+#   height = 5,
+#   dpi = 300
+# )
 
-adi_2025 <- cdi |>
-  select(1,cdi_q5) |>
-  right_join(kor_map, by = join_by("address" == "full_name")) |>
-  ggplot(aes(fill = cdi_q5, geometry = geometry)) +
-  geom_sf(color = "white") +
-  scale_fill_manual(
-    values   = cols,
-    name     = "Area Deprivation Index (ADI)"
-  ) +
-  theme_void()
-
-ggsave(
-  filename = "./fig/adi_2025.svg",
-  plot = adi_2025,
-  width = 8,
-  height = 5,
-  dpi = 300
-)
-
-adi_2025
 ```
+
+![](./fig/adi_2025.svg){#fig-label width="80%" fig-align="center"}
 
 ## Multilevel analysis
 
 ### Model 1: null model
 
 $$
-log(\frac{\pi_{ij}}{1 - \pi_{ij}}) = \beta_0 + u_{0j}
-$$
+\begin{aligned}
+log(\frac{\pi_{ij}}{1 - \pi_{ij}}) &= \beta_0 + u_{0j} \\
+u_{0j} &\sim N(0, \sigma^2_{u})
+\end{aligned}
+$${#eq-model1}
 
 The intercept $\beta_0$ is shared by all communities while the random effect $u_{0j}$ is specific to community j. The random effect is assumed to follow a normal distribution with variance $\sigma^2_{u0}$
 
 Fitting null model
 
 ```{r}
-null_model <- glmer(plan_quit ~ 1 + (1 | signgu_code), family = binomial("logit"), data = cig_smk)
-summary(null_model)
+# null_model <- glmer(plan_quit ~ 1 + (1 | signgu_code), family = binomial("logit"), data = cig_smk)
+# summary(null_model)
+# 
+# saveRDS(null_model, paste0(model_dir,"null_model.rds"))
+
+null_model <- readRDS(paste0(model_dir,"null_model.rds"))
 ```
 
 ::: {.callout-note title = "Interpretation"}
@@ -297,10 +343,10 @@ ggsave(
   height = 6,
   dpi = 300
 )
-
-fig_1
 ```
 
+
+![](./fig/fig_1.svg){#fig-label width="80%" fig-align="center"}
 
 ::: {.callout-note title = "Interpretation"}
 
@@ -312,19 +358,57 @@ Importantly, "above average" and "below average" refer to random intercepts that
 
 :::
 
-### Model 2: Included model 1 and the variables at the individual level
+Likelihood ratio test to test the null hypothesis $H_0: u_{0j} = 0$.
 
 ```{r}
-m1 <- update(null_model, . ~ . + age_group + sex + marital_status + occupational_cat + edu_lvl + hh_income_q5)
+fita <- glm(plan_quit ~ 1, data = cig_smk, family = binomial("logit"))
+
+lrt <- -2*(logLik(fita)-logLik(null_model)) |> as.numeric()
+
+p_naive   <- pchisq(lrt, df = 1, lower.tail = FALSE)
+p_correct <- 0.5 * p_naive
+
+c(LRT = lrt, p_naive = p_naive, p_correct = p_correct)
+```
+
+so there is strong evidence that the between-district variance is non-zero
+
+### Model 2: Included model 1 and the variables at the individual level
+
+$$
+\begin{aligned}
+log(\frac{\pi_{ij}}{1 - \pi_{ij}}) ={}& \beta_0 + \beta_1\,\text{Age group}_{ij} + \beta_2\,\text{Sex}_{ij} + \beta_3\,\text{Marital status}_{ij} \\
+& + \beta_4\,\text{Occupation}_{ij} + \beta_5\,\text{Education}_{ij} + \beta_6\,\text{Income quintile}_{ij} + u_{0j} \\
+u_{0j} \sim{}& N(0, \sigma^2_{u})
+\end{aligned}
+$$ {#eq-model2}
+
+```{r}
+# m1 <- update(null_model, . ~ . + age_group + sex + marital_status + occupational_cat + edu_lvl + hh_income_q5)
+# saveRDS(m1, paste0(model_dir,"m1.rds"))
+
+m1 <- readRDS(paste0(model_dir,"m1.rds"))
 ```
 
 ### Model 3: Included model 2 and variables at the community leve
 
+$$
+\begin{aligned}
+log(\frac{\pi_{ij}}{1 - \pi_{ij}}) ={}& \beta_0 + \beta_1\,\text{Age group}_{ij} + \beta_2\,\text{Sex}_{ij} + \beta_3\,\text{Marital status}_{ij} \\
+& + \beta_4\,\text{Occupation}_{ij} + \beta_5\,\text{Education}_{ij} + \beta_6\,\text{Income quintile}_{ij} \\
+& + \beta_7\,\text{CDI}_{j} + u_{0j} \\
+u_{0j} \sim{}& N(0, \sigma^2_{u})
+\end{aligned}
+$$ {#eq-model3}
+
 ```{r}
-m2 <- update(m1, . ~ cdi_q5 + . )
+# m2 <- update(m1, . ~ cdi_q5 + . )
+# saveRDS(m2, paste0(model_dir,"m2.rds"))
+
+m2 <- readRDS(paste0(model_dir,"m2.rds"))
 ```
 
-## Table 4
+## Results of cigarettes smokers
 
 ```{r}
 lab <- list(
@@ -337,27 +421,91 @@ lab <- list(
   cdi_q5            ~ "Community deprivation index"
 )
 
+re_tbl <- bind_rows(
+  "Model 1 (Null)"       = re_stats(null_model),
+  "Model 2 (Individual)" = re_stats(m1),
+  "Model 3 (Community)"  = re_stats(m2),
+  .id = "model"
+) 
+
 t_m0 <- tbl_regression(null_model, exponentiate = TRUE, intercept = TRUE) |>
   bold_labels() |>
-  bold_p(t = 0.05)
+  bold_p(t = 0.05) |> 
+  add_re()
 
 t_m1 <- tbl_regression(m1, exponentiate = TRUE, label = lab[-7], intercept = TRUE) |>
   bold_labels() |>
-  bold_p(t = 0.05)
+  bold_p(t = 0.05) |> 
+  add_re()
 
 t_m2 <- tbl_regression(m2, exponentiate = TRUE, label = lab, intercept = TRUE) |>
   bold_labels() |>
-  bold_p(t = 0.05)
+  bold_p(t = 0.05) |> 
+  add_re()
+
+s0 <- re_stats(null_model); s1 <- re_stats(m1); s2 <- re_stats(m2)
+note <- sprintf(
+  "Intraclass correlation coefficient (ICC): null model: %.1f%%; Model 1: %.1f%%; Model: 2 %.1f%%.",
+  100 * s0[["icc"]],
+  100 * s1[["icc"]],
+  100 * s2[["icc"]]
+)
 
 tbl_all <- tbl_merge(
   list(t_m0, t_m1, t_m2),
-  tab_spanner = c("**Model 1 (Null)**",
-                  "**Model 2 (Individual)**",
-                  "**Model 3 (Community)**")
+  tab_spanner = c(
+    "**Model 1 (Null)**",
+    "**Model 2 (Individual)**",
+    "**Model 3 (Community)**"
+  )
 ) |>
   modify_header(label ~ "**Characteristic**") |>
-  modify_caption("**Table 4: ORs for community deprivation and intention to quit smoking using multilevel**")
+  modify_caption(
+    "**Table 4: ORs for community deprivation and intention to quit smoking using multilevel models**"
+  ) |>
+  modify_table_body(~ .x |>
+                      dplyr::arrange(
+                        dplyr::case_when(
+                          variable == "(Intercept)" ~ 1L,
+                          variable == "cdi_q5"      ~ 2L,
+                          variable == "var_district" ~ 4L,
+                          variable == "icc"          ~ 5L,
+                          TRUE                       ~ 3L
+                        )
+                      )) |>
+  add_variable_group_header(header = "Community-level", variables = c(cdi_q5)) |>
+  add_variable_group_header(
+    header = "Individual-level",
+    variables = c(
+      sex,
+      age_group,
+      marital_status,
+      occupational_cat,
+      edu_lvl,
+      hh_income_q5
+    )
+  ) |>
+  add_variable_group_header(header = "Error variance", variables = c(var_district)) |>
+  add_variable_group_header(header = "Fixed effects", variables = "(Intercept)") |>
+  as_gt() |>
+  gt::tab_source_note(note)
 
 tbl_all
 ```
+
+
+::: {.callout-note title = "Methodology"}
+
+The intraclass correlation coefficient (ICC), which measures how much variation in the outcome variable remains between level-two units. The following equation was used for calculating ICC:
+
+$$
+ICC = \frac{\tau_{00}}{\tau_{00} + \frac{\pi^2}{3}}
+$$
+
+$\tau_{00}$ is the district level variance and $\frac{\pi^2}{3}$ corresponds to individual level variance, because this study has a binary outcome variable.
+
+:::
+
+
+
 

@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>5&nbsp; Data preprocessing – Community deprivation on intention to quit smoking: Korea CHS 2025</title>
+<title>4&nbsp; Data preprocessing – Community deprivation on intention to quit smoking: Korea CHS 2025</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -124,7 +124,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./data_preprocessing.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Data preprocessing</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./data_preprocessing.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Data preprocessing</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -152,7 +152,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Research note</span></span></a>
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Research plan</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -163,26 +163,20 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./research_plan2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Research plan</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
   <a href="./CDI.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Community Deprivation Index Korea version</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Community Deprivation Index Korea version</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./data_preprocessing.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Data preprocessing</span></span></a>
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Data preprocessing</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./analysis.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Analysis</span></span></a>
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Analysis</span></span></a>
   </div>
 </li>
     </ul>
@@ -195,23 +189,23 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#library" id="toc-library" class="nav-link active" data-scroll-target="#library"><span class="header-section-number">5.1</span> Library</a></li>
-  <li><a href="#constant" id="toc-constant" class="nav-link" data-scroll-target="#constant"><span class="header-section-number">5.2</span> Constant</a></li>
-  <li><a href="#chs" id="toc-chs" class="nav-link" data-scroll-target="#chs"><span class="header-section-number">5.3</span> CHS</a></li>
-  <li><a href="#gugunsi-code" id="toc-gugunsi-code" class="nav-link" data-scroll-target="#gugunsi-code"><span class="header-section-number">5.4</span> Gugunsi code</a></li>
-  <li><a href="#korea-map" id="toc-korea-map" class="nav-link" data-scroll-target="#korea-map"><span class="header-section-number">5.5</span> Korea map</a></li>
-  <li><a href="#census-data-adi-calculation" id="toc-census-data-adi-calculation" class="nav-link" data-scroll-target="#census-data-adi-calculation"><span class="header-section-number">5.6</span> Census data (ADI calculation)</a>
+  <li><a href="#library" id="toc-library" class="nav-link active" data-scroll-target="#library"><span class="header-section-number">4.1</span> Library</a></li>
+  <li><a href="#constant" id="toc-constant" class="nav-link" data-scroll-target="#constant"><span class="header-section-number">4.2</span> Constant</a></li>
+  <li><a href="#chs" id="toc-chs" class="nav-link" data-scroll-target="#chs"><span class="header-section-number">4.3</span> CHS</a></li>
+  <li><a href="#gugunsi-code" id="toc-gugunsi-code" class="nav-link" data-scroll-target="#gugunsi-code"><span class="header-section-number">4.4</span> Gugunsi code</a></li>
+  <li><a href="#korea-map" id="toc-korea-map" class="nav-link" data-scroll-target="#korea-map"><span class="header-section-number">4.5</span> Korea map</a></li>
+  <li><a href="#census-data-adi-calculation" id="toc-census-data-adi-calculation" class="nav-link" data-scroll-target="#census-data-adi-calculation"><span class="header-section-number">4.6</span> Census data (ADI calculation)</a>
   <ul class="collapse">
-  <li><a href="#car-ownership" id="toc-car-ownership" class="nav-link" data-scroll-target="#car-ownership"><span class="header-section-number">5.6.1</span> Car ownership</a></li>
-  <li><a href="#older-population" id="toc-older-population" class="nav-link" data-scroll-target="#older-population"><span class="header-section-number">5.6.2</span> Older population</a></li>
-  <li><a href="#single-person-households" id="toc-single-person-households" class="nav-link" data-scroll-target="#single-person-households"><span class="header-section-number">5.6.3</span> Single-person households</a></li>
-  <li><a href="#female-headed-households" id="toc-female-headed-households" class="nav-link" data-scroll-target="#female-headed-households"><span class="header-section-number">5.6.4</span> Female-headed households</a></li>
-  <li><a href="#non-apartment-household" id="toc-non-apartment-household" class="nav-link" data-scroll-target="#non-apartment-household"><span class="header-section-number">5.6.5</span> Non-apartment household</a></li>
-  <li><a href="#disvorce" id="toc-disvorce" class="nav-link" data-scroll-target="#disvorce"><span class="header-section-number">5.6.6</span> Disvorce</a></li>
-  <li><a href="#person-with-less-than-secondary-education" id="toc-person-with-less-than-secondary-education" class="nav-link" data-scroll-target="#person-with-less-than-secondary-education"><span class="header-section-number">5.6.7</span> Person with less than secondary education</a></li>
-  <li><a href="#a-substandard-living-environment" id="toc-a-substandard-living-environment" class="nav-link" data-scroll-target="#a-substandard-living-environment"><span class="header-section-number">5.6.8</span> A substandard living environment</a></li>
-  <li><a href="#low-social-class-household" id="toc-low-social-class-household" class="nav-link" data-scroll-target="#low-social-class-household"><span class="header-section-number">5.6.9</span> Low social class household</a></li>
-  <li><a href="#z-score-standardization" id="toc-z-score-standardization" class="nav-link" data-scroll-target="#z-score-standardization"><span class="header-section-number">5.6.10</span> Z-score standardization</a></li>
+  <li><a href="#car-ownership" id="toc-car-ownership" class="nav-link" data-scroll-target="#car-ownership"><span class="header-section-number">4.6.1</span> Car ownership</a></li>
+  <li><a href="#older-population" id="toc-older-population" class="nav-link" data-scroll-target="#older-population"><span class="header-section-number">4.6.2</span> Older population</a></li>
+  <li><a href="#single-person-households" id="toc-single-person-households" class="nav-link" data-scroll-target="#single-person-households"><span class="header-section-number">4.6.3</span> Single-person households</a></li>
+  <li><a href="#female-headed-households" id="toc-female-headed-households" class="nav-link" data-scroll-target="#female-headed-households"><span class="header-section-number">4.6.4</span> Female-headed households</a></li>
+  <li><a href="#non-apartment-household" id="toc-non-apartment-household" class="nav-link" data-scroll-target="#non-apartment-household"><span class="header-section-number">4.6.5</span> Non-apartment household</a></li>
+  <li><a href="#disvorce" id="toc-disvorce" class="nav-link" data-scroll-target="#disvorce"><span class="header-section-number">4.6.6</span> Disvorce</a></li>
+  <li><a href="#person-with-less-than-secondary-education" id="toc-person-with-less-than-secondary-education" class="nav-link" data-scroll-target="#person-with-less-than-secondary-education"><span class="header-section-number">4.6.7</span> Person with less than secondary education</a></li>
+  <li><a href="#a-substandard-living-environment" id="toc-a-substandard-living-environment" class="nav-link" data-scroll-target="#a-substandard-living-environment"><span class="header-section-number">4.6.8</span> A substandard living environment</a></li>
+  <li><a href="#low-social-class-household" id="toc-low-social-class-household" class="nav-link" data-scroll-target="#low-social-class-household"><span class="header-section-number">4.6.9</span> Low social class household</a></li>
+  <li><a href="#z-score-standardization" id="toc-z-score-standardization" class="nav-link" data-scroll-target="#z-score-standardization"><span class="header-section-number">4.6.10</span> Z-score standardization</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -221,7 +215,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Data preprocessing</span></h1>
+<h1 class="title"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Data preprocessing</span></h1>
 </div>
 
 
@@ -238,8 +232,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<section id="library" class="level2" data-number="5.1">
-<h2 data-number="5.1" class="anchored" data-anchor-id="library"><span class="header-section-number">5.1</span> Library</h2>
+<section id="library" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="library"><span class="header-section-number">4.1</span> Library</h2>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -277,8 +271,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </details>
 </div>
 </section>
-<section id="constant" class="level2" data-number="5.2">
-<h2 data-number="5.2" class="anchored" data-anchor-id="constant"><span class="header-section-number">5.2</span> Constant</h2>
+<section id="constant" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="constant"><span class="header-section-number">4.2</span> Constant</h2>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -286,8 +280,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </details>
 </div>
 </section>
-<section id="chs" class="level2" data-number="5.3">
-<h2 data-number="5.3" class="anchored" data-anchor-id="chs"><span class="header-section-number">5.3</span> CHS</h2>
+<section id="chs" class="level2" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="chs"><span class="header-section-number">4.3</span> CHS</h2>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -358,8 +352,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </details>
 </div>
 </section>
-<section id="gugunsi-code" class="level2" data-number="5.4">
-<h2 data-number="5.4" class="anchored" data-anchor-id="gugunsi-code"><span class="header-section-number">5.4</span> Gugunsi code</h2>
+<section id="gugunsi-code" class="level2" data-number="4.4">
+<h2 data-number="4.4" class="anchored" data-anchor-id="gugunsi-code"><span class="header-section-number">4.4</span> Gugunsi code</h2>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -382,8 +376,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </details>
 </div>
 </section>
-<section id="korea-map" class="level2" data-number="5.5">
-<h2 data-number="5.5" class="anchored" data-anchor-id="korea-map"><span class="header-section-number">5.5</span> Korea map</h2>
+<section id="korea-map" class="level2" data-number="4.5">
+<h2 data-number="4.5" class="anchored" data-anchor-id="korea-map"><span class="header-section-number">4.5</span> Korea map</h2>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -404,8 +398,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </details>
 </div>
 </section>
-<section id="census-data-adi-calculation" class="level2" data-number="5.6">
-<h2 data-number="5.6" class="anchored" data-anchor-id="census-data-adi-calculation"><span class="header-section-number">5.6</span> Census data (ADI calculation)</h2>
+<section id="census-data-adi-calculation" class="level2" data-number="4.6">
+<h2 data-number="4.6" class="anchored" data-anchor-id="census-data-adi-calculation"><span class="header-section-number">4.6</span> Census data (ADI calculation)</h2>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -468,8 +462,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb10-57"><a href="#cb10-57" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
-<section id="car-ownership" class="level3" data-number="5.6.1">
-<h3 data-number="5.6.1" class="anchored" data-anchor-id="car-ownership"><span class="header-section-number">5.6.1</span> Car ownership</h3>
+<section id="car-ownership" class="level3" data-number="4.6.1">
+<h3 data-number="4.6.1" class="anchored" data-anchor-id="car-ownership"><span class="header-section-number">4.6.1</span> Car ownership</h3>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -488,8 +482,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </details>
 </div>
 </section>
-<section id="older-population" class="level3" data-number="5.6.2">
-<h3 data-number="5.6.2" class="anchored" data-anchor-id="older-population"><span class="header-section-number">5.6.2</span> Older population</h3>
+<section id="older-population" class="level3" data-number="4.6.2">
+<h3 data-number="4.6.2" class="anchored" data-anchor-id="older-population"><span class="header-section-number">4.6.2</span> Older population</h3>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -507,8 +501,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </details>
 </div>
 </section>
-<section id="single-person-households" class="level3" data-number="5.6.3">
-<h3 data-number="5.6.3" class="anchored" data-anchor-id="single-person-households"><span class="header-section-number">5.6.3</span> Single-person households</h3>
+<section id="single-person-households" class="level3" data-number="4.6.3">
+<h3 data-number="4.6.3" class="anchored" data-anchor-id="single-person-households"><span class="header-section-number">4.6.3</span> Single-person households</h3>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -524,8 +518,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </details>
 </div>
 </section>
-<section id="female-headed-households" class="level3" data-number="5.6.4">
-<h3 data-number="5.6.4" class="anchored" data-anchor-id="female-headed-households"><span class="header-section-number">5.6.4</span> Female-headed households</h3>
+<section id="female-headed-households" class="level3" data-number="4.6.4">
+<h3 data-number="4.6.4" class="anchored" data-anchor-id="female-headed-households"><span class="header-section-number">4.6.4</span> Female-headed households</h3>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -545,8 +539,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </details>
 </div>
 </section>
-<section id="non-apartment-household" class="level3" data-number="5.6.5">
-<h3 data-number="5.6.5" class="anchored" data-anchor-id="non-apartment-household"><span class="header-section-number">5.6.5</span> Non-apartment household</h3>
+<section id="non-apartment-household" class="level3" data-number="4.6.5">
+<h3 data-number="4.6.5" class="anchored" data-anchor-id="non-apartment-household"><span class="header-section-number">4.6.5</span> Non-apartment household</h3>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -564,8 +558,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </details>
 </div>
 </section>
-<section id="disvorce" class="level3" data-number="5.6.6">
-<h3 data-number="5.6.6" class="anchored" data-anchor-id="disvorce"><span class="header-section-number">5.6.6</span> Disvorce</h3>
+<section id="disvorce" class="level3" data-number="4.6.6">
+<h3 data-number="4.6.6" class="anchored" data-anchor-id="disvorce"><span class="header-section-number">4.6.6</span> Disvorce</h3>
 <p>Note: population older than 18y</p>
 <div class="cell">
 <details class="code-fold">
@@ -583,8 +577,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </details>
 </div>
 </section>
-<section id="person-with-less-than-secondary-education" class="level3" data-number="5.6.7">
-<h3 data-number="5.6.7" class="anchored" data-anchor-id="person-with-less-than-secondary-education"><span class="header-section-number">5.6.7</span> Person with less than secondary education</h3>
+<section id="person-with-less-than-secondary-education" class="level3" data-number="4.6.7">
+<h3 data-number="4.6.7" class="anchored" data-anchor-id="person-with-less-than-secondary-education"><span class="header-section-number">4.6.7</span> Person with less than secondary education</h3>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -608,8 +602,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </details>
 </div>
 </section>
-<section id="a-substandard-living-environment" class="level3" data-number="5.6.8">
-<h3 data-number="5.6.8" class="anchored" data-anchor-id="a-substandard-living-environment"><span class="header-section-number">5.6.8</span> A substandard living environment</h3>
+<section id="a-substandard-living-environment" class="level3" data-number="4.6.8">
+<h3 data-number="4.6.8" class="anchored" data-anchor-id="a-substandard-living-environment"><span class="header-section-number">4.6.8</span> A substandard living environment</h3>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -632,13 +626,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </details>
 </div>
 </section>
-<section id="low-social-class-household" class="level3" data-number="5.6.9">
-<h3 data-number="5.6.9" class="anchored" data-anchor-id="low-social-class-household"><span class="header-section-number">5.6.9</span> Low social class household</h3>
+<section id="low-social-class-household" class="level3" data-number="4.6.9">
+<h3 data-number="4.6.9" class="anchored" data-anchor-id="low-social-class-household"><span class="header-section-number">4.6.9</span> Low social class household</h3>
 <p>Need micro data to calculate it as answer from kosis. Confirmed by the <a href="https://kosis.kr/civilComplaint/qnaDetail.do%3Bjsessionid%3DNvSHaB7PKgxO60bXyLG6JrQiTd6oRHAt9PNlEF5208V10jSMnnQUu4lCOdAfa9DK.STAT_WAS1_servlet_engine1?boardIdx=21528" target="_blank">Q&amp;A</a></p>
 <p>But the micro data currently available until 2020</p>
 </section>
-<section id="z-score-standardization" class="level3" data-number="5.6.10">
-<h3 data-number="5.6.10" class="anchored" data-anchor-id="z-score-standardization"><span class="header-section-number">5.6.10</span> Z-score standardization</h3>
+<section id="z-score-standardization" class="level3" data-number="4.6.10">
+<h3 data-number="4.6.10" class="anchored" data-anchor-id="z-score-standardization"><span class="header-section-number">4.6.10</span> Z-score standardization</h3>
 <p>Merge 8 indicators</p>
 <div class="cell">
 <details class="code-fold">
@@ -1250,12 +1244,12 @@ Cumulative Var 0.484 0.732</code></pre>
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
       <a href="./CDI.html" class="pagination-link" aria-label="Community Deprivation Index Korea version">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Community Deprivation Index Korea version</span></span>
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Community Deprivation Index Korea version</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
       <a href="./analysis.html" class="pagination-link" aria-label="Analysis">
-        <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Analysis</span></span> <i class="bi bi-arrow-right-short"></i>
+        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Analysis</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

@@ -7,7 +7,6 @@ book:
   chapters:
     - index.qmd
     - chs25_vars.qmd
-    - research_plan2.qmd
     - CDI.qmd
     - data_preprocessing.qmd
     - analysis.qmd
