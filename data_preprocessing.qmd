@@ -423,14 +423,33 @@ print(fit$loadings, cutoff = 0.3)
 And all the indicators have positive correlation. So I just sum all of standardized z-score for each districts
 
 ```{r}
-cdi_df <- cdi_df |> 
-  mutate(cdi = rowSums(pick(2:9), na.rm = TRUE),
-         cdi_q5 = ntile(cdi, 5),
-         cdi_q5 = factor(cdi_q5,
-                         levels = 1:5,
-                         labels = c("Q1 (Least deprived)", "Q2", "Q3", "Q4", "Q5 (Most deprived)"))
-         ) |>
-  left_join(ggs_code, by = join_by("address" == "full_name")) 
+social_col <- c("house_without_cars_per_z","disvorce_prevalence_z","older_per_z","fm_head_per_z","non_apartment_hh_z")
+
+cdi_df <- cdi_df |>
+  mutate(
+    cdi = rowSums(pick(ends_with("_z")), na.rm = TRUE),
+    sdi = rowSums(pick(all_of(social_col)), na.rm = TRUE),
+    edi = rowSums(pick(ends_with("_z") & !all_of(social_col)), na.rm = TRUE),
+    cdi_q5 = ntile(cdi, 5),
+    cdi_q5 = factor(
+      cdi_q5,
+      levels = 1:5,
+      labels = c("Q1 (Least deprived)", "Q2", "Q3", "Q4", "Q5 (Most deprived)")
+    ),
+    sdi_q5 = ntile(sdi, 5),
+    sdi_q5 = factor(
+      sdi_q5,
+      levels = 1:5,
+      labels = c("Q1 (Least deprived)", "Q2", "Q3", "Q4", "Q5 (Most deprived)")
+    ),
+    edi_q5 = ntile(edi, 5),
+    edi_q5 = factor(
+      edi_q5,
+      levels = 1:5,
+      labels = c("Q1 (Least deprived)", "Q2", "Q3", "Q4", "Q5 (Most deprived)")
+    ),
+  ) |>
+  left_join(ggs_code, by = join_by("address" == "full_name"))
 ```
 
 Save data

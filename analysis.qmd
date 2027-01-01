@@ -116,7 +116,7 @@ smokers_cleaned <- smokers_cleaned |>
     hh_income_q5 = factor(hh_income_q5, labels = paste0("Q", 1:5)),
     signgu_code = factor(signgu_code)
   ) |>
-  left_join(cdi[, c("code_5", "cdi_q5")], by = join_by(signgu_code == code_5))
+  left_join(cdi[, c("code_5", "cdi_q5", "sdi_q5", "edi_q5")], by = join_by(signgu_code == code_5))
 
 ```
 
@@ -284,7 +284,7 @@ Join cdi and ggs code
 
 ```{r}
 cdi <- cdi |>
-  select(address, cdi_q5) |>
+  select(address, cdi_q5, sdi_q5, edi_q5) |>
   left_join(ggs_code, by = join_by("address" == "full_name"))
 ```
 
@@ -594,6 +594,37 @@ The odds ratios (ORs) for factors associated with the intention to quit smoking 
 
 ## Subgroup analysis
 
+### Economic and social deprivation index 
+
+```{r}
+# m2_sdi <- update(m1, . ~ sdi_q5 + . )
+# saveRDS(m2_sdi, paste0(model_dir,"m2_sdi.rds"))
+m2_sdi <- readRDS(paste0(model_dir,"m2_sdi.rds"))
+
+m2_sdi_tbl <- tbl_regression(m2_sdi, exponentiate = TRUE,
+               label = list(sdi_q5 ~ "Social deprivation index"),
+               include = c(sdi_q5)) |>
+  bold_labels() |>
+  bold_p(t = 0.05)
+
+# m2_edi <- update(m1, . ~ edi_q5 + . )
+# saveRDS(m2_edi, paste0(model_dir,"m2_edi.rds"))
+m2_edi <- readRDS(paste0(model_dir,"m2_edi.rds"))
+
+m2_edi_tbl <- tbl_regression(m2_edi, exponentiate = TRUE,
+                             label = list(edi_q5 ~ "Economic deprivation index"),
+                             include = c(edi_q5)) |>
+  bold_labels() |>
+  bold_p(t = 0.05)
+
+
+tbl_stack(
+  list(m2_sdi_tbl, m2_edi_tbl)
+)
+```
+
+### Independence variables
+
 ```{r}
 # d <- cig_smk
 # 
@@ -683,4 +714,7 @@ The odds ratios (ORs) for factors associated with the intention to quit smoking 
 fn_tab <- readRDS(paste0(model_dir,"sub_gr.rds"))
 fn_tab
 ```
+
+
+
 
