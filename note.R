@@ -21,108 +21,124 @@ if (length(to_install))
   install.packages(to_install)
 invisible(sapply(required, library, character.only = TRUE))
 
-## urbanity
-
-# null_model <- glmer(plan_quit ~ 1 + (1 | signgu_code), family = binomial("logit"), data = cig_smk)
-# summary(null_model)
+## subgroup
 
 
-htp_null_model <- glmer(plan_quit ~ 1 + (1 | signgu_code), family = binomial("logit"), data = htp_smk)
-htp_m1 <- update(htp_null_model, . ~ . + age_group + sex + marital_status + occupational_cat + edu_lvl + hh_income_q5)
-htp_m2 <- update(htp_m1, . ~ cdi_q5 + . )
+sub_gr <- cig_smk |>
+  filter(age_group == "19-29") |>
+  droplevels()                       # drop factor levels that are empty in this subgroup
 
-saveRDS(htp_null_model, paste0(model_dir,"htp_null_model.rds"))
-saveRDS(htp_m1, paste0(model_dir,"htp_m1.rds"))
-saveRDS(htp_m2, paste0(model_dir,"htp_m2.rds"))
+sub_gr_model <- glmer(
+  plan_quit ~ cdi_q5 + sex + marital_status + occupational_cat +
+    edu_lvl + hh_income_q5 + (1 | signgu_code),
+  family = binomial("logit"),
+  data = sub_gr
+)
 
-htp_null_model <- readRDS(paste0(model_dir,"htp_null_model.rds"))
-htp_m1 <- readRDS(paste0(model_dir,"htp_m1.rds"))
-htp_m2 <- readRDS(paste0(model_dir,"htp_m2.rds"))
+tbl_regression(
+  sub_gr_model,
+  exponentiate = TRUE,
+  include = cdi_q5,
+  label = list(cdi_q5 ~ "Community deprivation (quintile)")
+) |>
+  bold_labels() |>
+  bold_p(t = 0.05)
 
-tbl_4(htp_null_model,htp_m1, htp_m2)
 
-tbl_4 <- function(model0,model1,model2){
-  lab <- list(
-    age_group        ~ "Age group (years)",
-    sex              ~ "Sex",
-    marital_status   ~ "Marital status",
-    occupational_cat ~ "Occupation",
-    edu_lvl          ~ "Education level",
-    hh_income_q5     ~ "Household income quintile",
-    cdi_q5            ~ "Community deprivation index"
-  )
+?tbl_regression
 
-  re_tbl <- bind_rows(
-    "Model 1 (Null)"       = re_stats(model0),
-    "Model 2 (Individual)" = re_stats(model1),
-    "Model 3 (Community)"  = re_stats(model2),
-    .id = "model"
-  )
 
-  t_model0 <- tbl_regression(model0, exponentiate = TRUE, intercept = TRUE) |>
-    bold_labels() |>
-    bold_p(t = 0.05) |>
-    add_re()
+library(dplyr)
+library(lme4)
+library(broom.mixed)
+library(tibble)
+library(gt)
 
-  t_model1 <- tbl_regression(model1, exponentiate = TRUE, label = lab[-7], intercept = TRUE) |>
-    bold_labels() |>
-    bold_p(t = 0.05) |>
-    add_re()
+d <- cig_smk
 
-  t_model2 <- tbl_regression(model2, exponentiate = TRUE, label = lab, intercept = TRUE) |>
-    bold_labels() |>
-    bold_p(t = 0.05) |>
-    add_re()
+cdi_var <- "cdi_q5"
 
-  s0_model <- re_stats(model0); s1_model <- re_stats(model1); s2_model <- re_stats(model2)
+strata_vars <- c(
+  age_group        = "Age (years)",
+  sex              = "Sex",
+  marital_status   = "Marital status",
+  occupational_cat = "Occupational categories",
+  edu_lvl          = "Educational level",
+  hh_income_q5     = "Household income"
+)
+covars <- names(strata_vars)
 
-  note <- sprintf(
-    "Intraclass correlation coefficient (ICC): null model: %.1f%%; Model 1: %.1f%%; Model: 2 %.1f%%.",
-    100 * s0_model[["icc"]],
-    100 * s1_model[["icc"]],
-    100 * s2_model[["icc"]]
-  )
+# make sure every variable is a factor (keeps existing level order)
+d <- d |>
+  mutate(across(all_of(c(covars, cdi_var)),
+                ~ if (is.factor(.x)) .x else factor(.x)))
 
-  tbl_all_model <- tbl_merge(
-    list(t_model0, t_model1, t_model2),
-    tab_spanner = c(
-      "**Model 1 (Null)**",
-      "**Model 2 (Individual)**",
-      "**Model 3 (Community)**"
+cdi_lv  <- levels(d[[cdi_var]])
+results <- list()
+
+for (v in covars) {
+  for (lv in levels(d[[v]])) {
+
+    dat  <- d |> filter(.data[[v]] == lv) |> droplevels()
+
+    # adjust for the other covariates; the stratifying variable is constant here
+    covs <- setdiff(covars, v)
+    covs <- covs[sapply(covs, function(x) nlevels(dat[[x]]) > 1)]   # skip covariates with one level
+
+    f <- reformulate(c(cdi_var, covs, "(1 | signgu_code)"), response = "plan_quit")
+
+    m <- tryCatch(
+      glmer(f, data = dat, family = binomial("logit"),
+            control = glmerControl(optimizer = "bobyqa")),
+      error = function(e) NULL
     )
-  ) |>
-    modify_header(label ~ "**Characteristic**") |>
-    modify_caption(
-      "**Table 4: ORs for community deprivation and intention to quit smoking using multilevel models**"
-    ) |>
-    modify_table_body(~ .x |>
-                        dplyr::arrange(
-                          dplyr::case_when(
-                            variable == "(Intercept)" ~ 1L,
-                            variable == "cdi_q5"      ~ 2L,
-                            variable == "var_district" ~ 4L,
-                            variable == "icc"          ~ 5L,
-                            TRUE                       ~ 3L
-                          )
-                        )) |>
-    add_variable_group_header(header = "Community-level", variables = c(cdi_q5)) |>
-    add_variable_group_header(
-      header = "Individual-level",
-      variables = c(
-        sex,
-        age_group,
-        marital_status,
-        occupational_cat,
-        edu_lvl,
-        hh_income_q5
-      )
-    ) |>
-    add_variable_group_header(header = "Error variance", variables = c(var_district)) |>
-    add_variable_group_header(header = "Fixed effects", variables = "(Intercept)") |>
-    as_gt() |>
-    gt::tab_source_note(note)
 
-  tbl_all_model
+    # one cell per CDI level: the first is the reference
+    cells <- setNames(rep(NA_character_, length(cdi_lv)), cdi_lv)
+    cells[cdi_lv[1]] <- "1.00"
+
+    if (!is.null(m)) {
+      res <- tidy(m, effects = "fixed", conf.int = TRUE, exponentiate = TRUE) |>
+        filter(startsWith(term, cdi_var)) |>
+        mutate(cdi = sub(paste0("^", cdi_var), "", term),
+               txt = sprintf("%.2f (%.2f to %.2f)", estimate, conf.low, conf.high))
+      cells[res$cdi] <- res$txt
+    } else {
+      message("Model failed for ", v, " = ", lv)
+    }
+
+    results[[length(results) + 1]] <- bind_cols(
+      tibble(variable = v, level = lv, n = nrow(dat)),
+      as_tibble_row(cells)
+    )
+  }
 }
 
+tab <- bind_rows(results) |>
+  mutate(variable = factor(variable, levels = covars, labels = strata_vars[covars]))
 
+tab
+
+saveRDS(tab, paste0(model_dir,"sub_gr.rds"))
+
+# column labels with (lowest) and (highest)
+lab <- as.list(setNames(cdi_lv, cdi_lv))
+lab[[1]]                  <- paste0(cdi_lv[1], " (lowest)")
+lab[[length(cdi_lv)]]     <- paste0(cdi_lv[length(cdi_lv)], " (highest)")
+
+fn_tab <- tab |>
+  select(-n) |>
+  gt(groupname_col = "variable", rowname_col = "level") |>
+  tab_spanner(label = "Community Deprivation Index", columns = all_of(cdi_lv)) |>
+  # cols_label(n = "N", .list = lab) |>
+  sub_missing(missing_text = "-") |>
+  cols_align("center", columns = c(all_of(cdi_lv))) |>
+  tab_style(
+    style     = cell_text(weight = "bold"),
+    locations = cells_row_groups()
+  ) |>
+  tab_footnote("OR from multilevel logistic models fitted within each subgroup, adjusted for the other covariates; first CDI level is the reference.")
+
+saveRDS(fn_tab, paste0(model_dir,"sub_gr.rds"))
+
+fn_tab <- readRDS(paste0(model_dir,"sub_gr.rds"))
