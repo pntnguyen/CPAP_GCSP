@@ -1,4 +1,4 @@
-# Analysis
+# Analysis (2025)
 
 ## Library
 
@@ -594,7 +594,12 @@ The odds ratios (ORs) for factors associated with the intention to quit smoking 
 
 ## Subgroup analysis
 
-### Economic and social deprivation index 
+### Economic and social deprivation index
+
+::: {.panel-tabset .nav-pills}
+
+#### Cigarettes smokers
+
 
 ```{r}
 # m2_sdi <- update(m1, . ~ sdi_q5 + . )
@@ -622,6 +627,67 @@ tbl_stack(
   list(m2_sdi_tbl, m2_edi_tbl)
 )
 ```
+
+#### Heated tobacco products smokers
+
+
+```{r}
+# htp_m2_sdi <- update(htp_m1, . ~ sdi_q5 + . )
+# saveRDS(htp_m2_sdi, paste0(model_dir,"htp_m2_sdi.rds"))
+htp_m2_sdi <- readRDS(paste0(model_dir,"htp_m2_sdi.rds"))
+
+htp_m2_sdi_tbl <- tbl_regression(htp_m2_sdi, exponentiate = TRUE,
+               label = list(sdi_q5 ~ "Social deprivation index"),
+               include = c(sdi_q5)) |>
+  bold_labels() |>
+  bold_p(t = 0.05)
+
+# htp_m2_edi <- update(htp_m1, . ~ edi_q5 + . )
+# saveRDS(htp_m2_edi, paste0(model_dir,"htp_m2_edi.rds"))
+htp_m2_edi <- readRDS(paste0(model_dir,"htp_m2_edi.rds"))
+
+htp_m2_edi_tbl <- tbl_regression(htp_m2_edi, exponentiate = TRUE,
+                             label = list(edi_q5 ~ "Economic deprivation index"),
+                             include = c(edi_q5)) |>
+  bold_labels() |>
+  bold_p(t = 0.05)
+
+
+tbl_stack(
+  list(htp_m2_sdi_tbl, htp_m2_edi_tbl)
+)
+```
+
+#### E-cigarretes smokers
+
+```{r}
+# ec_m2_sdi <- update(ec_m1, . ~ sdi_q5 + . )
+# saveRDS(ec_m2_sdi, paste0(model_dir,"ec_m2_sdi.rds"))
+ec_m2_sdi <- readRDS(paste0(model_dir,"ec_m2_sdi.rds"))
+
+ec_m2_sdi_tbl <- tbl_regression(ec_m2_sdi, exponentiate = TRUE,
+                                 label = list(sdi_q5 ~ "Social deprivation index"),
+                                 include = c(sdi_q5)) |>
+  bold_labels() |>
+  bold_p(t = 0.05)
+
+# ec_m2_edi <- update(ec_m1, . ~ edi_q5 + . )
+# saveRDS(ec_m2_edi, paste0(model_dir,"ec_m2_edi.rds"))
+ec_m2_edi <- readRDS(paste0(model_dir,"ec_m2_edi.rds"))
+
+ec_m2_edi_tbl <- tbl_regression(ec_m2_edi, exponentiate = TRUE,
+                                 label = list(edi_q5 ~ "Economic deprivation index"),
+                                 include = c(edi_q5)) |>
+  bold_labels() |>
+  bold_p(t = 0.05)
+
+
+tbl_stack(
+  list(ec_m2_sdi_tbl, ec_m2_edi_tbl)
+)
+```
+
+:::
 
 ### Independence variables
 
@@ -709,12 +775,50 @@ tbl_stack(
 #   ) |>
 #   tab_footnote("OR from multilevel logistic models fitted within each subgroup, adjusted for the other covariates; first CDI level is the reference.")
 # 
+# 
+# ci_excludes_1 <- function(x) {
+#   m  <- str_match(x, "\\(([0-9.]+) to ([0-9.]+)\\)")
+#   lo <- as.numeric(m[, 2])
+#   hi <- as.numeric(m[, 3])
+#   !is.na(lo) & !is.na(hi) & (lo > 1 | hi < 1)
+# }
+# 
+# for (col in cdi_lv) {
+#   sig_rows <- which(ci_excludes_1(tab[[col]]))
+#   if (length(sig_rows) > 0) {
+#     fn_tab <- fn_tab |>
+#       tab_style(
+#         style     = cell_text(weight = "bold"),
+#         locations = cells_body(columns = all_of(col), rows = sig_rows)
+#       )
+#   }
+# }
+# 
 # saveRDS(fn_tab, paste0(model_dir,"sub_gr.rds"))
+```
 
+::: {.panel-tabset .nav-pills}
+
+#### Cigarettes smokers
+
+```{r}
 fn_tab <- readRDS(paste0(model_dir,"sub_gr.rds"))
 fn_tab
 ```
 
+#### Heated tobacco products smokers
 
+```{r}
+fn_tab_htp <- readRDS(paste0(model_dir,"sub_gr_htp.rds"))
+fn_tab_htp
+```
 
+#### E-cigarretes smokers
+
+```{r}
+fn_tab_ec <- readRDS(paste0(model_dir,"sub_gr_ec.rds"))
+fn_tab_ec
+```
+
+:::
 
